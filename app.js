@@ -197,6 +197,8 @@ function createSkeletonVisual(colorHex) {
 
 // ---- App State ----
 const state = {
+  batch: 'batch2', // 'batch2' (20 New) | 'batch1' (10 Classic)
+  manifests: {},
   manifest: null,
   baseGltf: null,
   mode: 'compare', // 'compare' | 'spotlight'
@@ -211,7 +213,7 @@ const state = {
   showMesh: true,
   currentTime: 0,
   maxDuration: 5.0,
-  clipCache: new Map(), // `${variant}/${modelId}/${promptId}` -> clipData
+  clipCache: new Map(), // `${batch}/${variant}/${modelId}/${promptId}` -> clipData
   actors: new Map(),    // modelId -> { meta, container, model, retargeter, pedestal, label, skelVis }
 };
 
@@ -323,7 +325,7 @@ function getClipMap(variant) {
 }
 
 async function loadClip(modelId, promptId, variant = state.variant) {
-  const key = `${variant}/${modelId}/${promptId}`;
+  const key = `${state.batch}/${variant}/${modelId}/${promptId}`;
   if (state.clipCache.has(key)) return state.clipCache.get(key);
   const map = getClipMap(variant);
   const entry = map?.[modelId]?.[promptId];
@@ -331,7 +333,7 @@ async function loadClip(modelId, promptId, variant = state.variant) {
     state.clipCache.set(key, null);
     return null;
   }
-  const resp = await fetch(`./data/${entry.file}?v=9`);
+  const resp = await fetch(`./data/${entry.file}?v=10`);
   if (!resp.ok) {
     state.clipCache.set(key, null);
     return null;
@@ -478,7 +480,7 @@ function updateSpotlightCard() {
   const actor = state.actors.get(state.spotlightModelId);
   if (!actor) return;
   const m = actor.meta;
-  const clip = state.clipCache.get(`${state.variant}/${m.id}/${state.activePromptId}`);
+  const clip = state.clipCache.get(`${state.batch}/${state.variant}/${m.id}/${state.activePromptId}`);
 
   document.getElementById('cardDot').style.background = m.color;
   document.getElementById('cardName').textContent = m.name;
@@ -564,7 +566,7 @@ function updateSpotlightCard() {
 
 function updateActorFrames(timeSec) {
   for (const [mid, actor] of state.actors.entries()) {
-    const clip = state.clipCache.get(`${state.variant}/${mid}/${state.activePromptId}`);
+    const clip = state.clipCache.get(`${state.batch}/${state.variant}/${mid}/${state.activePromptId}`);
     actor.model.visible = state.showMesh && !!clip;
     actor.skelVis.group.visible = state.showSkeleton && !!clip;
 
@@ -860,18 +862,66 @@ function animate(ts) {
   renderer.render(scene, camera);
 }
 
+function updateVariantControls() {
+  const hasRaw = !!(state.manifest?.variants?.raw && Object.keys(state.manifest.variants.raw).length);
+  const bRaw = document.getElementById('btnRaw');
+  if (bRaw) bRaw.style.display = hasRaw ? '' : 'none';
+  if (!hasRaw && state.variant !== 'strict') {
+    state.variant = 'strict';
+    const bStrict = document.getElementById('btnStrict');
+    if (bStrict) bStrict.classList.add('active');
+    if (bRaw) bRaw.classList.remove('active');
+  }
+}
+
+async function switchBatch(batchId) {
+  if (!state.manifests[batchId]) {
+    const url = batchId === 'batch2' ? './data/manifest_batch2.json?v=10' : './data/manifest.json?v=10';
+    const resp = await fetch(url);
+    if (!resp.ok) throw new Error(`Missing ${url}`);
+    state.manifests[batchId] = await resp.json();
+  }
+  state.batch = batchId;
+  state.manifest = state.manifests[batchId];
+  const b2 = document.getElementById('btnBatch2');
+  const b1 = document.getElementById('btnBatch1');
+  if (b2) b2.classList.toggle('active', batchId === 'batch2');
+  if (b1) b1.classList.toggle('active', batchId === 'batch1');
+  updateVariantControls();
+  buildSidebar();
+  updateLayout();
+  if (state.manifest.prompts.length > 0) {
+    await selectPrompt(state.manifest.prompts[0].id);
+  }
+}
+
+const _bB2 = document.getElementById('btnBatch2');
+const _bB1 = document.getElementById('btnBatch1');
+if (_bB2) _bB2.onclick = () => switchBatch('batch2');
+if (_bB1) _bB1.onclick = () => switchBatch('batch1');
+
 // ---- Boot ----
 async function init() {
   try {
     const loader = new GLTFLoader();
-    const [gltf, manifestResp] = await Promise.all([
+    const [gltf, m2Resp] = await Promise.all([
       loader.loadAsync('./assets/mannequin_cc0.glb'),
-      fetch('./data/manifest.json?v=9'),
+      fetch('./data/manifest_batch2.json?v=10'),
     ]);
     state.baseGltf = gltf;
-    state.manifest = await manifestResp.json();
+    if (m2Resp.ok) {
+      state.manifests.batch2 = await m2Resp.json();
+      state.batch = 'batch2';
+      state.manifest = state.manifests.batch2;
+    } else {
+      const m1Resp = await fetch('./data/manifest.json?v=10');
+      state.manifests.batch1 = await m1Resp.json();
+      state.batch = 'batch1';
+      state.manifest = state.manifests.batch1;
+    }
 
     buildActors(state.manifest.models);
+    updateVariantControls();
     buildSidebar();
     state.spotlightModelId = state.manifest.models[0]?.id || null;
     updateLayout();

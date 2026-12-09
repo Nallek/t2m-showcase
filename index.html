@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Text-to-Motion 3D Showcase — CC0 Humanoid Benchmark</title>
-  <link rel="stylesheet" href="./style.css?v=9" />
+  <link rel="stylesheet" href="./style.css?v=10" />
   <script type="importmap">
   {
     "imports": {
@@ -25,6 +25,11 @@
           <h1>Text-to-Motion 3D Showcase</h1>
           <p class="subtitle">CC0 Quaternius Mannequin · Local RTX 3060 Ti Benchmark</p>
         </div>
+      </div>
+
+      <div class="mode-switch batch-switch">
+        <button id="btnBatch2" class="seg-btn active" title="20 fresh simple actions · 100% local autonomous pipeline (MotionCritic + TMR + 3D Kinematics)">✨ 20 New</button>
+        <button id="btnBatch1" class="seg-btn" title="Original 10 actions (Strict + Raw)">10 Classic</button>
       </div>
 
       <div class="mode-switch">
@@ -119,6 +124,6 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=9"></script>
+  <script type="module" src="./app.js?v=10"></script>
 </body>
 </html>
