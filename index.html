@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Text-to-Motion 3D Showcase — CC0 Humanoid Benchmark</title>
-  <link rel="stylesheet" href="./style.css?v=3" />
+  <link rel="stylesheet" href="./style.css?v=4" />
   <script type="importmap">
   {
     "imports": {
@@ -30,6 +30,11 @@
       <div class="mode-switch">
         <button id="btnCompare" class="seg-btn active" title="View all models side-by-side">Side-by-Side</button>
         <button id="btnSpotlight" class="seg-btn" title="Focus on a single model">Spotlight</button>
+      </div>
+
+      <div class="mode-switch variant-switch">
+        <button id="btnTuned" class="seg-btn active" title="Biomechanical prompts, tuned CFG, Best-of-N, Foot-IK & native 52-bone UniMate">✦ Tuned</button>
+        <button id="btnRaw" class="seg-btn" title="Original default-settings baseline outputs">Raw</button>
       </div>
 
       <div class="quick-toggles">
@@ -113,6 +118,6 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=3"></script>
+  <script type="module" src="./app.js?v=4"></script>
 </body>
 </html>

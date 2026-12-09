@@ -216,6 +216,8 @@ export class MannequinRetargeter {
 
     modelRoot.updateMatrixWorld(true);
     this.bonesByNorm = {};
+    this.allBindWorldQuat = {};
+    this.orderedAllBones = [];
     const normName = (s) => s.replace(/[^a-zA-Z0-9_]/g, '').toLowerCase();
     modelRoot.traverse((obj) => {
       if (obj.isBone) {
@@ -223,6 +225,10 @@ export class MannequinRetargeter {
         this.bonesByNorm[normName(obj.name)] = obj;
         this.restLocalQuat[obj.name] = obj.quaternion.clone();
         this.restLocalPos[obj.name] = obj.position.clone();
+        const wq = new THREE.Quaternion();
+        obj.getWorldQuaternion(wq);
+        this.allBindWorldQuat[obj.name] = wq;
+        this.orderedAllBones.push(obj);
       }
     });
 
@@ -428,6 +434,80 @@ export class MannequinRetargeter {
       } else {
         this.bones.hips.position.copy(worldPos.applyQuaternion(this.rootWorldQuatInv));
       }
+    }
+
+    this.root.updateMatrixWorld(true);
+  }
+
+  /**
+   * Apply native 52-bone world T-pose-relative delta quaternions (used by Tuned UniMate!).
+   * Drives every bone in the rig directly including all fingers, wrists, head, spine, and limbs.
+   */
+  applyNativeWorldDeltasFrame(clip, frameFloat, { inPlace = false } = {}) {
+    const T = clip.num_frames;
+    if (T === 0) return;
+
+    const f0 = Math.max(0, Math.min(T - 1, Math.floor(frameFloat)));
+    const f1 = Math.min(T - 1, f0 + 1);
+    const alpha = frameFloat - f0;
+
+    // Cache normalized lookup map from clip's bone names -> Three.js sanitized bone names
+    if (!clip._deltaMap) {
+      const normName = (s) => s.replace(/[^a-zA-Z0-9_]/g, '').toLowerCase();
+      clip._deltaMap = {};
+      for (const [rawName, frames] of Object.entries(clip.world_delta_quats || {})) {
+        const bone = this.allBonesByName[rawName] || this.bonesByNorm[normName(rawName)];
+        if (bone) clip._deltaMap[bone.name] = frames;
+      }
+    }
+
+    const qa = new THREE.Quaternion();
+    const qb = new THREE.Quaternion();
+    const qDelta = new THREE.Quaternion();
+    const solvedWorld = {};
+
+    // Traverse all bones in parent-before-child order (pre-order from traverse)
+    for (const bone of this.orderedAllBones) {
+      if (bone.name === 'root') {
+        solvedWorld[bone.name] = this.rootWorldQuat.clone();
+        continue;
+      }
+      const frames = clip._deltaMap[bone.name];
+      const parentName = bone.parent ? bone.parent.name : null;
+      const parentWorld =
+        parentName && solvedWorld[parentName]
+          ? solvedWorld[parentName]
+          : this.rootWorldQuat;
+
+      if (frames) {
+        const a = frames[f0];
+        const b = frames[f1];
+        qa.set(a[0], a[1], a[2], a[3]);
+        qb.set(b[0], b[1], b[2], b[3]);
+        qDelta.copy(qa).slerp(qb, alpha).normalize();
+        const qWorld = qDelta.clone().multiply(this.allBindWorldQuat[bone.name]);
+        solvedWorld[bone.name] = qWorld;
+        _qTmp.copy(parentWorld).invert().multiply(qWorld);
+        bone.quaternion.copy(_qTmp);
+      } else {
+        bone.quaternion.copy(this.restLocalQuat[bone.name]);
+        solvedWorld[bone.name] = parentWorld.clone().multiply(bone.quaternion);
+      }
+    }
+
+    if (clip.root_pos && clip.root_pos.length > 0) {
+      const p0 = clip.root_pos[f0];
+      const p1 = clip.root_pos[f1];
+      const s0 = clip.root_pos[0];
+      const px = p0[0] + (p1[0] - p0[0]) * alpha;
+      const py = p0[1] + (p1[1] - p0[1]) * alpha;
+      const pz = p0[2] + (p1[2] - p0[2]) * alpha;
+      const worldHips = new THREE.Vector3(
+        inPlace ? 0 : px - s0[0],
+        Math.max(0.05, py),
+        inPlace ? 0 : pz - s0[2]
+      );
+      this.bones.hips.position.copy(worldHips.applyQuaternion(this.rootWorldQuatInv));
     }
 
     this.root.updateMatrixWorld(true);

@@ -23,7 +23,7 @@
       "color": "#a78bfa",
       "short_arch": "50-Step Motion Diffusion",
       "architecture": "Transformer Diffusion Model (50 steps, x0-prediction)",
-      "text_encoder": "DistilBERT / CLIP",
+      "text_encoder": "DistilBERT",
       "description": "Classic lightweight human motion diffusion baseline predicting clean motion directly at each denoising step with classifier-free guidance."
     },
     {
@@ -51,7 +51,7 @@
       "name": "UniMate",
       "year": "SIGGRAPH Asia 2026",
       "color": "#f43f5e",
-      "short_arch": "Graph-Attn Flow Matching (Native Rig)",
+      "short_arch": "Graph-Attn Flow Matching",
       "architecture": "Topology-Aware Graph-Attention Flow Matching (UniML3D)",
       "text_encoder": "Flan-T5-Base",
       "description": "Animates arbitrary rigged skeletons directly in their own bone space without retargeting, trained across bipeds, quadrupeds, and creatures."
@@ -63,7 +63,12 @@
       "title": "Casual Walk & Look Around",
       "category": "Basic",
       "prompt": "a person walks forward casually, then stops and looks around.",
+      "tuned_prompt": "a person walks forward steadily for several steps, stops with both feet planted, and turns their head and shoulders to look left and right.",
       "unimate_prompt": "An object walks forward casually, then stops and looks around.",
+      "unimate_segments": [
+        "An object walks forward casually.",
+        "An object stops in place and looks left and right."
+      ],
       "frames_20fps": 100
     },
     {
@@ -71,7 +76,12 @@
       "title": "Boxing Punch Combo",
       "category": "Combat",
       "prompt": "a person stands in a fighting stance and throws a left and right boxing punch.",
+      "tuned_prompt": "a person stands in a fighting stance with both fists raised near their face, throws a fast left jab punch forward, then a powerful right cross punch.",
       "unimate_prompt": "An object stands in a fighting stance and punches forward with its left and right arms.",
+      "unimate_segments": [
+        "An object stands in a fighting stance and punches forward with its left arm.",
+        "An object punches forward forcefully with its right arm."
+      ],
       "frames_20fps": 80
     },
     {
@@ -79,7 +89,12 @@
       "title": "Running Jump & Crouch",
       "category": "Athletic",
       "prompt": "a person runs forward, jumps high into the air, and lands in a crouch.",
+      "tuned_prompt": "a person runs forward quickly, leaps high into the air off both feet, and lands with bent knees in a low squat crouch.",
       "unimate_prompt": "An object runs forward, jumps high into the air, and lands in a crouch.",
+      "unimate_segments": [
+        "An object runs forward and leaps high into the air.",
+        "An object lands on both feet into a low crouch."
+      ],
       "frames_20fps": 96
     },
     {
@@ -87,7 +102,12 @@
       "title": "Sit Down & Stand Up",
       "category": "Everyday",
       "prompt": "a person walks forward, sits down on a chair, and then stands back up.",
+      "tuned_prompt": "a person walks forward two steps, bends their knees to sit down on a chair, stays seated briefly, then pushes up to stand straight back up.",
       "unimate_prompt": "An object walks forward, sits down, and then stands back up.",
+      "unimate_segments": [
+        "An object walks forward and sits down.",
+        "An object stands back up from sitting."
+      ],
       "frames_20fps": 120
     },
     {
@@ -95,7 +115,12 @@
       "title": "Energetic Dance",
       "category": "Expressive",
       "prompt": "a person dances energetically with swinging arms and bouncing steps.",
+      "tuned_prompt": "a person dances energetically in place, stepping side to side with bouncing knees while swinging and raising both arms rhythmically.",
       "unimate_prompt": "An object dances energetically with swinging arms and bouncing steps.",
+      "unimate_segments": [
+        "An object dances energetically with bouncing steps and swinging arms.",
+        "An object raises its arms and dances rhythmically in place."
+      ],
       "frames_20fps": 100
     },
     {
@@ -103,7 +128,12 @@
       "title": "Zombie Stumble",
       "category": "Strange",
       "prompt": "a person stumbles forward like a zombie with arms stretched out in front and a heavy limp.",
+      "tuned_prompt": "a person walks forward slowly and awkwardly with a hunched upper back, both arms held straight out in front at shoulder height, dragging one leg in a heavy limp.",
       "unimate_prompt": "An object stumbles forward like a zombie with arms outstretched and a limp.",
+      "unimate_segments": [
+        "An object limps forward slowly with both arms stretched straight out in front.",
+        "An object stumbles forward awkwardly with a heavy limp and outstretched arms."
+      ],
       "frames_20fps": 100
     },
     {
@@ -111,7 +141,12 @@
       "title": "Crouched Tiptoe Sneak",
       "category": "Strange",
       "prompt": "a person crouches low and sneaks forward cautiously on tiptoes while looking side to side.",
+      "tuned_prompt": "a person bends their knees deeply into a low crouch and takes slow, careful, quiet steps forward while keeping their torso low and looking left and right.",
       "unimate_prompt": "An object crouches low and sneaks forward cautiously while looking side to side.",
+      "unimate_segments": [
+        "An object bends down low into a crouch and creeps forward cautiously.",
+        "An object sneaks forward slowly in a low crouch while looking side to side."
+      ],
       "frames_20fps": 100
     },
     {
@@ -119,7 +154,12 @@
       "title": "Frantic Spin & Collapse",
       "category": "Strange",
       "prompt": "a person waves both arms wildly overhead, spins in a full circle, and drops to their knees.",
+      "tuned_prompt": "a person raises both arms high above their head waving them rapidly, turns around in a full 360 degree circle, then bends both legs and drops down onto their knees.",
       "unimate_prompt": "An object waves both arms wildly overhead, spins in a circle, and drops to its knees.",
+      "unimate_segments": [
+        "An object waves both arms wildly overhead and spins around in a full circle.",
+        "An object drops down onto both knees."
+      ],
       "frames_20fps": 100
     }
   ],
@@ -130,56 +170,72 @@
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 2.542,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "punch": {
         "file": "momask/punch.json",
         "num_frames": 80,
         "fps": 20,
         "gen_sec": 0.426,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "jump": {
         "file": "momask/jump.json",
         "num_frames": 96,
         "fps": 20,
         "gen_sec": 0.486,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sit": {
         "file": "momask/sit.json",
         "num_frames": 120,
         "fps": 20,
         "gen_sec": 0.43,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "dance": {
         "file": "momask/dance.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 0.413,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "zombie": {
         "file": "momask/zombie.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 0.386,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sneak": {
         "file": "momask/sneak.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 0.414,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "ritual": {
         "file": "momask/ritual.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 0.381,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       }
     },
     "mdm": {
@@ -188,56 +244,72 @@
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 1.389,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "punch": {
         "file": "mdm/punch.json",
         "num_frames": 80,
         "fps": 20,
         "gen_sec": 1.133,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "jump": {
         "file": "mdm/jump.json",
         "num_frames": 96,
         "fps": 20,
         "gen_sec": 1.116,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sit": {
         "file": "mdm/sit.json",
         "num_frames": 120,
         "fps": 20,
         "gen_sec": 1.125,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "dance": {
         "file": "mdm/dance.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 1.171,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "zombie": {
         "file": "mdm/zombie.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 1.172,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sneak": {
         "file": "mdm/sneak.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 1.178,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "ritual": {
         "file": "mdm/ritual.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 1.192,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       }
     },
     "mardm": {
@@ -246,56 +318,72 @@
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 21.675,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "punch": {
         "file": "mardm/punch.json",
         "num_frames": 80,
         "fps": 20,
         "gen_sec": 15.86,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "jump": {
         "file": "mardm/jump.json",
         "num_frames": 96,
         "fps": 20,
         "gen_sec": 17.683,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sit": {
         "file": "mardm/sit.json",
         "num_frames": 120,
         "fps": 20,
         "gen_sec": 19.691,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "dance": {
         "file": "mardm/dance.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 18.36,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "zombie": {
         "file": "mardm/zombie.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 15.967,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sneak": {
         "file": "mardm/sneak.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 19.421,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "ritual": {
         "file": "mardm/ritual.json",
         "num_frames": 100,
         "fps": 20,
         "gen_sec": 17.16,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       }
     },
     "motiongpt": {
@@ -304,56 +392,72 @@
         "num_frames": 196,
         "fps": 20,
         "gen_sec": 1.82,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "punch": {
         "file": "motiongpt/punch.json",
         "num_frames": 196,
         "fps": 20,
         "gen_sec": 1.323,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "jump": {
         "file": "motiongpt/jump.json",
         "num_frames": 80,
         "fps": 20,
         "gen_sec": 0.595,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sit": {
         "file": "motiongpt/sit.json",
         "num_frames": 196,
         "fps": 20,
         "gen_sec": 1.285,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "dance": {
         "file": "motiongpt/dance.json",
         "num_frames": 192,
         "fps": 20,
         "gen_sec": 1.302,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "zombie": {
         "file": "motiongpt/zombie.json",
         "num_frames": 196,
         "fps": 20,
         "gen_sec": 1.306,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sneak": {
         "file": "motiongpt/sneak.json",
         "num_frames": 196,
         "fps": 20,
         "gen_sec": 1.281,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "ritual": {
         "file": "motiongpt/ritual.json",
         "num_frames": 196,
         "fps": 20,
         "gen_sec": 1.286,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       }
     },
     "unimate": {
@@ -362,56 +466,1130 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 20.22,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "punch": {
         "file": "unimate/punch.json",
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 20.22,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "jump": {
         "file": "unimate/jump.json",
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 20.22,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sit": {
         "file": "unimate/sit.json",
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 20.22,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "dance": {
         "file": "unimate/dance.json",
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 20.22,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "zombie": {
         "file": "unimate/zombie.json",
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 20.22,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "sneak": {
         "file": "unimate/sneak.json",
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 20.22,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
       },
       "ritual": {
         "file": "unimate/ritual.json",
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 20.22,
-        "type": "humanml3d"
+        "type": "humanml3d",
+        "tuning_note": null,
+        "metrics": null
+      }
+    }
+  },
+  "variants": {
+    "raw": {
+      "momask": {
+        "walk": {
+          "file": "momask/walk.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 2.542,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "punch": {
+          "file": "momask/punch.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 0.426,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "jump": {
+          "file": "momask/jump.json",
+          "num_frames": 96,
+          "fps": 20,
+          "gen_sec": 0.486,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sit": {
+          "file": "momask/sit.json",
+          "num_frames": 120,
+          "fps": 20,
+          "gen_sec": 0.43,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "dance": {
+          "file": "momask/dance.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 0.413,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "zombie": {
+          "file": "momask/zombie.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 0.386,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sneak": {
+          "file": "momask/sneak.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 0.414,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "ritual": {
+          "file": "momask/ritual.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 0.381,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        }
+      },
+      "mdm": {
+        "walk": {
+          "file": "mdm/walk.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 1.389,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "punch": {
+          "file": "mdm/punch.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 1.133,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "jump": {
+          "file": "mdm/jump.json",
+          "num_frames": 96,
+          "fps": 20,
+          "gen_sec": 1.116,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sit": {
+          "file": "mdm/sit.json",
+          "num_frames": 120,
+          "fps": 20,
+          "gen_sec": 1.125,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "dance": {
+          "file": "mdm/dance.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 1.171,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "zombie": {
+          "file": "mdm/zombie.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 1.172,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sneak": {
+          "file": "mdm/sneak.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 1.178,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "ritual": {
+          "file": "mdm/ritual.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 1.192,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        }
+      },
+      "mardm": {
+        "walk": {
+          "file": "mardm/walk.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 21.675,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "punch": {
+          "file": "mardm/punch.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 15.86,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "jump": {
+          "file": "mardm/jump.json",
+          "num_frames": 96,
+          "fps": 20,
+          "gen_sec": 17.683,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sit": {
+          "file": "mardm/sit.json",
+          "num_frames": 120,
+          "fps": 20,
+          "gen_sec": 19.691,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "dance": {
+          "file": "mardm/dance.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 18.36,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "zombie": {
+          "file": "mardm/zombie.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 15.967,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sneak": {
+          "file": "mardm/sneak.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 19.421,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "ritual": {
+          "file": "mardm/ritual.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 17.16,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        }
+      },
+      "motiongpt": {
+        "walk": {
+          "file": "motiongpt/walk.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 1.82,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "punch": {
+          "file": "motiongpt/punch.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 1.323,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "jump": {
+          "file": "motiongpt/jump.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 0.595,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sit": {
+          "file": "motiongpt/sit.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 1.285,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "dance": {
+          "file": "motiongpt/dance.json",
+          "num_frames": 192,
+          "fps": 20,
+          "gen_sec": 1.302,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "zombie": {
+          "file": "motiongpt/zombie.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 1.306,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sneak": {
+          "file": "motiongpt/sneak.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 1.281,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "ritual": {
+          "file": "motiongpt/ritual.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 1.286,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        }
+      },
+      "unimate": {
+        "walk": {
+          "file": "unimate/walk.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 20.22,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "punch": {
+          "file": "unimate/punch.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 20.22,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "jump": {
+          "file": "unimate/jump.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 20.22,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sit": {
+          "file": "unimate/sit.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 20.22,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "dance": {
+          "file": "unimate/dance.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 20.22,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "zombie": {
+          "file": "unimate/zombie.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 20.22,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "sneak": {
+          "file": "unimate/sneak.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 20.22,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        },
+        "ritual": {
+          "file": "unimate/ritual.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 20.22,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null
+        }
+      }
+    },
+    "tuned": {
+      "momask": {
+        "walk": {
+          "file": "tuned/momask/walk.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 2.616,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1564,
+            "after_skate": 0.1408,
+            "before_jitter": 0.00899,
+            "after_jitter": 0.00481,
+            "score": -0.6208,
+            "best_seed_idx": 3,
+            "num_candidates": 6
+          }
+        },
+        "punch": {
+          "file": "tuned/momask/punch.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 0.643,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.0874,
+            "after_skate": 0.0124,
+            "before_jitter": 0.00846,
+            "after_jitter": 0.00219,
+            "score": -0.2943,
+            "best_seed_idx": 2,
+            "num_candidates": 6
+          }
+        },
+        "jump": {
+          "file": "tuned/momask/jump.json",
+          "num_frames": 96,
+          "fps": 20,
+          "gen_sec": 0.605,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.0945,
+            "after_skate": 0.0671,
+            "before_jitter": 0.0083,
+            "after_jitter": 0.00419,
+            "score": -0.4012,
+            "best_seed_idx": 5,
+            "num_candidates": 6
+          }
+        },
+        "sit": {
+          "file": "tuned/momask/sit.json",
+          "num_frames": 120,
+          "fps": 20,
+          "gen_sec": 0.659,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.0782,
+            "after_skate": 0.0336,
+            "before_jitter": 0.00544,
+            "after_jitter": 0.00191,
+            "score": -0.2187,
+            "best_seed_idx": 2,
+            "num_candidates": 6
+          }
+        },
+        "dance": {
+          "file": "tuned/momask/dance.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 0.513,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1983,
+            "after_skate": 0.1118,
+            "before_jitter": 0.01697,
+            "after_jitter": 0.00757,
+            "score": -0.7571,
+            "best_seed_idx": 5,
+            "num_candidates": 6
+          }
+        },
+        "zombie": {
+          "file": "tuned/momask/zombie.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 0.537,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.0664,
+            "after_skate": 0.0825,
+            "before_jitter": 0.01033,
+            "after_jitter": 0.0065,
+            "score": -0.4987,
+            "best_seed_idx": 2,
+            "num_candidates": 6
+          }
+        },
+        "sneak": {
+          "file": "tuned/momask/sneak.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 0.573,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1113,
+            "after_skate": 0.0895,
+            "before_jitter": 0.01366,
+            "after_jitter": 0.0066,
+            "score": -0.6931,
+            "best_seed_idx": 2,
+            "num_candidates": 6
+          }
+        },
+        "ritual": {
+          "file": "tuned/momask/ritual.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 0.555,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1111,
+            "after_skate": 0.0361,
+            "before_jitter": 0.01471,
+            "after_jitter": 0.00708,
+            "score": -0.8994,
+            "best_seed_idx": 0,
+            "num_candidates": 6
+          }
+        }
+      },
+      "mdm": {
+        "walk": {
+          "file": "tuned/mdm/walk.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 2.474,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.2343,
+            "after_skate": 0.1311,
+            "before_jitter": 0.00314,
+            "after_jitter": 0.00414,
+            "score": -0.5475,
+            "best_seed_idx": 2,
+            "num_candidates": 4
+          }
+        },
+        "punch": {
+          "file": "tuned/mdm/punch.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 1.641,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.0849,
+            "after_skate": 0.0277,
+            "before_jitter": 0.00358,
+            "after_jitter": 0.00234,
+            "score": -0.4577,
+            "best_seed_idx": 1,
+            "num_candidates": 4
+          }
+        },
+        "jump": {
+          "file": "tuned/mdm/jump.json",
+          "num_frames": 96,
+          "fps": 20,
+          "gen_sec": 1.738,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.2456,
+            "after_skate": 0.1857,
+            "before_jitter": 0.01761,
+            "after_jitter": 0.0113,
+            "score": -0.9959,
+            "best_seed_idx": 0,
+            "num_candidates": 4
+          }
+        },
+        "sit": {
+          "file": "tuned/mdm/sit.json",
+          "num_frames": 120,
+          "fps": 20,
+          "gen_sec": 1.613,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.195,
+            "after_skate": 0.0825,
+            "before_jitter": 0.002,
+            "after_jitter": 0.00234,
+            "score": -0.3627,
+            "best_seed_idx": 3,
+            "num_candidates": 4
+          }
+        },
+        "dance": {
+          "file": "tuned/mdm/dance.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 1.624,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1811,
+            "after_skate": 0.1201,
+            "before_jitter": 0.02615,
+            "after_jitter": 0.01903,
+            "score": -0.8758,
+            "best_seed_idx": 0,
+            "num_candidates": 4
+          }
+        },
+        "zombie": {
+          "file": "tuned/mdm/zombie.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 1.55,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1719,
+            "after_skate": 0.0999,
+            "before_jitter": 0.00304,
+            "after_jitter": 0.00325,
+            "score": -0.4646,
+            "best_seed_idx": 0,
+            "num_candidates": 4
+          }
+        },
+        "sneak": {
+          "file": "tuned/mdm/sneak.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 1.56,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.2126,
+            "after_skate": 0.1243,
+            "before_jitter": 0.0028,
+            "after_jitter": 0.00271,
+            "score": -0.522,
+            "best_seed_idx": 2,
+            "num_candidates": 4
+          }
+        },
+        "ritual": {
+          "file": "tuned/mdm/ritual.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 1.633,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1112,
+            "after_skate": 0.0107,
+            "before_jitter": 0.00381,
+            "after_jitter": 0.00242,
+            "score": -0.1731,
+            "best_seed_idx": 0,
+            "num_candidates": 4
+          }
+        }
+      },
+      "mardm": {
+        "walk": {
+          "file": "tuned/mardm/walk.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 32.157,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1309,
+            "after_skate": 0.112,
+            "before_jitter": 0.00433,
+            "after_jitter": 0.00397,
+            "score": -0.4875,
+            "best_seed_idx": 0,
+            "num_candidates": 2
+          }
+        },
+        "punch": {
+          "file": "tuned/mardm/punch.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 25.554,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.2204,
+            "after_skate": 0.069,
+            "before_jitter": 0.02116,
+            "after_jitter": 0.00807,
+            "score": -0.5264,
+            "best_seed_idx": 1,
+            "num_candidates": 2
+          }
+        },
+        "jump": {
+          "file": "tuned/mardm/jump.json",
+          "num_frames": 96,
+          "fps": 20,
+          "gen_sec": 26.324,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1188,
+            "after_skate": 0.0258,
+            "before_jitter": 0.01661,
+            "after_jitter": 0.00865,
+            "score": -0.3822,
+            "best_seed_idx": 0,
+            "num_candidates": 2
+          }
+        },
+        "sit": {
+          "file": "tuned/mardm/sit.json",
+          "num_frames": 120,
+          "fps": 20,
+          "gen_sec": 31.826,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1396,
+            "after_skate": 0.0678,
+            "before_jitter": 0.0104,
+            "after_jitter": 0.00347,
+            "score": -0.4292,
+            "best_seed_idx": 0,
+            "num_candidates": 2
+          }
+        },
+        "dance": {
+          "file": "tuned/mardm/dance.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 22.203,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.3336,
+            "after_skate": 0.2413,
+            "before_jitter": 0.03095,
+            "after_jitter": 0.01863,
+            "score": -1.483,
+            "best_seed_idx": 0,
+            "num_candidates": 2
+          }
+        },
+        "zombie": {
+          "file": "tuned/mardm/zombie.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 27.213,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1839,
+            "after_skate": 0.1864,
+            "before_jitter": 0.00904,
+            "after_jitter": 0.00653,
+            "score": -0.8261,
+            "best_seed_idx": 1,
+            "num_candidates": 2
+          }
+        },
+        "sneak": {
+          "file": "tuned/mardm/sneak.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 27.303,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1058,
+            "after_skate": 0.0219,
+            "before_jitter": 0.00996,
+            "after_jitter": 0.00292,
+            "score": -0.1843,
+            "best_seed_idx": 1,
+            "num_candidates": 2
+          }
+        },
+        "ritual": {
+          "file": "tuned/mardm/ritual.json",
+          "num_frames": 100,
+          "fps": 20,
+          "gen_sec": 25.491,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1689,
+            "after_skate": 0.0373,
+            "before_jitter": 0.02518,
+            "after_jitter": 0.01164,
+            "score": -0.5874,
+            "best_seed_idx": 0,
+            "num_candidates": 2
+          }
+        }
+      },
+      "motiongpt": {
+        "walk": {
+          "file": "tuned/motiongpt/walk.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 8.701,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1044,
+            "after_skate": 0.0654,
+            "before_jitter": 0.00586,
+            "after_jitter": 0.00235,
+            "score": -0.7501,
+            "best_seed_idx": 1,
+            "num_candidates": 4
+          }
+        },
+        "punch": {
+          "file": "tuned/motiongpt/punch.json",
+          "num_frames": 108,
+          "fps": 20,
+          "gen_sec": 3.038,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "metrics": {
+            "before_skate": 0.0509,
+            "after_skate": 0.0045,
+            "before_jitter": 0.00876,
+            "after_jitter": 0.00295,
+            "score": -0.2519,
+            "best_seed_idx": 0,
+            "num_candidates": 4
+          }
+        },
+        "jump": {
+          "file": "tuned/motiongpt/jump.json",
+          "num_frames": 44,
+          "fps": 20,
+          "gen_sec": 1.902,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "metrics": {
+            "before_skate": 0.2955,
+            "after_skate": 0.3284,
+            "before_jitter": 0.00947,
+            "after_jitter": 0.0064,
+            "score": -1.2851,
+            "best_seed_idx": 3,
+            "num_candidates": 4
+          }
+        },
+        "sit": {
+          "file": "tuned/motiongpt/sit.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 6.133,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1466,
+            "after_skate": 0.1119,
+            "before_jitter": 0.01034,
+            "after_jitter": 0.00473,
+            "score": -0.6238,
+            "best_seed_idx": 2,
+            "num_candidates": 4
+          }
+        },
+        "dance": {
+          "file": "tuned/motiongpt/dance.json",
+          "num_frames": 192,
+          "fps": 20,
+          "gen_sec": 5.073,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1028,
+            "after_skate": 0.0278,
+            "before_jitter": 0.02078,
+            "after_jitter": 0.01396,
+            "score": -0.5645,
+            "best_seed_idx": 2,
+            "num_candidates": 4
+          }
+        },
+        "zombie": {
+          "file": "tuned/motiongpt/zombie.json",
+          "num_frames": 192,
+          "fps": 20,
+          "gen_sec": 5.995,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1629,
+            "after_skate": 0.0928,
+            "before_jitter": 0.0099,
+            "after_jitter": 0.00311,
+            "score": -0.5295,
+            "best_seed_idx": 0,
+            "num_candidates": 4
+          }
+        },
+        "sneak": {
+          "file": "tuned/motiongpt/sneak.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 6.288,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "metrics": {
+            "before_skate": 0.1484,
+            "after_skate": 0.1327,
+            "before_jitter": 0.00932,
+            "after_jitter": 0.00373,
+            "score": -0.6607,
+            "best_seed_idx": 1,
+            "num_candidates": 4
+          }
+        },
+        "ritual": {
+          "file": "tuned/motiongpt/ritual.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 6.113,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "metrics": {
+            "before_skate": 0.0907,
+            "after_skate": 0.0086,
+            "before_jitter": 0.01444,
+            "after_jitter": 0.00531,
+            "score": -0.2852,
+            "best_seed_idx": 3,
+            "num_candidates": 4
+          }
+        }
+      },
+      "unimate": {
+        "walk": {
+          "file": "tuned/unimate/walk.json",
+          "num_frames": 110,
+          "fps": 30,
+          "gen_sec": 34.521,
+          "type": "native_world_deltas",
+          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "metrics": {
+            "score": -1.0781,
+            "foot_skate": 0.2403,
+            "jitter": 0.01542,
+            "bone_var": 0.0,
+            "active_ratio": 0.661,
+            "mean_speed": 0.0252
+          }
+        },
+        "punch": {
+          "file": "tuned/unimate/punch.json",
+          "num_frames": 110,
+          "fps": 30,
+          "gen_sec": 34.521,
+          "type": "native_world_deltas",
+          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "metrics": {
+            "score": -0.8703,
+            "foot_skate": 0.1256,
+            "jitter": 0.02916,
+            "bone_var": 0.0,
+            "active_ratio": 1.0,
+            "mean_speed": 0.027
+          }
+        },
+        "jump": {
+          "file": "tuned/unimate/jump.json",
+          "num_frames": 110,
+          "fps": 30,
+          "gen_sec": 34.521,
+          "type": "native_world_deltas",
+          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "metrics": {
+            "score": -2.3636,
+            "foot_skate": 0.2956,
+            "jitter": 0.08049,
+            "bone_var": 0.0,
+            "active_ratio": 1.0,
+            "mean_speed": 0.1483
+          }
+        },
+        "sit": {
+          "file": "tuned/unimate/sit.json",
+          "num_frames": 110,
+          "fps": 30,
+          "gen_sec": 34.521,
+          "type": "native_world_deltas",
+          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "metrics": {
+            "score": -1.2665,
+            "foot_skate": 0.2599,
+            "jitter": 0.02263,
+            "bone_var": 0.0,
+            "active_ratio": 0.963,
+            "mean_speed": 0.0279
+          }
+        },
+        "dance": {
+          "file": "tuned/unimate/dance.json",
+          "num_frames": 110,
+          "fps": 30,
+          "gen_sec": 34.521,
+          "type": "native_world_deltas",
+          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "metrics": {
+            "score": -1.512,
+            "foot_skate": 0.2638,
+            "jitter": 0.03937,
+            "bone_var": 0.0,
+            "active_ratio": 1.0,
+            "mean_speed": 0.04
+          }
+        },
+        "zombie": {
+          "file": "tuned/unimate/zombie.json",
+          "num_frames": 110,
+          "fps": 30,
+          "gen_sec": 34.521,
+          "type": "native_world_deltas",
+          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "metrics": {
+            "score": -1.2769,
+            "foot_skate": 0.2766,
+            "jitter": 0.02012,
+            "bone_var": 0.0,
+            "active_ratio": 1.0,
+            "mean_speed": 0.0259
+          }
+        },
+        "sneak": {
+          "file": "tuned/unimate/sneak.json",
+          "num_frames": 110,
+          "fps": 30,
+          "gen_sec": 34.521,
+          "type": "native_world_deltas",
+          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "metrics": {
+            "score": -2.0545,
+            "foot_skate": 0.5086,
+            "jitter": 0.01733,
+            "bone_var": 0.0,
+            "active_ratio": 1.0,
+            "mean_speed": 0.0182
+          }
+        },
+        "ritual": {
+          "file": "tuned/unimate/ritual.json",
+          "num_frames": 110,
+          "fps": 30,
+          "gen_sec": 34.521,
+          "type": "native_world_deltas",
+          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "metrics": {
+            "score": -6.2338,
+            "foot_skate": 1.3487,
+            "jitter": 0.09075,
+            "bone_var": 0.0,
+            "active_ratio": 1.0,
+            "mean_speed": 0.0998
+          }
+        }
       }
     }
   }

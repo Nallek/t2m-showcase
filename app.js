@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/GLTFLoader.js';
 import * as SkeletonUtils from 'three/addons/SkeletonUtils.js';
-import { MannequinRetargeter, HML_PARENTS } from './retarget.js?v=2';
+import { MannequinRetargeter, HML_PARENTS } from './retarget.js?v=4';
 
 // ---- Scene Setup ----
 const viewport = document.getElementById('viewport');
@@ -149,6 +149,7 @@ const state = {
   manifest: null,
   baseGltf: null,
   mode: 'compare', // 'compare' | 'spotlight'
+  variant: 'tuned', // 'tuned' | 'raw'
   activePromptId: null,
   spotlightModelId: null,
   playing: true,
@@ -158,7 +159,7 @@ const state = {
   showMesh: true,
   currentTime: 0,
   maxDuration: 5.0,
-  clipCache: new Map(), // `${modelId}/${promptId}` -> clipData
+  clipCache: new Map(), // `${variant}/${modelId}/${promptId}` -> clipData
   actors: new Map(),    // modelId -> { meta, container, model, retargeter, pedestal, label, skelVis }
 };
 
@@ -264,10 +265,15 @@ function buildActors(models) {
 }
 
 // ---- Clip Loading ----
-async function loadClip(modelId, promptId) {
-  const key = `${modelId}/${promptId}`;
+function getClipMap(variant) {
+  return state.manifest.variants?.[variant] || state.manifest.clips || {};
+}
+
+async function loadClip(modelId, promptId, variant = state.variant) {
+  const key = `${variant}/${modelId}/${promptId}`;
   if (state.clipCache.has(key)) return state.clipCache.get(key);
-  const entry = state.manifest.clips?.[modelId]?.[promptId];
+  const map = getClipMap(variant);
+  const entry = map?.[modelId]?.[promptId];
   if (!entry) {
     state.clipCache.set(key, null);
     return null;
@@ -283,13 +289,15 @@ async function loadClip(modelId, promptId) {
   return data;
 }
 
-async function selectPrompt(promptId) {
+async function selectPrompt(promptId, { keepTime = false } = {}) {
   state.activePromptId = promptId;
   const p = state.manifest.prompts.find((x) => x.id === promptId);
   if (!p) return;
 
-  document.getElementById('promptCategory').textContent = p.category;
-  document.getElementById('promptText').textContent = `"${p.prompt}"`;
+  const isTuned = state.variant === 'tuned';
+  document.getElementById('promptCategory').textContent = isTuned ? `✦ Tuned · ${p.category}` : `Raw · ${p.category}`;
+  const displayPrompt = isTuned && p.tuned_prompt ? p.tuned_prompt : p.prompt;
+  document.getElementById('promptText').textContent = `"${displayPrompt}"`;
 
   // Highlight sidebar item
   document.querySelectorAll('.prompt-item').forEach((el) => {
@@ -298,11 +306,11 @@ async function selectPrompt(promptId) {
 
   // Load clips for all models in parallel
   const overlay = document.getElementById('loadingOverlay');
-  document.getElementById('loadingText').textContent = `Loading "${p.title}"...`;
+  document.getElementById('loadingText').textContent = `Loading "${p.title}" (${state.variant})...`;
   overlay.classList.remove('hidden');
 
   const modelIds = state.manifest.models.map((m) => m.id);
-  const clips = await Promise.all(modelIds.map((mid) => loadClip(mid, promptId)));
+  const clips = await Promise.all(modelIds.map((mid) => loadClip(mid, promptId, state.variant)));
 
   let maxDur = 0;
   clips.forEach((c) => {
@@ -311,10 +319,11 @@ async function selectPrompt(promptId) {
     if (dur > maxDur) maxDur = dur;
   });
   state.maxDuration = maxDur > 0 ? maxDur : 4.0;
-  state.currentTime = 0;
+  if (!keepTime) state.currentTime = 0;
+  else state.currentTime = state.currentTime % state.maxDuration;
 
   updateSpotlightCard();
-  updateActorFrames(0);
+  updateActorFrames(state.currentTime);
   overlay.classList.add('hidden');
 }
 
@@ -353,7 +362,7 @@ function updateSpotlightCard() {
   const actor = state.actors.get(state.spotlightModelId);
   if (!actor) return;
   const m = actor.meta;
-  const clip = state.clipCache.get(`${m.id}/${state.activePromptId}`);
+  const clip = state.clipCache.get(`${state.variant}/${m.id}/${state.activePromptId}`);
 
   document.getElementById('cardDot').style.background = m.color;
   document.getElementById('cardName').textContent = m.name;
@@ -364,9 +373,15 @@ function updateSpotlightCard() {
   const fps = clip?.fps || '—';
   const frames = clip ? (clip.num_frames || clip.joints?.length || 0) : '—';
   const genTime = clip?._meta?.gen_sec != null ? `${clip._meta.gen_sec.toFixed(2)}s` : '—';
-  const modeStr = clip?.type === 'native_bones' ? 'Native Rig' : 'Retargeted 22J';
+  const modeStr =
+    clip?.type === 'native_world_deltas' ? 'Native 52-Bone' :
+    clip?.type === 'native_bones' ? 'Native Rig' : 'Retargeted 22J';
+  const noteHtml = clip?.tuning_note
+    ? `<div class="card-tuning" style="grid-column: 1 / -1">✦ ${clip.tuning_note}</div>`
+    : '';
 
   statsEl.innerHTML = `
+    ${noteHtml}
     <div class="stat-box"><div class="stat-k">Frames / FPS</div><div class="stat-v">${frames} @ ${fps}</div></div>
     <div class="stat-box"><div class="stat-k">Gen Time</div><div class="stat-v">${genTime}</div></div>
     <div class="stat-box"><div class="stat-k">Rig Driving</div><div class="stat-v">${modeStr}</div></div>
@@ -377,7 +392,7 @@ function updateSpotlightCard() {
 
 function updateActorFrames(timeSec) {
   for (const [mid, actor] of state.actors.entries()) {
-    const clip = state.clipCache.get(`${mid}/${state.activePromptId}`);
+    const clip = state.clipCache.get(`${state.variant}/${mid}/${state.activePromptId}`);
     actor.model.visible = state.showMesh && !!clip;
     actor.skelVis.group.visible = state.showSkeleton && !!clip;
 
@@ -392,7 +407,29 @@ function updateActorFrames(timeSec) {
     const localTime = clipDur > 0 ? (timeSec % clipDur) : 0;
     const frameFloat = Math.min(totalFrames - 1, localTime * fps);
 
-    if (clip.type === 'native_bones') {
+    if (clip.type === 'native_world_deltas') {
+      actor.retargeter.applyNativeWorldDeltasFrame(clip, frameFloat, { inPlace: state.inPlace });
+      if (state.showSkeleton) {
+        const pts = [];
+        const tmpV = new THREE.Vector3();
+        const boneKeys = [
+          'hips','thighL','thighR','spine1','shinL','shinR','spine2','footL','footR',
+          'spine3','toeL','toeR','neck','shoulderL','shoulderR','head',
+          'upperArmL','upperArmR','forearmL','forearmR','handL','handR'
+        ];
+        for (const k of boneKeys) {
+          const b = actor.retargeter.bones[k];
+          if (b) {
+            b.getWorldPosition(tmpV);
+            actor.container.worldToLocal(tmpV);
+            pts.push([tmpV.x, tmpV.y, tmpV.z]);
+          } else {
+            pts.push([0, 0, 0]);
+          }
+        }
+        actor.skelVis.updateFromPoints(pts);
+      }
+    } else if (clip.type === 'native_bones') {
       actor.retargeter.applyNativeBoneFrame(clip, frameFloat, { inPlace: state.inPlace });
       if (state.showSkeleton) {
         // Compute world joint positions from the 22 mannequin bones
@@ -532,6 +569,18 @@ document.getElementById('btnSpotlight').onclick = () => {
   }
   updateLayout();
 };
+
+function setVariant(v) {
+  if (state.variant === v) return;
+  state.variant = v;
+  document.getElementById('btnTuned').classList.toggle('active', v === 'tuned');
+  document.getElementById('btnRaw').classList.toggle('active', v === 'raw');
+  if (state.activePromptId) {
+    selectPrompt(state.activePromptId, { keepTime: true });
+  }
+}
+document.getElementById('btnTuned').onclick = () => setVariant('tuned');
+document.getElementById('btnRaw').onclick = () => setVariant('raw');
 
 const btnInPlace = document.getElementById('btnInPlace');
 btnInPlace.onclick = () => {
