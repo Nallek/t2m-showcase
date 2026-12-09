@@ -119,7 +119,12 @@ function drawLabelCanvas(canvas, title, subtitle, accentHex, audit, score) {
   const auditTag = audit ? (audit.passed ? '✓ PASS' : `✗ FAIL (${audit.num_violations})`) : '';
   ctx.fillStyle = '#94a3b8';
   ctx.font = '21px Inter, Segoe UI, sans-serif';
-  ctx.fillText(score ? `Acc ${Math.round(score.accuracy)}/50 · Nat ${Math.round(score.naturalness)}/50` : subtitle, 80, 103);
+  const scoreSub = score
+    ? (score.record
+        ? `👁️ ${score.record} · Match ${Math.round(score.accuracy)} · Qual ${Math.round(score.naturalness)}`
+        : `Acc ${Math.round(score.accuracy)}/50 · Nat ${Math.round(score.naturalness)}/50`)
+    : subtitle;
+  ctx.fillText(scoreSub, 80, 103);
 
   if (auditTag) {
     ctx.font = 'bold 19px Inter, Segoe UI, sans-serif';
@@ -274,6 +279,7 @@ function buildActors(models) {
       if (obj.isMesh) {
         obj.castShadow = true;
         obj.receiveShadow = true;
+        obj.frustumCulled = false;
         obj.userData.modelId = meta.id;
         // Clone materials so each mannequin gets its model's subtle accent on joints
         if (obj.material) {
@@ -325,7 +331,7 @@ async function loadClip(modelId, promptId, variant = state.variant) {
     state.clipCache.set(key, null);
     return null;
   }
-  const resp = await fetch(`./data/${entry.file}?v=8`);
+  const resp = await fetch(`./data/${entry.file}?v=9`);
   if (!resp.ok) {
     state.clipCache.set(key, null);
     return null;
@@ -428,7 +434,9 @@ function updateAuditBadges() {
       }
       if (sub && score && audit) {
         const icon = audit.passed ? '✓' : '✗';
-        sub.textContent = `${icon} Acc ${Math.round(score.accuracy)} · Nat ${Math.round(score.naturalness)} · ${m.short_arch}`;
+        sub.textContent = score.record
+          ? `${icon} ${score.record} · M${Math.round(score.accuracy)} Q${Math.round(score.naturalness)} · ${m.short_arch}`
+          : `${icon} Acc ${Math.round(score.accuracy)} · Nat ${Math.round(score.naturalness)} · ${m.short_arch}`;
       }
       listEl.appendChild(btn);
     }
@@ -490,27 +498,41 @@ function updateSpotlightCard() {
   if (score) {
     const accPct = Math.round((score.accuracy / 50) * 100);
     const natPct = Math.round((score.naturalness / 50) * 100);
-    const rankStr = score.is_winner ? '👑 #1 Best Pick' : `Rank #${score.rank} of 5`;
+    const recTag = score.record ? ` · ${score.record}` : '';
+    const rankStr = score.is_winner ? `👑 #1 Visual Pick${recTag}` : `Rank #${score.rank} of 5${recTag}`;
     const bd = score.breakdown || {};
+    const isVlm = !!score.record;
+    const judgeTag = score.judge ? `<div class="judge-tag">👁️ ${score.judge}</div>` : '';
+    const critHtml = score.critique ? `<div class="vlm-critique">“${score.critique}”</div>` : '';
+    const accLabel = isVlm ? 'Visual Prompt Match' : `Prompt Accuracy (Match #${score.prompt_rank}/10)`;
+    const natLabel = isVlm ? 'Visual Quality & Naturalness' : 'Physical Naturalness';
+    const subGridHtml = isVlm
+      ? `<span>VLM Match: ${bd.vlm_match ?? '—'}/50</span>
+         <span>VLM Quality: ${bd.vlm_quality ?? '—'}/50</span>
+         <span>A/B Strength: ${bd.bt_strength ?? '—'}%</span>
+         <span>Anatomy: ${bd.anatomy ?? '—'}/18</span>`
+      : `<span>Anatomy: ${bd.anatomy ?? '—'}/18</span>
+         <span>Foot Contact: ${bd.foot_contact ?? '—'}/12</span>
+         <span>Smoothness: ${bd.smoothness ?? '—'}/10</span>
+         <span>Balance: ${bd.balance ?? '—'}/10</span>`;
     scoreHtml = `
       <div class="score-panel">
         <div class="score-top">
           <div class="score-big">${score.total}<span>/100</span></div>
           <div class="score-rank">${rankStr}</div>
         </div>
+        ${judgeTag}
+        ${critHtml}
         <div class="bar-row">
-          <div class="bar-head"><span>Prompt Accuracy (Match #${score.prompt_rank}/10)</span><strong>${score.accuracy.toFixed(1)} / 50</strong></div>
+          <div class="bar-head"><span>${accLabel}</span><strong>${score.accuracy.toFixed(1)} / 50</strong></div>
           <div class="bar-track"><div class="bar-fill acc" style="width:${accPct}%"></div></div>
         </div>
         <div class="bar-row">
-          <div class="bar-head"><span>Physical Naturalness</span><strong>${score.naturalness.toFixed(1)} / 50</strong></div>
+          <div class="bar-head"><span>${natLabel}</span><strong>${score.naturalness.toFixed(1)} / 50</strong></div>
           <div class="bar-track"><div class="bar-fill nat" style="width:${natPct}%"></div></div>
         </div>
         <div class="sub-grid">
-          <span>Anatomy: ${bd.anatomy ?? '—'}/18</span>
-          <span>Foot Contact: ${bd.foot_contact ?? '—'}/12</span>
-          <span>Smoothness: ${bd.smoothness ?? '—'}/10</span>
-          <span>Balance: ${bd.balance ?? '—'}/10</span>
+          ${subGridHtml}
         </div>
       </div>
     `;
@@ -844,7 +866,7 @@ async function init() {
     const loader = new GLTFLoader();
     const [gltf, manifestResp] = await Promise.all([
       loader.loadAsync('./assets/mannequin_cc0.glb'),
-      fetch('./data/manifest.json?v=8'),
+      fetch('./data/manifest.json?v=9'),
     ]);
     state.baseGltf = gltf;
     state.manifest = await manifestResp.json();
