@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Text-to-Motion 3D Showcase — CC0 Humanoid Benchmark</title>
-  <link rel="stylesheet" href="./style.css?v=10" />
+  <link rel="stylesheet" href="./style.css?v=11" />
   <script type="importmap">
   {
     "imports": {
@@ -22,7 +22,7 @@
       <div class="brand">
         <span class="dot"></span>
         <div>
-          <h1>Text-to-Motion 3D Showcase</h1>
+          <h1 class="brand-title"><span class="desktop-only">Text-to-Motion 3D Showcase</span><span class="mobile-only-inline">T2M 3D</span></h1>
           <p class="subtitle">CC0 Quaternius Mannequin · Local RTX 3060 Ti Benchmark</p>
         </div>
       </div>
@@ -32,22 +32,22 @@
         <button id="btnBatch1" class="seg-btn" title="Original 10 actions (Strict + Raw)">10 Classic</button>
       </div>
 
-      <div class="mode-switch">
+      <div class="mode-switch desktop-only-flex">
         <button id="btnCompare" class="seg-btn active" title="View all models side-by-side">Side-by-Side</button>
         <button id="btnSpotlight" class="seg-btn" title="Focus on a single model">Spotlight</button>
       </div>
 
-      <div class="mode-switch variant-switch">
-        <button id="btnStrict" class="seg-btn active" title="Zero self-clipping + strict anatomical ROM gate + MARDM Ultra 32-step search & edit inpainting">🛡️ Strict</button>
+      <div class="mode-switch variant-switch desktop-only-flex">
+        <button id="btnStrict" class="seg-btn active" title="Zero self-clipping + strict anatomical ROM gate">🛡️ Strict</button>
         <button id="btnRaw" class="seg-btn" title="Unfiltered single-seed baseline outputs with live biomechanics audit">Raw</button>
       </div>
 
       <div class="quick-toggles">
-        <button id="btnSortScore" class="pill-btn active" title="Sort pedestals left-to-right by 0-100 score">👑 Rank Order</button>
-        <button id="btnInPlace" class="pill-btn active" title="Lock root XZ position to pedestal center">In-Place</button>
-        <button id="btnSkeleton" class="pill-btn" title="Show raw 3D joint skeleton overlay">Skeleton</button>
-        <button id="btnMesh" class="pill-btn active" title="Show CC0 rigged mannequin mesh">Mesh</button>
-        <button id="btnMenu" class="pill-btn mobile-only" title="Toggle prompts panel">Prompts</button>
+        <button id="btnSortScore" class="pill-btn active desktop-only" title="Sort pedestals left-to-right by 0-100 score">👑 Rank Order</button>
+        <button id="btnInPlace" class="pill-btn active desktop-only" title="Lock root XZ position to pedestal center">In-Place</button>
+        <button id="btnSkeleton" class="pill-btn desktop-only" title="Show raw 3D joint skeleton overlay">Skeleton</button>
+        <button id="btnMesh" class="pill-btn active desktop-only" title="Show CC0 rigged mannequin mesh">Mesh</button>
+        <button id="btnMenu" class="pill-btn mobile-only" title="Open prompts & view options">☰ Prompts</button>
       </div>
     </header>
 
@@ -61,6 +61,16 @@
         <div class="panel-section">
           <div class="section-label">Models <span class="hint">(click to spotlight)</span></div>
           <div id="modelList" class="model-list"></div>
+        </div>
+
+        <div class="panel-section mobile-drawer-controls">
+          <div class="section-label">Display Options</div>
+          <div class="cam-grid">
+            <button id="mBtnInPlace" class="cam-btn active">In-Place: ON</button>
+            <button id="mBtnSkeleton" class="cam-btn">Skeleton: OFF</button>
+            <button id="mBtnStrictRaw" class="cam-btn">Mode: Strict</button>
+            <button id="mBtnAll5" class="cam-btn">View: 1 Model</button>
+          </div>
         </div>
 
         <div class="panel-section">
@@ -80,11 +90,14 @@
       </aside>
 
       <main class="stage-wrap">
+        <div id="mobileModelBar" class="mobile-model-bar"></div>
         <div id="viewport" class="viewport"></div>
 
         <div id="promptBanner" class="prompt-banner">
+          <button id="btnPrevPrompt" class="banner-step mobile-only-inline" title="Previous prompt">◀</button>
           <span id="promptCategory" class="badge">Basic</span>
           <span id="promptText" class="prompt-text">Loading showcase...</span>
+          <button id="btnNextPrompt" class="banner-step mobile-only-inline" title="Next prompt">▶</button>
         </div>
 
         <div id="spotlightCard" class="spotlight-card hidden">
@@ -94,9 +107,19 @@
               <h2 id="cardName">Model</h2>
               <div id="cardArch" class="card-arch">Architecture</div>
             </div>
+            <button id="btnCloseCard" class="card-close mobile-only" title="Close details">✕</button>
           </div>
           <p id="cardDesc" class="card-desc"></p>
           <div id="cardStats" class="card-stats"></div>
+        </div>
+
+        <div id="mobileInfoBar" class="mobile-info-bar">
+          <button id="btnPrevModel" class="m-nav-btn" title="Previous model">◀</button>
+          <button id="btnMobileDetails" class="m-info-main" title="Tap for score & critique details">
+            <span id="mInfoTitle">Loading...</span>
+            <span id="mInfoSub" class="m-info-sub">Tap for breakdown ⓘ</span>
+          </button>
+          <button id="btnNextModel" class="m-nav-btn" title="Next model">▶</button>
         </div>
 
         <div id="loadingOverlay" class="loading-overlay">
@@ -124,6 +147,6 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=10"></script>
+  <script type="module" src="./app.js?v=11"></script>
 </body>
 </html>

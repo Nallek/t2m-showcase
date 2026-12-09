@@ -169,7 +169,7 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.0,
+          "max_clip_cm": 0.39,
           "summary": "PASS (0 violations)",
           "violations": []
         },
@@ -849,7 +849,7 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.0,
+          "max_clip_cm": 0.3,
           "summary": "PASS (0 violations)",
           "violations": []
         },
@@ -975,7 +975,7 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.0,
+          "max_clip_cm": 0.11,
           "summary": "PASS (0 violations)",
           "violations": []
         },
@@ -1188,21 +1188,21 @@
           "passed": false,
           "num_violations": 2,
           "max_clip_cm": 0.0,
-          "summary": "FAIL (2 issues \u00b7 worst: waist axial twist 172\u00b0 > 90\u00b0 (13f))",
+          "summary": "FAIL (2 issues \u00b7 worst: waist axial twist 174\u00b0 > 90\u00b0 (16f))",
           "violations": [
             {
               "rule": "NO_BROKEN_SPINE_OR_NECK",
-              "detail": "waist axial twist 172\u00b0 > 90\u00b0 (13f)",
-              "frame": 41,
-              "severity": 82.4,
-              "count": 13
+              "detail": "waist axial twist 174\u00b0 > 90\u00b0 (16f)",
+              "frame": 19,
+              "severity": 84.3,
+              "count": 16
             },
             {
               "rule": "NO_BONE_STRETCHING",
-              "detail": "neck length changed 28% (3f)",
+              "detail": "neck length changed 16% (1f)",
               "frame": 20,
-              "severity": 28.2,
-              "count": 3
+              "severity": 15.5,
+              "count": 1
             }
           ]
         },
@@ -1251,7 +1251,7 @@
               "rule": "NO_BROKEN_SPINE_OR_NECK",
               "detail": "waist axial twist 178\u00b0 > 90\u00b0 (48f)",
               "frame": 38,
-              "severity": 87.7,
+              "severity": 87.6,
               "count": 48
             }
           ]
@@ -1758,7 +1758,7 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.0,
+          "max_clip_cm": 0.48,
           "summary": "PASS (0 violations)",
           "violations": []
         },
@@ -2096,7 +2096,7 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.0,
+          "max_clip_cm": 0.37,
           "summary": "PASS (0 violations)",
           "violations": []
         },
@@ -2125,8 +2125,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 44.335,
-        "type": "native_world_deltas",
-        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -2.4963,
           "foot_skate": 0.0763,
@@ -2138,7 +2138,7 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.7,
+          "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
         },
@@ -2262,11 +2262,19 @@
           "raw_max_clip_cm": 0.67
         },
         "audit": {
-          "passed": true,
-          "num_violations": 0,
+          "passed": false,
+          "num_violations": 1,
           "max_clip_cm": 0.0,
-          "summary": "PASS (0 violations)",
-          "violations": []
+          "summary": "FAIL (1 issues \u00b7 worst: body clips floor by 6.3cm (60f))",
+          "violations": [
+            {
+              "rule": "NO_FLOOR_CLIP_OR_TELEPORT",
+              "detail": "body clips floor by 6.3cm (60f)",
+              "frame": 1,
+              "severity": 6.3,
+              "count": 60
+            }
+          ]
         },
         "score": {
           "total": 46,
@@ -2303,9 +2311,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 4,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (4 issues \u00b7 worst: head length changed 21% (2f))",
+            "num_violations": 6,
+            "max_clip_cm": 1.26,
+            "summary": "FAIL (6 issues \u00b7 worst: head length changed 21% (2f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -2366,7 +2374,7 @@
           "audit": {
             "passed": false,
             "num_violations": 4,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.2,
             "summary": "FAIL (4 issues \u00b7 worst: R_forearm length changed 21% (1f))",
             "violations": [
               {
@@ -2427,9 +2435,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 3,
-            "max_clip_cm": 0.93,
-            "summary": "FAIL (3 issues \u00b7 worst: R_forearm length changed 23% (8f))",
+            "num_violations": 9,
+            "max_clip_cm": 6.43,
+            "summary": "FAIL (9 issues \u00b7 worst: R_forearm length changed 23% (8f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -2451,6 +2459,13 @@
                 "frame": 7,
                 "severity": 17.5,
                 "count": 2
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_hand clips torso_upper by 6.4cm (6f)",
+                "frame": 28,
+                "severity": 6.43,
+                "count": 6
               }
             ]
           },
@@ -2482,9 +2497,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 5,
-            "max_clip_cm": 4.53,
-            "summary": "FAIL (5 issues \u00b7 worst: R_shin length changed 31% (13f))",
+            "num_violations": 7,
+            "max_clip_cm": 8.72,
+            "summary": "FAIL (7 issues \u00b7 worst: R_shin length changed 31% (13f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -2544,9 +2559,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 2,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (2 issues \u00b7 worst: head length changed 19% (2f))",
+            "num_violations": 3,
+            "max_clip_cm": 1.8,
+            "summary": "FAIL (3 issues \u00b7 worst: head length changed 19% (2f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -2561,6 +2576,13 @@
                 "frame": 12,
                 "severity": 12.9,
                 "count": 1
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_thigh clips R_thigh by 1.8cm (18f)",
+                "frame": 25,
+                "severity": 1.8,
+                "count": 18
               }
             ]
           },
@@ -2592,9 +2614,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 14,
-            "max_clip_cm": 6.7,
-            "summary": "FAIL (14 issues \u00b7 worst: head length changed 57% (42f))",
+            "num_violations": 20,
+            "max_clip_cm": 12.46,
+            "summary": "FAIL (20 issues \u00b7 worst: head length changed 57% (42f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -2709,9 +2731,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 7,
-            "max_clip_cm": 5.31,
-            "summary": "FAIL (7 issues \u00b7 worst: L_forearm length changed 24% (7f))",
+            "num_violations": 9,
+            "max_clip_cm": 7.84,
+            "summary": "FAIL (9 issues \u00b7 worst: L_forearm length changed 24% (7f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -2772,7 +2794,7 @@
           "audit": {
             "passed": false,
             "num_violations": 2,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.14,
             "summary": "FAIL (2 issues \u00b7 worst: R_forearm length changed 26% (4f))",
             "violations": [
               {
@@ -2819,9 +2841,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 10,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (10 issues \u00b7 worst: L_shin length changed 34% (3f))",
+            "num_violations": 11,
+            "max_clip_cm": 1.92,
+            "summary": "FAIL (11 issues \u00b7 worst: L_shin length changed 34% (3f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -2882,11 +2904,26 @@
           "tuning_note": null,
           "metrics": null,
           "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 0.66,
+            "summary": "FAIL (2 issues \u00b7 worst: L_hand clips L_thigh by 0.7cm (1f))",
+            "violations": [
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_hand clips L_thigh by 0.7cm (1f)",
+                "frame": 51,
+                "severity": 0.66,
+                "count": 1
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_thigh clips R_thigh by 0.5cm (1f)",
+                "frame": 72,
+                "severity": 0.51,
+                "count": 1
+              }
+            ]
           },
           "score": {
             "total": 81,
@@ -2915,11 +2952,19 @@
           "tuning_note": null,
           "metrics": null,
           "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 2.16,
+            "summary": "FAIL (1 issues \u00b7 worst: L_thigh clips R_thigh by 2.2cm (9f))",
+            "violations": [
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_thigh clips R_thigh by 2.2cm (9f)",
+                "frame": 37,
+                "severity": 2.16,
+                "count": 9
+              }
+            ]
           },
           "score": {
             "total": 93,
@@ -2997,9 +3042,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 7,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (7 issues \u00b7 worst: R_shin length changed 35% (3f))",
+            "num_violations": 10,
+            "max_clip_cm": 2.57,
+            "summary": "FAIL (10 issues \u00b7 worst: R_shin length changed 35% (3f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3059,9 +3104,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 2,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (2 issues \u00b7 worst: R_forearm length changed 14% (1f))",
+            "num_violations": 3,
+            "max_clip_cm": 1.52,
+            "summary": "FAIL (3 issues \u00b7 worst: R_forearm length changed 14% (1f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3076,6 +3121,13 @@
                 "frame": 21,
                 "severity": 12.0,
                 "count": 1
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_hand clips R_thigh by 1.5cm (2f)",
+                "frame": 21,
+                "severity": 1.52,
+                "count": 2
               }
             ]
           },
@@ -3107,9 +3159,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 14,
-            "max_clip_cm": 11.94,
-            "summary": "FAIL (14 issues \u00b7 worst: L_thigh length changed 63% (24f))",
+            "num_violations": 28,
+            "max_clip_cm": 16.54,
+            "summary": "FAIL (28 issues \u00b7 worst: L_thigh length changed 63% (24f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3202,9 +3254,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 11,
-            "max_clip_cm": 5.54,
-            "summary": "FAIL (11 issues \u00b7 worst: R_forearm length changed 37% (22f))",
+            "num_violations": 18,
+            "max_clip_cm": 19.57,
+            "summary": "FAIL (18 issues \u00b7 worst: R_forearm length changed 37% (22f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3264,9 +3316,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 3,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (3 issues \u00b7 worst: L_upper_arm length changed 21% (16f))",
+            "num_violations": 5,
+            "max_clip_cm": 2.02,
+            "summary": "FAIL (5 issues \u00b7 worst: L_upper_arm length changed 21% (16f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3288,6 +3340,13 @@
                 "frame": 41,
                 "severity": 16.4,
                 "count": 10
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_shin clips R_shin by 2.0cm (3f)",
+                "frame": 11,
+                "severity": 2.02,
+                "count": 3
               }
             ]
           },
@@ -3319,37 +3378,37 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 5,
-            "max_clip_cm": 6.35,
-            "summary": "FAIL (5 issues \u00b7 worst: L_forearm clips L_thigh by 6.4cm (3f))",
+            "num_violations": 7,
+            "max_clip_cm": 10.35,
+            "summary": "FAIL (7 issues \u00b7 worst: L_forearm clips L_thigh by 10.4cm (17f))",
             "violations": [
               {
                 "rule": "NO_SELF_CLIPPING",
-                "detail": "L_forearm clips L_thigh by 6.4cm (3f)",
+                "detail": "L_forearm clips L_thigh by 10.4cm (17f)",
                 "frame": 17,
-                "severity": 6.35,
-                "count": 3
+                "severity": 10.35,
+                "count": 17
               },
               {
                 "rule": "NO_SELF_CLIPPING",
-                "detail": "L_forearm clips L_shin by 4.2cm (1f)",
-                "frame": 18,
-                "severity": 4.21,
-                "count": 1
-              },
-              {
-                "rule": "NO_SELF_CLIPPING",
-                "detail": "R_forearm clips R_thigh by 4.0cm (4f)",
+                "detail": "R_upper_arm clips R_thigh by 8.4cm (13f)",
                 "frame": 0,
-                "severity": 4.03,
-                "count": 4
+                "severity": 8.36,
+                "count": 13
               },
               {
                 "rule": "NO_SELF_CLIPPING",
-                "detail": "R_upper_arm clips R_thigh by 4.0cm (4f)",
+                "detail": "L_upper_arm clips L_thigh by 7.9cm (19f)",
                 "frame": 0,
-                "severity": 3.96,
-                "count": 4
+                "severity": 7.94,
+                "count": 19
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_forearm clips R_thigh by 7.7cm (18f)",
+                "frame": 0,
+                "severity": 7.71,
+                "count": 18
               }
             ]
           },
@@ -3384,7 +3443,7 @@
           "audit": {
             "passed": false,
             "num_violations": 2,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.39,
             "summary": "FAIL (2 issues \u00b7 worst: spine1 length changed 31% (20f))",
             "violations": [
               {
@@ -3431,9 +3490,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 1,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (1 issues \u00b7 worst: spine1 length changed 38% (22f))",
+            "num_violations": 2,
+            "max_clip_cm": 0.52,
+            "summary": "FAIL (2 issues \u00b7 worst: spine1 length changed 38% (22f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3441,6 +3500,13 @@
                 "frame": 26,
                 "severity": 37.7,
                 "count": 22
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_forearm clips torso_lower by 0.5cm (3f)",
+                "frame": 10,
+                "severity": 0.52,
+                "count": 3
               }
             ]
           },
@@ -3472,9 +3538,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 2,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (2 issues \u00b7 worst: spine1 length changed 33% (39f))",
+            "num_violations": 4,
+            "max_clip_cm": 1.91,
+            "summary": "FAIL (4 issues \u00b7 worst: spine1 length changed 33% (39f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3489,6 +3555,20 @@
                 "frame": 17,
                 "severity": 16.8,
                 "count": 1
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_forearm clips torso_upper by 1.9cm (4f)",
+                "frame": 20,
+                "severity": 1.91,
+                "count": 4
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_hand clips torso_upper by 1.7cm (3f)",
+                "frame": 20,
+                "severity": 1.69,
+                "count": 3
               }
             ]
           },
@@ -3520,9 +3600,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 3,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (3 issues \u00b7 worst: spine1 length changed 43% (38f))",
+            "num_violations": 6,
+            "max_clip_cm": 11.97,
+            "summary": "FAIL (6 issues \u00b7 worst: spine1 length changed 43% (38f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3544,6 +3624,13 @@
                 "frame": 24,
                 "severity": 16.8,
                 "count": 6
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_hand clips R_thigh by 12.0cm (9f)",
+                "frame": 23,
+                "severity": 11.97,
+                "count": 9
               }
             ]
           },
@@ -3732,9 +3819,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 3,
-            "max_clip_cm": 5.02,
-            "summary": "FAIL (3 issues \u00b7 worst: spine1 length changed 26% (9f))",
+            "num_violations": 15,
+            "max_clip_cm": 10.61,
+            "summary": "FAIL (15 issues \u00b7 worst: spine1 length changed 26% (9f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3745,17 +3832,24 @@
               },
               {
                 "rule": "NO_SELF_CLIPPING",
-                "detail": "L_forearm clips R_forearm by 5.0cm (7f)",
-                "frame": 16,
-                "severity": 5.02,
-                "count": 7
+                "detail": "L_hand clips R_hand by 10.6cm (32f)",
+                "frame": 31,
+                "severity": 10.61,
+                "count": 32
               },
               {
                 "rule": "NO_SELF_CLIPPING",
-                "detail": "R_forearm clips torso_lower by 2.0cm (1f)",
-                "frame": 72,
-                "severity": 2.04,
-                "count": 1
+                "detail": "R_hand clips L_forearm by 10.0cm (30f)",
+                "frame": 33,
+                "severity": 10.0,
+                "count": 30
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_hand clips torso_lower by 7.7cm (9f)",
+                "frame": 73,
+                "severity": 7.69,
+                "count": 9
               }
             ]
           },
@@ -3835,9 +3929,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 3,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (3 issues \u00b7 worst: spine1 length changed 143% (41f))",
+            "num_violations": 4,
+            "max_clip_cm": 1.05,
+            "summary": "FAIL (4 issues \u00b7 worst: spine1 length changed 143% (41f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3859,6 +3953,13 @@
                 "frame": 31,
                 "severity": 14.5,
                 "count": 5
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_thigh clips R_thigh by 1.1cm (8f)",
+                "frame": 23,
+                "severity": 1.05,
+                "count": 8
               }
             ]
           },
@@ -3891,11 +3992,26 @@
           "tuning_note": null,
           "metrics": null,
           "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 1.28,
+            "summary": "FAIL (2 issues \u00b7 worst: L_thigh clips R_thigh by 1.3cm (9f))",
+            "violations": [
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_thigh clips R_thigh by 1.3cm (9f)",
+                "frame": 4,
+                "severity": 1.28,
+                "count": 9
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_shin clips R_shin by 0.5cm (1f)",
+                "frame": 16,
+                "severity": 0.51,
+                "count": 1
+              }
+            ]
           },
           "score": {
             "total": 81,
@@ -3925,9 +4041,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 4,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (4 issues \u00b7 worst: R_forearm length changed 18% (12f))",
+            "num_violations": 9,
+            "max_clip_cm": 3.34,
+            "summary": "FAIL (9 issues \u00b7 worst: R_forearm length changed 18% (12f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -3987,9 +4103,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 6,
-            "max_clip_cm": 0.22,
-            "summary": "FAIL (6 issues \u00b7 worst: L_upper_arm length changed 64% (36f))",
+            "num_violations": 14,
+            "max_clip_cm": 6.85,
+            "summary": "FAIL (14 issues \u00b7 worst: L_upper_arm length changed 64% (36f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -4050,7 +4166,7 @@
           "audit": {
             "passed": false,
             "num_violations": 8,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.46,
             "summary": "FAIL (8 issues \u00b7 worst: R_shin length changed 36% (12f))",
             "violations": [
               {
@@ -4110,11 +4226,19 @@
           "tuning_note": null,
           "metrics": null,
           "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 0.67,
+            "summary": "FAIL (1 issues \u00b7 worst: L_thigh clips R_thigh by 0.7cm (5f))",
+            "violations": [
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_thigh clips R_thigh by 0.7cm (5f)",
+                "frame": 24,
+                "severity": 0.67,
+                "count": 5
+              }
+            ]
           },
           "score": {
             "total": 92,
@@ -4144,9 +4268,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 7,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (7 issues \u00b7 worst: head length changed 21% (7f))",
+            "num_violations": 12,
+            "max_clip_cm": 2.8,
+            "summary": "FAIL (12 issues \u00b7 worst: head length changed 21% (7f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -4247,9 +4371,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 22,
-            "max_clip_cm": 10.9,
-            "summary": "FAIL (22 issues \u00b7 worst: R_forearm length changed 63% (78f))",
+            "num_violations": 33,
+            "max_clip_cm": 16.2,
+            "summary": "FAIL (33 issues \u00b7 worst: R_forearm length changed 63% (78f))",
             "violations": [
               {
                 "rule": "NO_BONE_STRETCHING",
@@ -4413,11 +4537,19 @@
           "tuning_note": null,
           "metrics": null,
           "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 0.96,
+            "summary": "FAIL (1 issues \u00b7 worst: L_shin clips R_shin by 1.0cm (1f))",
+            "violations": [
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_shin clips R_shin by 1.0cm (1f)",
+                "frame": 41,
+                "severity": 0.96,
+                "count": 1
+              }
+            ]
           },
           "score": {
             "total": 68,
@@ -4447,15 +4579,36 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 1,
-            "max_clip_cm": 2.46,
-            "summary": "FAIL (1 issues \u00b7 worst: L_shin clips R_foot by 2.5cm (1f))",
+            "num_violations": 5,
+            "max_clip_cm": 5.26,
+            "summary": "FAIL (5 issues \u00b7 worst: L_shin clips R_foot by 5.3cm (2f))",
             "violations": [
               {
                 "rule": "NO_SELF_CLIPPING",
-                "detail": "L_shin clips R_foot by 2.5cm (1f)",
+                "detail": "L_shin clips R_foot by 5.3cm (2f)",
                 "frame": 11,
-                "severity": 2.46,
+                "severity": 5.26,
+                "count": 2
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_shin clips R_shin by 3.7cm (2f)",
+                "frame": 11,
+                "severity": 3.67,
+                "count": 2
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_thigh clips R_shin by 2.7cm (1f)",
+                "frame": 11,
+                "severity": 2.75,
+                "count": 1
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_thigh clips R_thigh by 1.7cm (1f)",
+                "frame": 9,
+                "severity": 1.67,
                 "count": 1
               }
             ]
@@ -4487,11 +4640,26 @@
           "tuning_note": null,
           "metrics": null,
           "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 2.89,
+            "summary": "FAIL (2 issues \u00b7 worst: L_hand clips R_upper_arm by 2.9cm (8f))",
+            "violations": [
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_hand clips R_upper_arm by 2.9cm (8f)",
+                "frame": 18,
+                "severity": 2.89,
+                "count": 8
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_hand clips R_forearm by 1.7cm (1f)",
+                "frame": 18,
+                "severity": 1.71,
+                "count": 1
+              }
+            ]
           },
           "score": {
             "total": 74,
@@ -4521,9 +4689,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 1,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (1 issues \u00b7 worst: R shoulder hyperextended backward (3f))",
+            "num_violations": 4,
+            "max_clip_cm": 6.02,
+            "summary": "FAIL (4 issues \u00b7 worst: R shoulder hyperextended backward (3f))",
             "violations": [
               {
                 "rule": "NO_DISLOCATED_LIMB",
@@ -4531,6 +4699,27 @@
                 "frame": 23,
                 "severity": 73.9,
                 "count": 3
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_hand clips R_hand by 6.0cm (7f)",
+                "frame": 59,
+                "severity": 6.02,
+                "count": 7
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_hand clips L_forearm by 5.9cm (7f)",
+                "frame": 59,
+                "severity": 5.86,
+                "count": 7
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_forearm clips torso_upper by 0.5cm (1f)",
+                "frame": 0,
+                "severity": 0.53,
+                "count": 1
               }
             ]
           },
@@ -4562,9 +4751,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 1,
-            "max_clip_cm": 0.0,
-            "summary": "FAIL (1 issues \u00b7 worst: body clips floor by 7.6cm (3f))",
+            "num_violations": 2,
+            "max_clip_cm": 7.53,
+            "summary": "FAIL (2 issues \u00b7 worst: body clips floor by 7.6cm (3f))",
             "violations": [
               {
                 "rule": "NO_FLOOR_CLIP_OR_TELEPORT",
@@ -4572,6 +4761,13 @@
                 "frame": 53,
                 "severity": 7.6,
                 "count": 3
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_hand clips head by 7.5cm (5f)",
+                "frame": 17,
+                "severity": 7.53,
+                "count": 5
               }
             ]
           },
@@ -4603,9 +4799,9 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 2,
-            "max_clip_cm": 1.46,
-            "summary": "FAIL (2 issues \u00b7 worst: R knee hyperextended backward 124\u00b0 (9f))",
+            "num_violations": 3,
+            "max_clip_cm": 6.3,
+            "summary": "FAIL (3 issues \u00b7 worst: R knee hyperextended backward 124\u00b0 (9f))",
             "violations": [
               {
                 "rule": "NO_HYPEREXTENDED_KNEE",
@@ -4620,6 +4816,13 @@
                 "frame": 59,
                 "severity": 117.5,
                 "count": 22
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_shin clips torso_upper by 6.3cm (12f)",
+                "frame": 57,
+                "severity": 6.3,
+                "count": 12
               }
             ]
           },
@@ -4684,37 +4887,37 @@
           "metrics": null,
           "audit": {
             "passed": false,
-            "num_violations": 4,
-            "max_clip_cm": 7.75,
-            "summary": "FAIL (4 issues \u00b7 worst: L_shin clips R_shin by 7.8cm (5f))",
+            "num_violations": 16,
+            "max_clip_cm": 10.55,
+            "summary": "FAIL (16 issues \u00b7 worst: L_shin clips R_shin by 10.6cm (8f))",
             "violations": [
               {
                 "rule": "NO_SELF_CLIPPING",
-                "detail": "L_shin clips R_shin by 7.8cm (5f)",
+                "detail": "L_shin clips R_shin by 10.6cm (8f)",
                 "frame": 37,
-                "severity": 7.75,
-                "count": 5
+                "severity": 10.55,
+                "count": 8
               },
               {
                 "rule": "NO_SELF_CLIPPING",
-                "detail": "L_foot clips R_foot by 3.7cm (1f)",
-                "frame": 38,
-                "severity": 3.72,
-                "count": 1
-              },
-              {
-                "rule": "NO_SELF_CLIPPING",
-                "detail": "L_shin clips R_foot by 3.1cm (1f)",
-                "frame": 38,
-                "severity": 3.1,
-                "count": 1
-              },
-              {
-                "rule": "NO_SELF_CLIPPING",
-                "detail": "R_forearm clips torso_upper by 1.5cm (1f)",
+                "detail": "R_hand clips torso_upper by 9.6cm (8f)",
                 "frame": 56,
-                "severity": 1.53,
-                "count": 1
+                "severity": 9.57,
+                "count": 8
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_hand clips torso_lower by 7.7cm (4f)",
+                "frame": 55,
+                "severity": 7.68,
+                "count": 4
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_foot clips R_foot by 6.5cm (6f)",
+                "frame": 38,
+                "severity": 6.52,
+                "count": 6
               }
             ]
           },
@@ -4831,7 +5034,7 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.39,
             "summary": "PASS (0 violations)",
             "violations": []
           },
@@ -5511,7 +5714,7 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.3,
             "summary": "PASS (0 violations)",
             "violations": []
           },
@@ -5637,7 +5840,7 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.11,
             "summary": "PASS (0 violations)",
             "violations": []
           },
@@ -5850,21 +6053,21 @@
             "passed": false,
             "num_violations": 2,
             "max_clip_cm": 0.0,
-            "summary": "FAIL (2 issues \u00b7 worst: waist axial twist 172\u00b0 > 90\u00b0 (13f))",
+            "summary": "FAIL (2 issues \u00b7 worst: waist axial twist 174\u00b0 > 90\u00b0 (16f))",
             "violations": [
               {
                 "rule": "NO_BROKEN_SPINE_OR_NECK",
-                "detail": "waist axial twist 172\u00b0 > 90\u00b0 (13f)",
-                "frame": 41,
-                "severity": 82.4,
-                "count": 13
+                "detail": "waist axial twist 174\u00b0 > 90\u00b0 (16f)",
+                "frame": 19,
+                "severity": 84.3,
+                "count": 16
               },
               {
                 "rule": "NO_BONE_STRETCHING",
-                "detail": "neck length changed 28% (3f)",
+                "detail": "neck length changed 16% (1f)",
                 "frame": 20,
-                "severity": 28.2,
-                "count": 3
+                "severity": 15.5,
+                "count": 1
               }
             ]
           },
@@ -5913,7 +6116,7 @@
                 "rule": "NO_BROKEN_SPINE_OR_NECK",
                 "detail": "waist axial twist 178\u00b0 > 90\u00b0 (48f)",
                 "frame": 38,
-                "severity": 87.7,
+                "severity": 87.6,
                 "count": 48
               }
             ]
@@ -6420,7 +6623,7 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.48,
             "summary": "PASS (0 violations)",
             "violations": []
           },
@@ -6758,7 +6961,7 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.37,
             "summary": "PASS (0 violations)",
             "violations": []
           },
@@ -6787,8 +6990,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 44.335,
-          "type": "native_world_deltas",
-          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -2.4963,
             "foot_skate": 0.0763,
@@ -6800,7 +7003,7 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.7,
+            "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
           },
@@ -6924,11 +7127,19 @@
             "raw_max_clip_cm": 0.67
           },
           "audit": {
-            "passed": true,
-            "num_violations": 0,
+            "passed": false,
+            "num_violations": 1,
             "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
+            "summary": "FAIL (1 issues \u00b7 worst: body clips floor by 6.3cm (60f))",
+            "violations": [
+              {
+                "rule": "NO_FLOOR_CLIP_OR_TELEPORT",
+                "detail": "body clips floor by 6.3cm (60f)",
+                "frame": 1,
+                "severity": 6.3,
+                "count": 60
+              }
+            ]
           },
           "score": {
             "total": 46,

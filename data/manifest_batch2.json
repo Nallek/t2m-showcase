@@ -246,21 +246,21 @@
           "violations": []
         },
         "score": {
-          "total": 84,
-          "accuracy": 50.0,
-          "naturalness": 34.3,
+          "total": 81,
+          "accuracy": 46.9,
+          "naturalness": 34.1,
           "prompt_rank": 1,
-          "rank": 3,
+          "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #3/5",
-          "critique": "Kin 100% (min_hd=0.09m osc=0.57m claps=3) \u00b7 TMR 0.89 (#1/20) \u00b7 MotionCritic -5.7",
+          "record": "Local #2/5",
+          "critique": "Kin 90% (min_hd=0.13m osc=0.53m claps=2) \u00b7 TMR 0.90 (#1/20) \u00b7 MotionCritic -5.8",
           "breakdown": {
-            "vlm_match": 50.0,
-            "vlm_quality": 34.3,
-            "bt_strength": 99.9,
-            "tmr_sim": 0.893,
-            "motion_critic": -5.68,
+            "vlm_match": 46.9,
+            "vlm_quality": 34.1,
+            "bt_strength": 90.0,
+            "tmr_sim": 0.898,
+            "motion_critic": -5.81,
             "anatomy": 18.0
           }
         }
@@ -288,21 +288,21 @@
           "violations": []
         },
         "score": {
-          "total": 87,
+          "total": 86,
           "accuracy": 50.0,
-          "naturalness": 37.1,
+          "naturalness": 36.1,
           "prompt_rank": 1,
-          "rank": 3,
+          "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #3/5",
-          "critique": "Kin 100% (max_pitch=82.4deg end_pitch=6.7deg) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -4.5",
+          "record": "Local #2/5",
+          "critique": "Kin 100% (max_pitch=82.3deg end_pitch=6.7deg) \u00b7 TMR 0.81 (#1/20) \u00b7 MotionCritic -5.2",
           "breakdown": {
             "vlm_match": 50.0,
-            "vlm_quality": 37.1,
+            "vlm_quality": 36.1,
             "bt_strength": 100.0,
-            "tmr_sim": 0.835,
-            "motion_critic": -4.49,
+            "tmr_sim": 0.812,
+            "motion_critic": -5.15,
             "anatomy": 18.0
           }
         }
@@ -331,20 +331,20 @@
         },
         "score": {
           "total": 77,
-          "accuracy": 40.0,
-          "naturalness": 37.2,
+          "accuracy": 39.7,
+          "naturalness": 37.4,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 79% (spread=0.83m sh_lift=0.048m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic -3.5",
+          "critique": "Kin 79% (spread=0.83m sh_lift=0.048m) \u00b7 TMR 0.53 (#1/20) \u00b7 MotionCritic -3.3",
           "breakdown": {
-            "vlm_match": 40.0,
-            "vlm_quality": 37.2,
-            "bt_strength": 78.8,
-            "tmr_sim": 0.544,
-            "motion_critic": -3.47,
+            "vlm_match": 39.7,
+            "vlm_quality": 37.4,
+            "bt_strength": 78.9,
+            "tmr_sim": 0.533,
+            "motion_critic": -3.26,
             "anatomy": 18.0
           }
         }
@@ -372,21 +372,21 @@
           "violations": []
         },
         "score": {
-          "total": 84,
-          "accuracy": 44.6,
-          "naturalness": 38.9,
+          "total": 83,
+          "accuracy": 44.3,
+          "naturalness": 39.1,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 83% (r_fwd=0.51m hold=0.48m) \u00b7 TMR 0.84 (#1/20) \u00b7 MotionCritic -2.0",
+          "critique": "Kin 82% (r_fwd=0.51m hold=0.47m) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -1.8",
           "breakdown": {
-            "vlm_match": 44.6,
-            "vlm_quality": 38.9,
-            "bt_strength": 82.7,
-            "tmr_sim": 0.841,
-            "motion_critic": -1.99,
+            "vlm_match": 44.3,
+            "vlm_quality": 39.1,
+            "bt_strength": 81.8,
+            "tmr_sim": 0.829,
+            "motion_critic": -1.75,
             "anatomy": 18.0
           }
         }
@@ -414,21 +414,21 @@
           "violations": []
         },
         "score": {
-          "total": 79,
-          "accuracy": 46.2,
-          "naturalness": 32.6,
+          "total": 75,
+          "accuracy": 42.8,
+          "naturalness": 32.0,
           "prompt_rank": 1,
-          "rank": 3,
+          "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #3/5",
-          "critique": "Kin 98% (r_to_head=0.17m) \u00b7 TMR 0.53 (#1/20) \u00b7 MotionCritic -7.0",
+          "record": "Local #4/5",
+          "critique": "Kin 87% (r_to_head=0.23m) \u00b7 TMR 0.55 (#1/20) \u00b7 MotionCritic -7.5",
           "breakdown": {
-            "vlm_match": 46.2,
-            "vlm_quality": 32.6,
-            "bt_strength": 98.5,
-            "tmr_sim": 0.531,
-            "motion_critic": -7.0,
+            "vlm_match": 42.8,
+            "vlm_quality": 32.0,
+            "bt_strength": 86.6,
+            "tmr_sim": 0.554,
+            "motion_critic": -7.52,
             "anatomy": 18.0
           }
         }
@@ -458,19 +458,19 @@
         "score": {
           "total": 92,
           "accuracy": 48.6,
-          "naturalness": 43.6,
+          "naturalness": 43.4,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 100% (drop=0.53m end_py=0.94m) \u00b7 TMR 0.67 (#1/20) \u00b7 MotionCritic -1.3",
+          "critique": "Kin 100% (drop=0.53m end_py=0.93m) \u00b7 TMR 0.68 (#1/20) \u00b7 MotionCritic -1.6",
           "breakdown": {
             "vlm_match": 48.6,
-            "vlm_quality": 43.6,
+            "vlm_quality": 43.4,
             "bt_strength": 100.0,
-            "tmr_sim": 0.674,
-            "motion_critic": -1.33,
+            "tmr_sim": 0.676,
+            "motion_critic": -1.61,
             "anatomy": 18.0
           }
         }
@@ -498,21 +498,21 @@
           "violations": []
         },
         "score": {
-          "total": 58,
-          "accuracy": 15.1,
-          "naturalness": 43.3,
+          "total": 56,
+          "accuracy": 12.0,
+          "naturalness": 43.7,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 16% (r_split=0.59m drop=0.15m) \u00b7 TMR 0.40 (#1/20) \u00b7 MotionCritic -0.3",
+          "critique": "Kin 10% (r_split=0.54m drop=0.15m) \u00b7 TMR 0.38 (#1/20) \u00b7 MotionCritic -0.3",
           "breakdown": {
-            "vlm_match": 15.1,
-            "vlm_quality": 43.3,
-            "bt_strength": 16.2,
-            "tmr_sim": 0.396,
-            "motion_critic": -0.27,
+            "vlm_match": 12.0,
+            "vlm_quality": 43.7,
+            "bt_strength": 10.1,
+            "tmr_sim": 0.376,
+            "motion_critic": -0.34,
             "anatomy": 18.0
           }
         }
@@ -540,21 +540,21 @@
           "violations": []
         },
         "score": {
-          "total": 76,
-          "accuracy": 41.0,
-          "naturalness": 34.9,
+          "total": 71,
+          "accuracy": 35.4,
+          "naturalness": 35.2,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 71% (arms_hi=0.25m sw_rng=0.55m air=0.09m) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -5.7",
+          "critique": "Kin 55% (arms_hi=0.24m sw_rng=0.42m air=0.08m) \u00b7 TMR 0.74 (#1/20) \u00b7 MotionCritic -5.9",
           "breakdown": {
-            "vlm_match": 41.0,
-            "vlm_quality": 34.9,
-            "bt_strength": 71.1,
-            "tmr_sim": 0.777,
-            "motion_critic": -5.69,
+            "vlm_match": 35.4,
+            "vlm_quality": 35.2,
+            "bt_strength": 54.9,
+            "tmr_sim": 0.736,
+            "motion_critic": -5.88,
             "anatomy": 18.0
           }
         }
@@ -582,21 +582,21 @@
           "violations": []
         },
         "score": {
-          "total": 86,
+          "total": 87,
           "accuracy": 50.0,
-          "naturalness": 36.1,
+          "naturalness": 37.2,
           "prompt_rank": 1,
-          "rank": 4,
+          "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #4/5",
-          "critique": "Kin 100% (both_above_head=0.44m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -4.2",
+          "record": "Local #3/5",
+          "critique": "Kin 100% (both_above_head=0.44m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -3.4",
           "breakdown": {
             "vlm_match": 50.0,
-            "vlm_quality": 36.1,
+            "vlm_quality": 37.2,
             "bt_strength": 100.0,
-            "tmr_sim": 0.859,
-            "motion_critic": -4.24,
+            "tmr_sim": 0.861,
+            "motion_critic": -3.4,
             "anatomy": 18.0
           }
         }
@@ -626,19 +626,19 @@
         "score": {
           "total": 83,
           "accuracy": 48.9,
-          "naturalness": 33.7,
+          "naturalness": 33.8,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 100% (min_r_y=-0.00m rise=0.95m) \u00b7 TMR 0.70 (#1/20) \u00b7 MotionCritic -11.6",
+          "critique": "Kin 100% (min_r_y=0.01m rise=0.93m) \u00b7 TMR 0.70 (#1/20) \u00b7 MotionCritic -11.5",
           "breakdown": {
             "vlm_match": 48.9,
-            "vlm_quality": 33.7,
+            "vlm_quality": 33.8,
             "bt_strength": 100.0,
-            "tmr_sim": 0.697,
-            "motion_critic": -11.56,
+            "tmr_sim": 0.698,
+            "motion_critic": -11.5,
             "anatomy": 18.0
           }
         }
@@ -666,21 +666,21 @@
           "violations": []
         },
         "score": {
-          "total": 73,
-          "accuracy": 37.4,
-          "naturalness": 35.4,
+          "total": 72,
+          "accuracy": 37.0,
+          "naturalness": 34.7,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 59% (r_hi=0.32m r_fwd=0.41m spd=5.4m/s) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -8.2",
+          "critique": "Kin 58% (r_hi=0.31m r_fwd=0.40m spd=5.1m/s) \u00b7 TMR 0.81 (#1/20) \u00b7 MotionCritic -8.8",
           "breakdown": {
-            "vlm_match": 37.4,
-            "vlm_quality": 35.4,
-            "bt_strength": 59.3,
-            "tmr_sim": 0.818,
-            "motion_critic": -8.25,
+            "vlm_match": 37.0,
+            "vlm_quality": 34.7,
+            "bt_strength": 58.1,
+            "tmr_sim": 0.814,
+            "motion_critic": -8.76,
             "anatomy": 18.0
           }
         }
@@ -709,20 +709,20 @@
         },
         "score": {
           "total": 64,
-          "accuracy": 34.0,
-          "naturalness": 30.0,
+          "accuracy": 32.7,
+          "naturalness": 31.3,
           "prompt_rank": 2,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 65% (bat_hd=0.12m sweep=0.42m yaw=86d) \u00b7 TMR 0.80 (#2/20) \u00b7 MotionCritic -10.8",
+          "critique": "Kin 61% (bat_hd=0.22m sweep=0.42m yaw=85d) \u00b7 TMR 0.80 (#2/20) \u00b7 MotionCritic -9.9",
           "breakdown": {
-            "vlm_match": 34.0,
-            "vlm_quality": 30.0,
-            "bt_strength": 65.0,
+            "vlm_match": 32.7,
+            "vlm_quality": 31.3,
+            "bt_strength": 60.6,
             "tmr_sim": 0.8,
-            "motion_critic": -10.79,
+            "motion_critic": -9.92,
             "anatomy": 18.0
           }
         }
@@ -751,20 +751,20 @@
         },
         "score": {
           "total": 62,
-          "accuracy": 31.5,
-          "naturalness": 30.7,
+          "accuracy": 30.6,
+          "naturalness": 31.7,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 41% (golf_hd=0.11m min_hy=0.80m sweep=0.50m) \u00b7 TMR 0.89 (#1/20) \u00b7 MotionCritic -11.2",
+          "critique": "Kin 39% (golf_hd=0.21m min_hy=0.79m sweep=0.50m) \u00b7 TMR 0.87 (#1/20) \u00b7 MotionCritic -9.9",
           "breakdown": {
-            "vlm_match": 31.5,
-            "vlm_quality": 30.7,
-            "bt_strength": 41.0,
-            "tmr_sim": 0.887,
-            "motion_critic": -11.22,
+            "vlm_match": 30.6,
+            "vlm_quality": 31.7,
+            "bt_strength": 38.6,
+            "tmr_sim": 0.869,
+            "motion_critic": -9.92,
             "anatomy": 18.0
           }
         }
@@ -834,21 +834,21 @@
           "violations": []
         },
         "score": {
-          "total": 94,
-          "accuracy": 50.0,
-          "naturalness": 44.2,
+          "total": 93,
+          "accuracy": 49.9,
+          "naturalness": 43.0,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 100% (back=1.93m yaw=8d) \u00b7 TMR 0.79 (#1/20) \u00b7 MotionCritic -1.6",
+          "critique": "Kin 100% (back=1.93m yaw=8d) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -1.5",
           "breakdown": {
-            "vlm_match": 50.0,
-            "vlm_quality": 44.2,
+            "vlm_match": 49.9,
+            "vlm_quality": 43.0,
             "bt_strength": 100.0,
-            "tmr_sim": 0.788,
-            "motion_critic": -1.56,
+            "tmr_sim": 0.776,
+            "motion_critic": -1.54,
             "anatomy": 18.0
           }
         }
@@ -876,21 +876,21 @@
           "violations": []
         },
         "score": {
-          "total": 66,
-          "accuracy": 39.9,
-          "naturalness": 26.5,
+          "total": 69,
+          "accuracy": 40.0,
+          "naturalness": 28.6,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 70% (yaw_end=121deg disp=0.01m) \u00b7 TMR 0.72 (#1/20) \u00b7 MotionCritic -14.8",
+          "critique": "Kin 70% (yaw_end=121deg disp=0.01m) \u00b7 TMR 0.73 (#1/20) \u00b7 MotionCritic -11.1",
           "breakdown": {
-            "vlm_match": 39.9,
-            "vlm_quality": 26.5,
+            "vlm_match": 40.0,
+            "vlm_quality": 28.6,
             "bt_strength": 70.0,
-            "tmr_sim": 0.718,
-            "motion_critic": -14.84,
+            "tmr_sim": 0.727,
+            "motion_critic": -11.08,
             "anatomy": 18.0
           }
         }
@@ -922,10 +922,10 @@
           "accuracy": 29.8,
           "naturalness": 44.4,
           "prompt_rank": 1,
-          "rank": 4,
+          "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #4/5",
+          "record": "Local #3/5",
           "critique": "Kin 35% (air=0.07m l_lifted=1.00 fwd=0.02m) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -0.5",
           "breakdown": {
             "vlm_match": 29.8,
@@ -960,21 +960,21 @@
           "violations": []
         },
         "score": {
-          "total": 48,
-          "accuracy": 18.2,
-          "naturalness": 29.4,
+          "total": 46,
+          "accuracy": 15.7,
+          "naturalness": 30.8,
           "prompt_rank": 1,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 22% (r_rise=0.32m r_vy=2.7m/s r_fwd=0.24m) \u00b7 TMR 0.68 (#1/20) \u00b7 MotionCritic -15.4",
+          "critique": "Kin 18% (r_rise=0.28m r_vy=2.4m/s r_fwd=0.24m) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -12.9",
           "breakdown": {
-            "vlm_match": 18.2,
-            "vlm_quality": 29.4,
-            "bt_strength": 22.3,
-            "tmr_sim": 0.678,
-            "motion_critic": -15.39,
+            "vlm_match": 15.7,
+            "vlm_quality": 30.8,
+            "bt_strength": 17.5,
+            "tmr_sim": 0.663,
+            "motion_critic": -12.87,
             "anatomy": 18.0
           }
         }
@@ -1003,20 +1003,20 @@
         },
         "score": {
           "total": 74,
-          "accuracy": 37.9,
-          "naturalness": 36.6,
+          "accuracy": 37.8,
+          "naturalness": 36.7,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 67% (drop=0.32m lat_lean=19deg) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic -2.6",
+          "critique": "Kin 67% (drop=0.32m lat_lean=19deg) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic -2.4",
           "breakdown": {
-            "vlm_match": 37.9,
-            "vlm_quality": 36.6,
-            "bt_strength": 67.0,
-            "tmr_sim": 0.64,
-            "motion_critic": -2.56,
+            "vlm_match": 37.8,
+            "vlm_quality": 36.7,
+            "bt_strength": 66.7,
+            "tmr_sim": 0.641,
+            "motion_critic": -2.4,
             "anatomy": 18.0
           }
         }
@@ -1045,20 +1045,20 @@
         },
         "score": {
           "total": 78,
-          "accuracy": 38.5,
-          "naturalness": 39.4,
+          "accuracy": 38.6,
+          "naturalness": 38.9,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 90% (both_hi=0.26m rise=0.99m) \u00b7 TMR 0.37 (#1/20) \u00b7 MotionCritic -4.6",
+          "critique": "Kin 90% (both_hi=0.26m rise=0.99m) \u00b7 TMR 0.38 (#1/20) \u00b7 MotionCritic -4.7",
           "breakdown": {
-            "vlm_match": 38.5,
-            "vlm_quality": 39.4,
-            "bt_strength": 90.0,
-            "tmr_sim": 0.373,
-            "motion_critic": -4.61,
+            "vlm_match": 38.6,
+            "vlm_quality": 38.9,
+            "bt_strength": 90.1,
+            "tmr_sim": 0.376,
+            "motion_critic": -4.73,
             "anatomy": 18.0
           }
         }
@@ -1088,21 +1088,21 @@
           "violations": []
         },
         "score": {
-          "total": 86,
-          "accuracy": 48.6,
-          "naturalness": 36.9,
+          "total": 80,
+          "accuracy": 42.8,
+          "naturalness": 37.0,
           "prompt_rank": 1,
-          "rank": 2,
+          "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #2/5",
-          "critique": "Kin 95% (min_hd=0.10m osc=0.66m claps=4) \u00b7 TMR 0.93 (#1/20) \u00b7 MotionCritic -3.5",
+          "record": "Local #3/5",
+          "critique": "Kin 77% (min_hd=0.13m osc=0.63m claps=1) \u00b7 TMR 0.92 (#1/20) \u00b7 MotionCritic -3.5",
           "breakdown": {
-            "vlm_match": 48.6,
-            "vlm_quality": 36.9,
-            "bt_strength": 95.4,
-            "tmr_sim": 0.932,
-            "motion_critic": -3.52,
+            "vlm_match": 42.8,
+            "vlm_quality": 37.0,
+            "bt_strength": 76.7,
+            "tmr_sim": 0.924,
+            "motion_critic": -3.48,
             "anatomy": 18.0
           }
         }
@@ -1130,21 +1130,21 @@
           "violations": []
         },
         "score": {
-          "total": 90,
+          "total": 89,
           "accuracy": 50.0,
-          "naturalness": 39.8,
+          "naturalness": 39.4,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 100% (max_pitch=75.9deg end_pitch=-6.8deg) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -2.0",
+          "critique": "Kin 100% (max_pitch=75.8deg end_pitch=-6.8deg) \u00b7 TMR 0.80 (#1/20) \u00b7 MotionCritic -2.4",
           "breakdown": {
             "vlm_match": 50.0,
-            "vlm_quality": 39.8,
+            "vlm_quality": 39.4,
             "bt_strength": 100.0,
-            "tmr_sim": 0.822,
-            "motion_critic": -2.0,
+            "tmr_sim": 0.804,
+            "motion_critic": -2.44,
             "anatomy": 18.0
           }
         }
@@ -1216,19 +1216,19 @@
         "score": {
           "total": 85,
           "accuracy": 44.8,
-          "naturalness": 40.4,
+          "naturalness": 39.9,
           "prompt_rank": 1,
-          "rank": 2,
-          "is_winner": false,
+          "rank": 1,
+          "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #2/5",
-          "critique": "Kin 83% (r_fwd=0.52m hold=0.51m) \u00b7 TMR 0.90 (#1/20) \u00b7 MotionCritic -0.0",
+          "record": "Local #1/5",
+          "critique": "Kin 83% (r_fwd=0.52m hold=0.51m) \u00b7 TMR 0.87 (#1/20) \u00b7 MotionCritic -0.6",
           "breakdown": {
             "vlm_match": 44.8,
-            "vlm_quality": 40.4,
-            "bt_strength": 83.3,
-            "tmr_sim": 0.897,
-            "motion_critic": -0.04,
+            "vlm_quality": 39.9,
+            "bt_strength": 83.1,
+            "tmr_sim": 0.874,
+            "motion_critic": -0.57,
             "anatomy": 18.0
           }
         }
@@ -1256,21 +1256,21 @@
           "violations": []
         },
         "score": {
-          "total": 83,
-          "accuracy": 48.1,
-          "naturalness": 35.2,
+          "total": 80,
+          "accuracy": 45.8,
+          "naturalness": 33.8,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 98% (r_to_head=0.17m) \u00b7 TMR 0.68 (#1/20) \u00b7 MotionCritic -4.9",
+          "critique": "Kin 92% (r_to_head=0.20m) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -6.0",
           "breakdown": {
-            "vlm_match": 48.1,
-            "vlm_quality": 35.2,
-            "bt_strength": 98.4,
-            "tmr_sim": 0.679,
-            "motion_critic": -4.94,
+            "vlm_match": 45.8,
+            "vlm_quality": 33.8,
+            "bt_strength": 91.7,
+            "tmr_sim": 0.656,
+            "motion_critic": -6.05,
             "anatomy": 18.0
           }
         }
@@ -1340,21 +1340,21 @@
           "violations": []
         },
         "score": {
-          "total": 80,
-          "accuracy": 37.5,
-          "naturalness": 42.0,
+          "total": 79,
+          "accuracy": 37.4,
+          "naturalness": 41.9,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 65% (r_split=1.04m drop=0.21m) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -2.7",
+          "critique": "Kin 65% (r_split=1.04m drop=0.21m) \u00b7 TMR 0.65 (#1/20) \u00b7 MotionCritic -2.7",
           "breakdown": {
-            "vlm_match": 37.5,
-            "vlm_quality": 42.0,
-            "bt_strength": 65.1,
-            "tmr_sim": 0.655,
-            "motion_critic": -2.69,
+            "vlm_match": 37.4,
+            "vlm_quality": 41.9,
+            "bt_strength": 64.9,
+            "tmr_sim": 0.653,
+            "motion_critic": -2.66,
             "anatomy": 18.0
           }
         }
@@ -1377,7 +1377,7 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.0,
+          "max_clip_cm": 0.16,
           "summary": "PASS (0 violations)",
           "violations": []
         },
@@ -1426,19 +1426,19 @@
         "score": {
           "total": 93,
           "accuracy": 50.0,
-          "naturalness": 43.4,
+          "naturalness": 42.6,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 100% (both_above_head=0.45m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic +4.7",
+          "critique": "Kin 100% (both_above_head=0.42m) \u00b7 TMR 0.84 (#1/20) \u00b7 MotionCritic +2.5",
           "breakdown": {
             "vlm_match": 50.0,
-            "vlm_quality": 43.4,
+            "vlm_quality": 42.6,
             "bt_strength": 100.0,
-            "tmr_sim": 0.875,
-            "motion_critic": 4.66,
+            "tmr_sim": 0.838,
+            "motion_critic": 2.45,
             "anatomy": 18.0
           }
         }
@@ -1468,19 +1468,19 @@
         "score": {
           "total": 84,
           "accuracy": 50.0,
-          "naturalness": 34.5,
+          "naturalness": 33.6,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 100% (min_r_y=0.16m rise=1.02m) \u00b7 TMR 0.91 (#1/20) \u00b7 MotionCritic -9.4",
+          "critique": "Kin 100% (min_r_y=0.16m rise=1.02m) \u00b7 TMR 0.91 (#1/20) \u00b7 MotionCritic -10.3",
           "breakdown": {
             "vlm_match": 50.0,
-            "vlm_quality": 34.5,
+            "vlm_quality": 33.6,
             "bt_strength": 100.0,
-            "tmr_sim": 0.912,
-            "motion_critic": -9.44,
+            "tmr_sim": 0.914,
+            "motion_critic": -10.29,
             "anatomy": 18.0
           }
         }
@@ -1508,21 +1508,21 @@
           "violations": []
         },
         "score": {
-          "total": 79,
-          "accuracy": 37.3,
-          "naturalness": 41.3,
+          "total": 77,
+          "accuracy": 36.9,
+          "naturalness": 40.0,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 59% (r_hi=0.27m r_fwd=0.43m spd=6.2m/s) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -3.9",
+          "critique": "Kin 58% (r_hi=0.26m r_fwd=0.43m spd=5.7m/s) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -4.8",
           "breakdown": {
-            "vlm_match": 37.3,
-            "vlm_quality": 41.3,
-            "bt_strength": 59.1,
-            "tmr_sim": 0.819,
-            "motion_critic": -3.94,
+            "vlm_match": 36.9,
+            "vlm_quality": 40.0,
+            "bt_strength": 57.7,
+            "tmr_sim": 0.817,
+            "motion_critic": -4.79,
             "anatomy": 18.0
           }
         }
@@ -1545,26 +1545,26 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.19,
+          "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
         },
         "score": {
           "total": 60,
-          "accuracy": 29.3,
+          "accuracy": 29.2,
           "naturalness": 31.2,
           "prompt_rank": 2,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 47% (bat_hd=0.28m sweep=0.36m yaw=117d) \u00b7 TMR 0.79 (#2/20) \u00b7 MotionCritic -11.7",
+          "critique": "Kin 47% (bat_hd=0.32m sweep=0.40m yaw=116d) \u00b7 TMR 0.76 (#2/20) \u00b7 MotionCritic -11.5",
           "breakdown": {
-            "vlm_match": 29.3,
+            "vlm_match": 29.2,
             "vlm_quality": 31.2,
-            "bt_strength": 47.0,
-            "tmr_sim": 0.785,
-            "motion_critic": -11.71,
+            "bt_strength": 47.2,
+            "tmr_sim": 0.757,
+            "motion_critic": -11.53,
             "anatomy": 18.0
           }
         }
@@ -1592,21 +1592,21 @@
           "violations": []
         },
         "score": {
-          "total": 60,
-          "accuracy": 33.2,
-          "naturalness": 27.2,
+          "total": 61,
+          "accuracy": 33.3,
+          "naturalness": 27.5,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 54% (golf_hd=0.21m min_hy=0.57m sweep=0.43m) \u00b7 TMR 0.61 (#1/20) \u00b7 MotionCritic -19.1",
+          "critique": "Kin 55% (golf_hd=0.24m min_hy=0.58m sweep=0.43m) \u00b7 TMR 0.61 (#1/20) \u00b7 MotionCritic -18.9",
           "breakdown": {
-            "vlm_match": 33.2,
-            "vlm_quality": 27.2,
-            "bt_strength": 54.3,
-            "tmr_sim": 0.615,
-            "motion_critic": -19.1,
+            "vlm_match": 33.3,
+            "vlm_quality": 27.5,
+            "bt_strength": 55.1,
+            "tmr_sim": 0.612,
+            "motion_critic": -18.85,
             "anatomy": 18.0
           }
         }
@@ -1629,7 +1629,7 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.0,
+          "max_clip_cm": 0.23,
           "summary": "PASS (0 violations)",
           "violations": []
         },
@@ -1677,20 +1677,20 @@
         },
         "score": {
           "total": 91,
-          "accuracy": 49.6,
-          "naturalness": 41.4,
+          "accuracy": 49.7,
+          "naturalness": 41.1,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 99% (back=1.78m yaw=8d) \u00b7 TMR 0.77 (#1/20) \u00b7 MotionCritic -4.3",
+          "critique": "Kin 99% (back=1.78m yaw=8d) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -4.3",
           "breakdown": {
-            "vlm_match": 49.6,
-            "vlm_quality": 41.4,
+            "vlm_match": 49.7,
+            "vlm_quality": 41.1,
             "bt_strength": 99.1,
-            "tmr_sim": 0.768,
-            "motion_critic": -4.35,
+            "tmr_sim": 0.78,
+            "motion_critic": -4.31,
             "anatomy": 18.0
           }
         }
@@ -1719,20 +1719,20 @@
         },
         "score": {
           "total": 74,
-          "accuracy": 42.7,
+          "accuracy": 42.8,
           "naturalness": 31.6,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 100% (yaw_end=179deg disp=0.15m) \u00b7 TMR 0.35 (#1/20) \u00b7 MotionCritic -12.9",
+          "critique": "Kin 100% (yaw_end=179deg disp=0.15m) \u00b7 TMR 0.35 (#1/20) \u00b7 MotionCritic -12.7",
           "breakdown": {
-            "vlm_match": 42.7,
+            "vlm_match": 42.8,
             "vlm_quality": 31.6,
             "bt_strength": 100.0,
-            "tmr_sim": 0.346,
-            "motion_critic": -12.88,
+            "tmr_sim": 0.347,
+            "motion_critic": -12.69,
             "anatomy": 18.0
           }
         }
@@ -1760,21 +1760,21 @@
           "violations": []
         },
         "score": {
-          "total": 81,
-          "accuracy": 42.5,
-          "naturalness": 38.9,
+          "total": 80,
+          "accuracy": 41.6,
+          "naturalness": 37.9,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 80% (air=0.24m l_lifted=0.44 fwd=2.45m) \u00b7 TMR 0.68 (#1/20) \u00b7 MotionCritic -4.2",
+          "critique": "Kin 79% (air=0.24m l_lifted=0.43 fwd=2.45m) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic -4.8",
           "breakdown": {
-            "vlm_match": 42.5,
-            "vlm_quality": 38.9,
-            "bt_strength": 80.1,
-            "tmr_sim": 0.678,
-            "motion_critic": -4.23,
+            "vlm_match": 41.6,
+            "vlm_quality": 37.9,
+            "bt_strength": 79.0,
+            "tmr_sim": 0.636,
+            "motion_critic": -4.84,
             "anatomy": 18.0
           }
         }
@@ -1802,21 +1802,21 @@
           "violations": []
         },
         "score": {
-          "total": 65,
-          "accuracy": 23.2,
-          "naturalness": 41.4,
+          "total": 64,
+          "accuracy": 22.5,
+          "naturalness": 41.3,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 32% (r_rise=0.41m r_vy=1.6m/s r_fwd=0.47m) \u00b7 TMR 0.79 (#1/20) \u00b7 MotionCritic -3.1",
+          "critique": "Kin 31% (r_rise=0.41m r_vy=1.5m/s r_fwd=0.47m) \u00b7 TMR 0.80 (#1/20) \u00b7 MotionCritic -3.0",
           "breakdown": {
-            "vlm_match": 23.2,
-            "vlm_quality": 41.4,
-            "bt_strength": 32.4,
-            "tmr_sim": 0.794,
-            "motion_critic": -3.06,
+            "vlm_match": 22.5,
+            "vlm_quality": 41.3,
+            "bt_strength": 30.9,
+            "tmr_sim": 0.795,
+            "motion_critic": -3.02,
             "anatomy": 18.0
           }
         }
@@ -1886,21 +1886,21 @@
           "violations": []
         },
         "score": {
-          "total": 61,
-          "accuracy": 34.7,
-          "naturalness": 26.4,
+          "total": 60,
+          "accuracy": 35.2,
+          "naturalness": 25.2,
           "prompt_rank": 3,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 100% (both_hi=0.34m rise=1.02m) \u00b7 TMR 0.13 (#3/20) \u00b7 MotionCritic -13.5",
+          "critique": "Kin 100% (both_hi=0.34m rise=1.01m) \u00b7 TMR 0.15 (#3/20) \u00b7 MotionCritic -13.3",
           "breakdown": {
-            "vlm_match": 34.7,
-            "vlm_quality": 26.4,
+            "vlm_match": 35.2,
+            "vlm_quality": 25.2,
             "bt_strength": 100.0,
-            "tmr_sim": 0.13,
-            "motion_critic": -13.49,
+            "tmr_sim": 0.151,
+            "motion_critic": -13.35,
             "anatomy": 18.0
           }
         }
@@ -1930,21 +1930,21 @@
           "violations": []
         },
         "score": {
-          "total": 87,
-          "accuracy": 48.0,
-          "naturalness": 39.1,
+          "total": 85,
+          "accuracy": 46.4,
+          "naturalness": 38.6,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 93% (min_hd=0.10m osc=0.52m claps=5) \u00b7 TMR 0.95 (#1/20) \u00b7 MotionCritic -2.7",
+          "critique": "Kin 88% (min_hd=0.17m osc=0.45m claps=3) \u00b7 TMR 0.94 (#1/20) \u00b7 MotionCritic -3.1",
           "breakdown": {
-            "vlm_match": 48.0,
-            "vlm_quality": 39.1,
-            "bt_strength": 93.4,
-            "tmr_sim": 0.946,
-            "motion_critic": -2.71,
+            "vlm_match": 46.4,
+            "vlm_quality": 38.6,
+            "bt_strength": 88.5,
+            "tmr_sim": 0.94,
+            "motion_critic": -3.06,
             "anatomy": 18.0
           }
         }
@@ -1972,21 +1972,21 @@
           "violations": []
         },
         "score": {
-          "total": 88,
-          "accuracy": 48.7,
-          "naturalness": 39.4,
+          "total": 86,
+          "accuracy": 48.4,
+          "naturalness": 37.1,
           "prompt_rank": 1,
-          "rank": 2,
+          "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #2/5",
-          "critique": "Kin 100% (max_pitch=70.9deg end_pitch=-3.6deg) \u00b7 TMR 0.69 (#1/20) \u00b7 MotionCritic -3.0",
+          "record": "Local #3/5",
+          "critique": "Kin 100% (max_pitch=70.9deg end_pitch=-3.6deg) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -4.8",
           "breakdown": {
-            "vlm_match": 48.7,
-            "vlm_quality": 39.4,
+            "vlm_match": 48.4,
+            "vlm_quality": 37.1,
             "bt_strength": 100.0,
-            "tmr_sim": 0.685,
-            "motion_critic": -2.98,
+            "tmr_sim": 0.664,
+            "motion_critic": -4.83,
             "anatomy": 18.0
           }
         }
@@ -2056,21 +2056,21 @@
           "violations": []
         },
         "score": {
-          "total": 85,
-          "accuracy": 44.9,
-          "naturalness": 40.5,
+          "total": 84,
+          "accuracy": 44.6,
+          "naturalness": 39.6,
           "prompt_rank": 1,
-          "rank": 1,
-          "is_winner": true,
+          "rank": 2,
+          "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #1/5",
-          "critique": "Kin 83% (r_fwd=0.51m hold=0.49m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -1.4",
+          "record": "Local #2/5",
+          "critique": "Kin 83% (r_fwd=0.51m hold=0.49m) \u00b7 TMR 0.84 (#1/20) \u00b7 MotionCritic -2.3",
           "breakdown": {
-            "vlm_match": 44.9,
-            "vlm_quality": 40.5,
-            "bt_strength": 83.4,
-            "tmr_sim": 0.864,
-            "motion_critic": -1.45,
+            "vlm_match": 44.6,
+            "vlm_quality": 39.6,
+            "bt_strength": 82.7,
+            "tmr_sim": 0.84,
+            "motion_critic": -2.34,
             "anatomy": 18.0
           }
         }
@@ -2098,21 +2098,21 @@
           "violations": []
         },
         "score": {
-          "total": 85,
-          "accuracy": 43.9,
-          "naturalness": 40.9,
+          "total": 84,
+          "accuracy": 43.2,
+          "naturalness": 40.6,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 91% (r_to_head=0.21m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic -0.4",
+          "critique": "Kin 89% (r_to_head=0.21m) \u00b7 TMR 0.53 (#1/20) \u00b7 MotionCritic -0.7",
           "breakdown": {
-            "vlm_match": 43.9,
-            "vlm_quality": 40.9,
-            "bt_strength": 90.7,
-            "tmr_sim": 0.543,
-            "motion_critic": -0.38,
+            "vlm_match": 43.2,
+            "vlm_quality": 40.6,
+            "bt_strength": 88.8,
+            "tmr_sim": 0.533,
+            "motion_critic": -0.65,
             "anatomy": 18.0
           }
         }
@@ -2134,43 +2134,36 @@
         },
         "audit": {
           "passed": false,
-          "num_violations": 2,
+          "num_violations": 1,
           "max_clip_cm": 0.0,
-          "summary": "FAIL (2 issues \u00b7 worst: waist axial twist 175\u00b0 > 90\u00b0 (36f))",
+          "summary": "FAIL (1 issues \u00b7 worst: waist axial twist 178\u00b0 > 90\u00b0 (37f))",
           "violations": [
             {
               "rule": "NO_BROKEN_SPINE_OR_NECK",
-              "detail": "waist axial twist 175\u00b0 > 90\u00b0 (36f)",
+              "detail": "waist axial twist 178\u00b0 > 90\u00b0 (37f)",
               "frame": 53,
-              "severity": 84.8,
-              "count": 36
-            },
-            {
-              "rule": "NO_BONE_STRETCHING",
-              "detail": "neck length changed 24% (2f)",
-              "frame": 22,
-              "severity": 23.9,
-              "count": 2
+              "severity": 87.6,
+              "count": 37
             }
           ]
         },
         "score": {
-          "total": 70,
-          "accuracy": 32.3,
-          "naturalness": 37.5,
+          "total": 72,
+          "accuracy": 32.7,
+          "naturalness": 39.8,
           "prompt_rank": 1,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 54% (drop=0.02m end_py=0.98m) \u00b7 TMR 0.52 (#1/20) \u00b7 MotionCritic +4.0",
+          "critique": "Kin 55% (drop=0.02m end_py=0.97m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic +3.0",
           "breakdown": {
-            "vlm_match": 32.3,
-            "vlm_quality": 37.5,
-            "bt_strength": 54.3,
-            "tmr_sim": 0.523,
-            "motion_critic": 4.04,
-            "anatomy": 11.5
+            "vlm_match": 32.7,
+            "vlm_quality": 39.8,
+            "bt_strength": 55.0,
+            "tmr_sim": 0.536,
+            "motion_critic": 2.97,
+            "anatomy": 14.8
           }
         }
       },
@@ -2197,21 +2190,21 @@
           "violations": []
         },
         "score": {
-          "total": 70,
-          "accuracy": 30.3,
-          "naturalness": 40.1,
+          "total": 69,
+          "accuracy": 29.3,
+          "naturalness": 40.0,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 47% (r_split=0.81m drop=0.01m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic -3.7",
+          "critique": "Kin 44% (r_split=0.79m drop=0.01m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic -3.5",
           "breakdown": {
-            "vlm_match": 30.3,
-            "vlm_quality": 40.1,
-            "bt_strength": 47.4,
+            "vlm_match": 29.3,
+            "vlm_quality": 40.0,
+            "bt_strength": 44.0,
             "tmr_sim": 0.535,
-            "motion_critic": -3.68,
+            "motion_critic": -3.51,
             "anatomy": 18.0
           }
         }
@@ -2239,21 +2232,21 @@
           "violations": []
         },
         "score": {
-          "total": 86,
-          "accuracy": 44.1,
-          "naturalness": 42.3,
+          "total": 84,
+          "accuracy": 41.9,
+          "naturalness": 41.9,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 82% (arms_hi=0.37m sw_rng=0.82m air=0.10m) \u00b7 TMR 0.76 (#1/20) \u00b7 MotionCritic +5.5",
+          "critique": "Kin 76% (arms_hi=0.36m sw_rng=0.79m air=0.06m) \u00b7 TMR 0.74 (#1/20) \u00b7 MotionCritic +3.4",
           "breakdown": {
-            "vlm_match": 44.1,
-            "vlm_quality": 42.3,
-            "bt_strength": 81.9,
-            "tmr_sim": 0.755,
-            "motion_critic": 5.52,
+            "vlm_match": 41.9,
+            "vlm_quality": 41.9,
+            "bt_strength": 75.5,
+            "tmr_sim": 0.744,
+            "motion_critic": 3.43,
             "anatomy": 18.0
           }
         }
@@ -2281,21 +2274,21 @@
           "violations": []
         },
         "score": {
-          "total": 94,
-          "accuracy": 49.5,
-          "naturalness": 44.2,
+          "total": 93,
+          "accuracy": 49.1,
+          "naturalness": 43.7,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 98% (both_above_head=0.45m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic +3.7",
+          "critique": "Kin 97% (both_above_head=0.45m) \u00b7 TMR 0.85 (#1/20) \u00b7 MotionCritic +2.4",
           "breakdown": {
-            "vlm_match": 49.5,
-            "vlm_quality": 44.2,
-            "bt_strength": 98.3,
-            "tmr_sim": 0.857,
-            "motion_critic": 3.7,
+            "vlm_match": 49.1,
+            "vlm_quality": 43.7,
+            "bt_strength": 97.1,
+            "tmr_sim": 0.855,
+            "motion_critic": 2.38,
             "anatomy": 18.0
           }
         }
@@ -2324,20 +2317,20 @@
         },
         "score": {
           "total": 76,
-          "accuracy": 46.4,
-          "naturalness": 30.1,
+          "accuracy": 46.5,
+          "naturalness": 30.0,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 92% (min_r_y=0.24m rise=0.67m) \u00b7 TMR 0.70 (#1/20) \u00b7 MotionCritic -14.1",
+          "critique": "Kin 92% (min_r_y=0.24m rise=0.67m) \u00b7 TMR 0.69 (#1/20) \u00b7 MotionCritic -14.0",
           "breakdown": {
-            "vlm_match": 46.4,
-            "vlm_quality": 30.1,
-            "bt_strength": 91.9,
-            "tmr_sim": 0.699,
-            "motion_critic": -14.06,
+            "vlm_match": 46.5,
+            "vlm_quality": 30.0,
+            "bt_strength": 92.4,
+            "tmr_sim": 0.695,
+            "motion_critic": -13.96,
             "anatomy": 18.0
           }
         }
@@ -2366,20 +2359,20 @@
         },
         "score": {
           "total": 82,
-          "accuracy": 42.0,
-          "naturalness": 39.8,
+          "accuracy": 41.8,
+          "naturalness": 39.9,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 74% (r_hi=0.42m r_fwd=0.42m spd=5.6m/s) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -4.7",
+          "critique": "Kin 74% (r_hi=0.41m r_fwd=0.42m spd=5.2m/s) \u00b7 TMR 0.85 (#1/20) \u00b7 MotionCritic -4.3",
           "breakdown": {
-            "vlm_match": 42.0,
-            "vlm_quality": 39.8,
-            "bt_strength": 74.1,
-            "tmr_sim": 0.858,
-            "motion_critic": -4.65,
+            "vlm_match": 41.8,
+            "vlm_quality": 39.9,
+            "bt_strength": 73.6,
+            "tmr_sim": 0.85,
+            "motion_critic": -4.33,
             "anatomy": 18.0
           }
         }
@@ -2407,21 +2400,21 @@
           "violations": []
         },
         "score": {
-          "total": 74,
-          "accuracy": 32.0,
-          "naturalness": 42.1,
+          "total": 73,
+          "accuracy": 30.9,
+          "naturalness": 42.2,
           "prompt_rank": 2,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 65% (bat_hd=0.11m sweep=0.44m yaw=312d) \u00b7 TMR 0.56 (#2/20) \u00b7 MotionCritic +2.0",
+          "critique": "Kin 63% (bat_hd=0.20m sweep=0.45m yaw=312d) \u00b7 TMR 0.53 (#2/20) \u00b7 MotionCritic +2.1",
           "breakdown": {
-            "vlm_match": 32.0,
-            "vlm_quality": 42.1,
-            "bt_strength": 65.0,
-            "tmr_sim": 0.56,
-            "motion_critic": 1.97,
+            "vlm_match": 30.9,
+            "vlm_quality": 42.2,
+            "bt_strength": 62.8,
+            "tmr_sim": 0.529,
+            "motion_critic": 2.07,
             "anatomy": 18.0
           }
         }
@@ -2449,21 +2442,21 @@
           "violations": []
         },
         "score": {
-          "total": 69,
-          "accuracy": 28.8,
-          "naturalness": 39.9,
+          "total": 68,
+          "accuracy": 28.0,
+          "naturalness": 39.7,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 37% (golf_hd=0.10m min_hy=0.84m sweep=0.41m) \u00b7 TMR 0.75 (#1/20) \u00b7 MotionCritic -0.9",
+          "critique": "Kin 36% (golf_hd=0.20m min_hy=0.82m sweep=0.42m) \u00b7 TMR 0.72 (#1/20) \u00b7 MotionCritic -1.1",
           "breakdown": {
-            "vlm_match": 28.8,
-            "vlm_quality": 39.9,
-            "bt_strength": 37.4,
-            "tmr_sim": 0.75,
-            "motion_critic": -0.89,
+            "vlm_match": 28.0,
+            "vlm_quality": 39.7,
+            "bt_strength": 36.5,
+            "tmr_sim": 0.718,
+            "motion_critic": -1.15,
             "anatomy": 18.0
           }
         }
@@ -2491,21 +2484,21 @@
           "violations": []
         },
         "score": {
-          "total": 65,
+          "total": 63,
           "accuracy": 21.8,
-          "naturalness": 43.3,
+          "naturalness": 41.5,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 30% (right=0.02m fwd=0.63m yaw=4d) \u00b7 TMR 0.62 (#1/20) \u00b7 MotionCritic +3.8",
+          "critique": "Kin 30% (right=0.02m fwd=0.63m yaw=4d) \u00b7 TMR 0.59 (#1/20) \u00b7 MotionCritic +3.2",
           "breakdown": {
             "vlm_match": 21.8,
-            "vlm_quality": 43.3,
+            "vlm_quality": 41.5,
             "bt_strength": 29.7,
-            "tmr_sim": 0.617,
-            "motion_critic": 3.79,
+            "tmr_sim": 0.589,
+            "motion_critic": 3.16,
             "anatomy": 18.0
           }
         }
@@ -2533,21 +2526,21 @@
           "violations": []
         },
         "score": {
-          "total": 61,
-          "accuracy": 21.9,
-          "naturalness": 39.0,
+          "total": 59,
+          "accuracy": 21.1,
+          "naturalness": 37.5,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 35% (back=-0.55m yaw=6d) \u00b7 TMR 0.31 (#1/20) \u00b7 MotionCritic -2.9",
+          "critique": "Kin 35% (back=-0.55m yaw=6d) \u00b7 TMR 0.29 (#1/20) \u00b7 MotionCritic -3.6",
           "breakdown": {
-            "vlm_match": 21.9,
-            "vlm_quality": 39.0,
+            "vlm_match": 21.1,
+            "vlm_quality": 37.5,
             "bt_strength": 35.0,
-            "tmr_sim": 0.308,
-            "motion_critic": -2.94,
+            "tmr_sim": 0.292,
+            "motion_critic": -3.62,
             "anatomy": 18.0
           }
         }
@@ -2575,21 +2568,21 @@
           "violations": []
         },
         "score": {
-          "total": 55,
-          "accuracy": 21.5,
-          "naturalness": 33.8,
+          "total": 57,
+          "accuracy": 21.7,
+          "naturalness": 34.9,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 30% (yaw_end=19deg disp=0.51m) \u00b7 TMR 0.36 (#1/20) \u00b7 MotionCritic -7.0",
+          "critique": "Kin 30% (yaw_end=19deg disp=0.51m) \u00b7 TMR 0.39 (#1/20) \u00b7 MotionCritic -6.0",
           "breakdown": {
-            "vlm_match": 21.5,
-            "vlm_quality": 33.8,
+            "vlm_match": 21.7,
+            "vlm_quality": 34.9,
             "bt_strength": 30.0,
-            "tmr_sim": 0.364,
-            "motion_critic": -7.01,
+            "tmr_sim": 0.386,
+            "motion_critic": -6.02,
             "anatomy": 18.0
           }
         }
@@ -2617,21 +2610,21 @@
           "violations": []
         },
         "score": {
-          "total": 74,
-          "accuracy": 29.6,
-          "naturalness": 44.8,
+          "total": 73,
+          "accuracy": 29.3,
+          "naturalness": 43.7,
           "prompt_rank": 1,
-          "rank": 3,
+          "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #3/5",
-          "critique": "Kin 39% (air=0.04m l_lifted=0.94 fwd=0.59m) \u00b7 TMR 0.67 (#1/20) \u00b7 MotionCritic +7.5",
+          "record": "Local #4/5",
+          "critique": "Kin 39% (air=0.02m l_lifted=0.94 fwd=0.59m) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic +7.3",
           "breakdown": {
-            "vlm_match": 29.6,
-            "vlm_quality": 44.8,
+            "vlm_match": 29.3,
+            "vlm_quality": 43.7,
             "bt_strength": 39.2,
-            "tmr_sim": 0.669,
-            "motion_critic": 7.45,
+            "tmr_sim": 0.641,
+            "motion_critic": 7.29,
             "anatomy": 18.0
           }
         }
@@ -2659,21 +2652,21 @@
           "violations": []
         },
         "score": {
-          "total": 60,
-          "accuracy": 21.3,
-          "naturalness": 38.6,
+          "total": 59,
+          "accuracy": 19.9,
+          "naturalness": 39.0,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 29% (r_rise=0.28m r_vy=1.9m/s r_fwd=0.33m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic -4.5",
+          "critique": "Kin 26% (r_rise=0.28m r_vy=1.6m/s r_fwd=0.33m) \u00b7 TMR 0.87 (#1/20) \u00b7 MotionCritic -4.1",
           "breakdown": {
-            "vlm_match": 21.3,
-            "vlm_quality": 38.6,
-            "bt_strength": 28.6,
-            "tmr_sim": 0.877,
-            "motion_critic": -4.45,
+            "vlm_match": 19.9,
+            "vlm_quality": 39.0,
+            "bt_strength": 25.7,
+            "tmr_sim": 0.872,
+            "motion_critic": -4.11,
             "anatomy": 18.0
           }
         }
@@ -2705,10 +2698,10 @@
           "accuracy": 8.4,
           "naturalness": 41.7,
           "prompt_rank": 1,
-          "rank": 5,
+          "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #5/5",
+          "record": "Local #4/5",
           "critique": "Kin 3% (drop=0.01m lat_lean=14deg) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -2.0",
           "breakdown": {
             "vlm_match": 8.4,
@@ -2743,21 +2736,21 @@
           "violations": []
         },
         "score": {
-          "total": 85,
-          "accuracy": 40.1,
-          "naturalness": 44.8,
+          "total": 84,
+          "accuracy": 40.2,
+          "naturalness": 44.3,
           "prompt_rank": 2,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 99% (both_hi=0.34m rise=1.02m) \u00b7 TMR 0.55 (#2/20) \u00b7 MotionCritic +3.6",
+          "critique": "Kin 98% (both_hi=0.34m rise=1.02m) \u00b7 TMR 0.57 (#2/20) \u00b7 MotionCritic +2.6",
           "breakdown": {
-            "vlm_match": 40.1,
-            "vlm_quality": 44.8,
-            "bt_strength": 98.7,
-            "tmr_sim": 0.547,
-            "motion_critic": 3.57,
+            "vlm_match": 40.2,
+            "vlm_quality": 44.3,
+            "bt_strength": 97.8,
+            "tmr_sim": 0.571,
+            "motion_critic": 2.57,
             "anatomy": 18.0
           }
         }
@@ -2787,21 +2780,21 @@
           "violations": []
         },
         "score": {
-          "total": 82,
-          "accuracy": 41.3,
-          "naturalness": 40.5,
+          "total": 80,
+          "accuracy": 39.7,
+          "naturalness": 40.1,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 77% (min_hd=0.10m osc=0.48m claps=1) \u00b7 TMR 0.67 (#1/20) \u00b7 MotionCritic +0.2",
+          "critique": "Kin 76% (min_hd=0.16m osc=0.42m claps=1) \u00b7 TMR 0.57 (#1/20) \u00b7 MotionCritic -0.3",
           "breakdown": {
-            "vlm_match": 41.3,
-            "vlm_quality": 40.5,
-            "bt_strength": 76.8,
-            "tmr_sim": 0.671,
-            "motion_critic": 0.2,
+            "vlm_match": 39.7,
+            "vlm_quality": 40.1,
+            "bt_strength": 75.9,
+            "tmr_sim": 0.567,
+            "motion_critic": -0.33,
             "anatomy": 18.0
           }
         }
@@ -2829,21 +2822,21 @@
           "violations": []
         },
         "score": {
-          "total": 71,
+          "total": 70,
           "accuracy": 41.9,
-          "naturalness": 28.9,
+          "naturalness": 28.6,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 74% (max_pitch=43.6deg end_pitch=-3.2deg) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -10.8",
+          "critique": "Kin 74% (max_pitch=43.6deg end_pitch=-3.2deg) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -11.0",
           "breakdown": {
             "vlm_match": 41.9,
-            "vlm_quality": 28.9,
-            "bt_strength": 73.8,
+            "vlm_quality": 28.6,
+            "bt_strength": 73.7,
             "tmr_sim": 0.834,
-            "motion_critic": -10.84,
+            "motion_critic": -11.02,
             "anatomy": 18.0
           }
         }
@@ -2959,10 +2952,10 @@
           "accuracy": 43.8,
           "naturalness": 32.5,
           "prompt_rank": 1,
-          "rank": 4,
+          "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #4/5",
+          "record": "Local #3/5",
           "critique": "Kin 86% (r_to_head=0.23m) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic -7.1",
           "breakdown": {
             "vlm_match": 43.8,
@@ -3040,20 +3033,20 @@
         },
         "score": {
           "total": 90,
-          "accuracy": 48.2,
-          "naturalness": 42.2,
+          "accuracy": 48.1,
+          "naturalness": 41.8,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 94% (r_split=0.90m drop=0.35m) \u00b7 TMR 0.80 (#1/20) \u00b7 MotionCritic -3.6",
+          "critique": "Kin 94% (r_split=0.89m drop=0.35m) \u00b7 TMR 0.80 (#1/20) \u00b7 MotionCritic -3.7",
           "breakdown": {
-            "vlm_match": 48.2,
-            "vlm_quality": 42.2,
-            "bt_strength": 94.2,
-            "tmr_sim": 0.795,
-            "motion_critic": -3.59,
+            "vlm_match": 48.1,
+            "vlm_quality": 41.8,
+            "bt_strength": 93.9,
+            "tmr_sim": 0.797,
+            "motion_critic": -3.71,
             "anatomy": 18.0
           }
         }
@@ -3082,20 +3075,20 @@
         },
         "score": {
           "total": 70,
-          "accuracy": 36.0,
-          "naturalness": 34.2,
+          "accuracy": 36.1,
+          "naturalness": 34.4,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 65% (arms_hi=0.35m sw_rng=0.13m air=0.24m) \u00b7 TMR 0.55 (#1/20) \u00b7 MotionCritic -8.9",
+          "critique": "Kin 65% (arms_hi=0.35m sw_rng=0.11m air=0.24m) \u00b7 TMR 0.55 (#1/20) \u00b7 MotionCritic -8.8",
           "breakdown": {
-            "vlm_match": 36.0,
-            "vlm_quality": 34.2,
+            "vlm_match": 36.1,
+            "vlm_quality": 34.4,
             "bt_strength": 65.0,
-            "tmr_sim": 0.551,
-            "motion_critic": -8.94,
+            "tmr_sim": 0.552,
+            "motion_critic": -8.76,
             "anatomy": 18.0
           }
         }
@@ -3123,21 +3116,21 @@
           "violations": []
         },
         "score": {
-          "total": 89,
+          "total": 86,
           "accuracy": 50.0,
-          "naturalness": 39.1,
+          "naturalness": 36.4,
           "prompt_rank": 1,
-          "rank": 3,
+          "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #3/5",
-          "critique": "Kin 100% (both_above_head=0.47m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic -1.5",
+          "record": "Local #4/5",
+          "critique": "Kin 100% (both_above_head=0.47m) \u00b7 TMR 0.87 (#1/20) \u00b7 MotionCritic -4.2",
           "breakdown": {
             "vlm_match": 50.0,
-            "vlm_quality": 39.1,
+            "vlm_quality": 36.4,
             "bt_strength": 100.0,
-            "tmr_sim": 0.88,
-            "motion_critic": -1.54,
+            "tmr_sim": 0.868,
+            "motion_critic": -4.24,
             "anatomy": 18.0
           }
         }
@@ -3165,21 +3158,21 @@
           "violations": []
         },
         "score": {
-          "total": 85,
+          "total": 84,
           "accuracy": 50.0,
-          "naturalness": 35.1,
+          "naturalness": 34.5,
           "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #1/5",
-          "critique": "Kin 100% (min_r_y=0.18m rise=0.73m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -6.6",
+          "critique": "Kin 100% (min_r_y=0.17m rise=0.73m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -7.1",
           "breakdown": {
             "vlm_match": 50.0,
-            "vlm_quality": 35.1,
+            "vlm_quality": 34.5,
             "bt_strength": 100.0,
-            "tmr_sim": 0.861,
-            "motion_critic": -6.56,
+            "tmr_sim": 0.858,
+            "motion_critic": -7.1,
             "anatomy": 18.0
           }
         }
@@ -3208,20 +3201,20 @@
         },
         "score": {
           "total": 76,
-          "accuracy": 43.8,
-          "naturalness": 31.9,
+          "accuracy": 43.5,
+          "naturalness": 32.1,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #3/5",
-          "critique": "Kin 81% (r_hi=0.39m r_fwd=0.48m spd=5.9m/s) \u00b7 TMR 0.75 (#1/20) \u00b7 MotionCritic -11.1",
+          "critique": "Kin 81% (r_hi=0.39m r_fwd=0.48m spd=5.6m/s) \u00b7 TMR 0.74 (#1/20) \u00b7 MotionCritic -10.8",
           "breakdown": {
-            "vlm_match": 43.8,
-            "vlm_quality": 31.9,
-            "bt_strength": 81.1,
-            "tmr_sim": 0.753,
-            "motion_critic": -11.08,
+            "vlm_match": 43.5,
+            "vlm_quality": 32.1,
+            "bt_strength": 80.7,
+            "tmr_sim": 0.744,
+            "motion_critic": -10.81,
             "anatomy": 18.0
           }
         }
@@ -3250,20 +3243,20 @@
         },
         "score": {
           "total": 72,
-          "accuracy": 35.7,
-          "naturalness": 35.8,
+          "accuracy": 36.2,
+          "naturalness": 35.9,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 55% (bat_hd=0.20m sweep=0.46m yaw=64d) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -7.7",
+          "critique": "Kin 56% (bat_hd=0.22m sweep=0.46m yaw=64d) \u00b7 TMR 0.77 (#1/20) \u00b7 MotionCritic -7.6",
           "breakdown": {
-            "vlm_match": 35.7,
-            "vlm_quality": 35.8,
-            "bt_strength": 54.9,
-            "tmr_sim": 0.776,
-            "motion_critic": -7.66,
+            "vlm_match": 36.2,
+            "vlm_quality": 35.9,
+            "bt_strength": 56.5,
+            "tmr_sim": 0.774,
+            "motion_critic": -7.62,
             "anatomy": 18.0
           }
         }
@@ -3291,21 +3284,21 @@
           "violations": []
         },
         "score": {
-          "total": 66,
-          "accuracy": 31.3,
-          "naturalness": 34.9,
+          "total": 63,
+          "accuracy": 29.4,
+          "naturalness": 33.5,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 44% (golf_hd=0.16m min_hy=0.74m sweep=0.49m) \u00b7 TMR 0.75 (#1/20) \u00b7 MotionCritic -8.0",
+          "critique": "Kin 42% (golf_hd=0.23m min_hy=0.74m sweep=0.43m) \u00b7 TMR 0.67 (#1/20) \u00b7 MotionCritic -9.2",
           "breakdown": {
-            "vlm_match": 31.3,
-            "vlm_quality": 34.9,
-            "bt_strength": 43.8,
-            "tmr_sim": 0.754,
-            "motion_critic": -8.01,
+            "vlm_match": 29.4,
+            "vlm_quality": 33.5,
+            "bt_strength": 41.8,
+            "tmr_sim": 0.674,
+            "motion_critic": -9.2,
             "anatomy": 18.0
           }
         }
@@ -3328,7 +3321,7 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.0,
+          "max_clip_cm": 0.2,
           "summary": "PASS (0 violations)",
           "violations": []
         },
@@ -3459,21 +3452,21 @@
           "violations": []
         },
         "score": {
-          "total": 78,
-          "accuracy": 38.5,
+          "total": 77,
+          "accuracy": 37.3,
           "naturalness": 39.8,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 63% (air=0.12m l_lifted=0.60 fwd=3.66m) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -5.3",
+          "critique": "Kin 59% (air=0.10m l_lifted=0.60 fwd=3.66m) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -5.0",
           "breakdown": {
-            "vlm_match": 38.5,
+            "vlm_match": 37.3,
             "vlm_quality": 39.8,
-            "bt_strength": 62.8,
-            "tmr_sim": 0.819,
-            "motion_critic": -5.27,
+            "bt_strength": 59.2,
+            "tmr_sim": 0.778,
+            "motion_critic": -4.98,
             "anatomy": 18.0
           }
         }
@@ -3502,20 +3495,20 @@
         },
         "score": {
           "total": 49,
-          "accuracy": 12.4,
-          "naturalness": 37.0,
+          "accuracy": 12.2,
+          "naturalness": 37.1,
           "prompt_rank": 1,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 11% (r_rise=0.16m r_vy=0.6m/s r_fwd=0.37m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic -5.6",
+          "critique": "Kin 10% (r_rise=0.16m r_vy=0.5m/s r_fwd=0.37m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic -5.5",
           "breakdown": {
-            "vlm_match": 12.4,
-            "vlm_quality": 37.0,
-            "bt_strength": 10.8,
-            "tmr_sim": 0.876,
-            "motion_critic": -5.58,
+            "vlm_match": 12.2,
+            "vlm_quality": 37.1,
+            "bt_strength": 10.3,
+            "tmr_sim": 0.875,
+            "motion_critic": -5.45,
             "anatomy": 18.0
           }
         }
@@ -3547,10 +3540,10 @@
           "accuracy": 18.7,
           "naturalness": 32.1,
           "prompt_rank": 1,
-          "rank": 4,
+          "rank": 3,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #4/5",
+          "record": "Local #3/5",
           "critique": "Kin 23% (drop=0.08m lat_lean=14deg) \u00b7 TMR 0.51 (#1/20) \u00b7 MotionCritic -8.7",
           "breakdown": {
             "vlm_match": 18.7,
@@ -3653,8 +3646,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -0.6719,
           "foot_skate": 0.1181,
@@ -3666,26 +3659,26 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.05,
+          "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
         },
         "score": {
-          "total": 69,
-          "accuracy": 26.9,
-          "naturalness": 42.0,
+          "total": 68,
+          "accuracy": 26.4,
+          "naturalness": 41.5,
           "prompt_rank": 4,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 74% (max_pitch=55.0deg end_pitch=54.8deg) \u00b7 TMR 0.28 (#4/20) \u00b7 MotionCritic +4.7",
+          "critique": "Kin 74% (max_pitch=55.0deg end_pitch=54.8deg) \u00b7 TMR 0.25 (#4/20) \u00b7 MotionCritic +3.5",
           "breakdown": {
-            "vlm_match": 26.9,
-            "vlm_quality": 42.0,
+            "vlm_match": 26.4,
+            "vlm_quality": 41.5,
             "bt_strength": 74.5,
-            "tmr_sim": 0.28,
-            "motion_critic": 4.71,
+            "tmr_sim": 0.253,
+            "motion_critic": 3.46,
             "anatomy": 18.0
           }
         }
@@ -3779,8 +3772,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -4.034,
           "foot_skate": 0.0699,
@@ -3797,21 +3790,21 @@
           "violations": []
         },
         "score": {
-          "total": 55,
-          "accuracy": 17.7,
-          "naturalness": 37.7,
+          "total": 58,
+          "accuracy": 16.5,
+          "naturalness": 41.1,
           "prompt_rank": 7,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 56% (r_to_head=0.34m) \u00b7 TMR 0.07 (#7/20) \u00b7 MotionCritic -1.5",
+          "critique": "Kin 53% (r_to_head=0.34m) \u00b7 TMR 0.06 (#7/20) \u00b7 MotionCritic +3.1",
           "breakdown": {
-            "vlm_match": 17.7,
-            "vlm_quality": 37.7,
-            "bt_strength": 56.4,
-            "tmr_sim": 0.067,
-            "motion_critic": -1.48,
+            "vlm_match": 16.5,
+            "vlm_quality": 41.1,
+            "bt_strength": 52.6,
+            "tmr_sim": 0.064,
+            "motion_critic": 3.13,
             "anatomy": 18.0
           }
         }
@@ -3863,8 +3856,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -0.6182,
           "foot_skate": 0.132,
@@ -3882,20 +3875,20 @@
         },
         "score": {
           "total": 50,
-          "accuracy": 22.1,
-          "naturalness": 28.0,
+          "accuracy": 22.0,
+          "naturalness": 28.4,
           "prompt_rank": 14,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 71% (r_split=0.92m drop=0.24m) \u00b7 TMR -0.11 (#14/20) \u00b7 MotionCritic -9.6",
+          "critique": "Kin 71% (r_split=1.03m drop=0.24m) \u00b7 TMR -0.10 (#14/20) \u00b7 MotionCritic -9.4",
           "breakdown": {
-            "vlm_match": 22.1,
-            "vlm_quality": 28.0,
-            "bt_strength": 71.2,
-            "tmr_sim": -0.107,
-            "motion_critic": -9.56,
+            "vlm_match": 22.0,
+            "vlm_quality": 28.4,
+            "bt_strength": 70.9,
+            "tmr_sim": -0.104,
+            "motion_critic": -9.37,
             "anatomy": 18.0
           }
         }
@@ -3924,20 +3917,20 @@
         },
         "score": {
           "total": 63,
-          "accuracy": 28.9,
-          "naturalness": 33.9,
+          "accuracy": 29.4,
+          "naturalness": 34.0,
           "prompt_rank": 3,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 78% (arms_hi=0.31m sw_rng=0.38m air=1.48m) \u00b7 TMR 0.19 (#3/20) \u00b7 MotionCritic -1.7",
+          "critique": "Kin 80% (arms_hi=0.30m sw_rng=0.40m air=1.41m) \u00b7 TMR 0.19 (#3/20) \u00b7 MotionCritic -1.6",
           "breakdown": {
-            "vlm_match": 28.9,
-            "vlm_quality": 33.9,
-            "bt_strength": 78.0,
-            "tmr_sim": 0.194,
-            "motion_critic": -1.67,
+            "vlm_match": 29.4,
+            "vlm_quality": 34.0,
+            "bt_strength": 79.9,
+            "tmr_sim": 0.192,
+            "motion_critic": -1.57,
             "anatomy": 18.0
           }
         }
@@ -3947,8 +3940,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -2.4581,
           "foot_skate": 0.6131,
@@ -3965,21 +3958,21 @@
           "violations": []
         },
         "score": {
-          "total": 73,
-          "accuracy": 37.5,
-          "naturalness": 35.8,
+          "total": 76,
+          "accuracy": 37.1,
+          "naturalness": 38.5,
           "prompt_rank": 1,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 96% (both_above_head=0.32m) \u00b7 TMR 0.24 (#1/20) \u00b7 MotionCritic +0.5",
+          "critique": "Kin 96% (both_above_head=0.33m) \u00b7 TMR 0.23 (#1/20) \u00b7 MotionCritic +3.3",
           "breakdown": {
-            "vlm_match": 37.5,
-            "vlm_quality": 35.8,
-            "bt_strength": 95.8,
-            "tmr_sim": 0.238,
-            "motion_critic": 0.51,
+            "vlm_match": 37.1,
+            "vlm_quality": 38.5,
+            "bt_strength": 95.6,
+            "tmr_sim": 0.229,
+            "motion_critic": 3.31,
             "anatomy": 18.0
           }
         }
@@ -3989,8 +3982,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -3.8668,
           "foot_skate": 0.0393,
@@ -4007,21 +4000,21 @@
           "violations": []
         },
         "score": {
-          "total": 53,
+          "total": 52,
           "accuracy": 13.7,
-          "naturalness": 39.0,
+          "naturalness": 38.8,
           "prompt_rank": 2,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 17% (min_r_y=0.90m rise=0.26m) \u00b7 TMR 0.35 (#2/20) \u00b7 MotionCritic +1.0",
+          "critique": "Kin 17% (min_r_y=0.89m rise=0.26m) \u00b7 TMR 0.35 (#2/20) \u00b7 MotionCritic +0.8",
           "breakdown": {
             "vlm_match": 13.7,
-            "vlm_quality": 39.0,
+            "vlm_quality": 38.8,
             "bt_strength": 17.4,
             "tmr_sim": 0.355,
-            "motion_critic": 0.96,
+            "motion_critic": 0.75,
             "anatomy": 18.0
           }
         }
@@ -4031,8 +4024,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -3.087,
           "foot_skate": 0.7495,
@@ -4049,21 +4042,21 @@
           "violations": []
         },
         "score": {
-          "total": 46,
-          "accuracy": 25.8,
-          "naturalness": 20.5,
+          "total": 48,
+          "accuracy": 26.7,
+          "naturalness": 20.8,
           "prompt_rank": 9,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 83% (r_hi=0.40m r_fwd=0.49m spd=11.2m/s) \u00b7 TMR -0.00 (#9/20) \u00b7 MotionCritic -18.9",
+          "critique": "Kin 86% (r_hi=0.44m r_fwd=0.48m spd=10.8m/s) \u00b7 TMR -0.00 (#9/20) \u00b7 MotionCritic -17.5",
           "breakdown": {
-            "vlm_match": 25.8,
-            "vlm_quality": 20.5,
-            "bt_strength": 83.0,
-            "tmr_sim": -0.004,
-            "motion_critic": -18.89,
+            "vlm_match": 26.7,
+            "vlm_quality": 20.8,
+            "bt_strength": 85.6,
+            "tmr_sim": -0.003,
+            "motion_critic": -17.5,
             "anatomy": 18.0
           }
         }
@@ -4073,8 +4066,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -1.0157,
           "foot_skate": 0.1869,
@@ -4091,21 +4084,21 @@
           "violations": []
         },
         "score": {
-          "total": 50,
-          "accuracy": 19.1,
-          "naturalness": 31.1,
+          "total": 51,
+          "accuracy": 19.6,
+          "naturalness": 31.5,
           "prompt_rank": 2,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 33% (bat_hd=0.28m sweep=0.31m yaw=106d) \u00b7 TMR 0.38 (#2/20) \u00b7 MotionCritic -9.0",
+          "critique": "Kin 34% (bat_hd=0.29m sweep=0.29m yaw=106d) \u00b7 TMR 0.39 (#2/20) \u00b7 MotionCritic -9.5",
           "breakdown": {
-            "vlm_match": 19.1,
-            "vlm_quality": 31.1,
-            "bt_strength": 32.6,
-            "tmr_sim": 0.384,
-            "motion_critic": -9.04,
+            "vlm_match": 19.6,
+            "vlm_quality": 31.5,
+            "bt_strength": 34.4,
+            "tmr_sim": 0.385,
+            "motion_critic": -9.48,
             "anatomy": 18.0
           }
         }
@@ -4115,8 +4108,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -1.2664,
           "foot_skate": 0.2813,
@@ -4133,21 +4126,21 @@
           "violations": []
         },
         "score": {
-          "total": 46,
-          "accuracy": 8.7,
-          "naturalness": 37.7,
+          "total": 50,
+          "accuracy": 10.6,
+          "naturalness": 39.1,
           "prompt_rank": 2,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 10% (golf_hd=0.30m min_hy=1.12m sweep=0.08m) \u00b7 TMR 0.21 (#2/20) \u00b7 MotionCritic -4.0",
+          "critique": "Kin 15% (golf_hd=0.30m min_hy=1.11m sweep=0.08m) \u00b7 TMR 0.22 (#2/20) \u00b7 MotionCritic -3.3",
           "breakdown": {
-            "vlm_match": 8.7,
-            "vlm_quality": 37.7,
-            "bt_strength": 10.2,
-            "tmr_sim": 0.207,
-            "motion_critic": -3.95,
+            "vlm_match": 10.6,
+            "vlm_quality": 39.1,
+            "bt_strength": 15.3,
+            "tmr_sim": 0.222,
+            "motion_critic": -3.32,
             "anatomy": 18.0
           }
         }
@@ -4176,20 +4169,20 @@
         },
         "score": {
           "total": 59,
-          "accuracy": 21.5,
-          "naturalness": 37.8,
+          "accuracy": 21.4,
+          "naturalness": 37.9,
           "prompt_rank": 3,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 60% (right=1.14m fwd=3.95m yaw=6d) \u00b7 TMR 0.11 (#3/20) \u00b7 MotionCritic +1.9",
+          "critique": "Kin 60% (right=1.14m fwd=3.94m yaw=6d) \u00b7 TMR 0.11 (#3/20) \u00b7 MotionCritic +1.9",
           "breakdown": {
-            "vlm_match": 21.5,
-            "vlm_quality": 37.8,
+            "vlm_match": 21.4,
+            "vlm_quality": 37.9,
             "bt_strength": 59.9,
-            "tmr_sim": 0.111,
-            "motion_critic": 1.89,
+            "tmr_sim": 0.108,
+            "motion_critic": 1.91,
             "anatomy": 18.0
           }
         }
@@ -4199,8 +4192,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -1.3801,
           "foot_skate": 0.3222,
@@ -4212,26 +4205,26 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.42,
+          "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
         },
         "score": {
-          "total": 60,
-          "accuracy": 17.3,
-          "naturalness": 42.6,
+          "total": 58,
+          "accuracy": 16.6,
+          "naturalness": 41.8,
           "prompt_rank": 2,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 35% (back=0.46m yaw=8d) \u00b7 TMR 0.22 (#2/20) \u00b7 MotionCritic +1.5",
+          "critique": "Kin 34% (back=0.46m yaw=8d) \u00b7 TMR 0.21 (#2/20) \u00b7 MotionCritic -0.1",
           "breakdown": {
-            "vlm_match": 17.3,
-            "vlm_quality": 42.6,
-            "bt_strength": 35.0,
-            "tmr_sim": 0.222,
-            "motion_critic": 1.49,
+            "vlm_match": 16.6,
+            "vlm_quality": 41.8,
+            "bt_strength": 33.9,
+            "tmr_sim": 0.214,
+            "motion_critic": -0.13,
             "anatomy": 18.0
           }
         }
@@ -4301,21 +4294,21 @@
           "violations": []
         },
         "score": {
-          "total": 61,
-          "accuracy": 34.4,
-          "naturalness": 27.0,
+          "total": 63,
+          "accuracy": 34.5,
+          "naturalness": 28.2,
           "prompt_rank": 2,
           "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #5/5",
-          "critique": "Kin 96% (air=1.39m l_lifted=0.65 fwd=3.08m) \u00b7 TMR 0.14 (#2/20) \u00b7 MotionCritic -9.5",
+          "critique": "Kin 96% (air=1.39m l_lifted=0.65 fwd=3.08m) \u00b7 TMR 0.14 (#2/20) \u00b7 MotionCritic -9.0",
           "breakdown": {
-            "vlm_match": 34.4,
-            "vlm_quality": 27.0,
+            "vlm_match": 34.5,
+            "vlm_quality": 28.2,
             "bt_strength": 96.1,
-            "tmr_sim": 0.138,
-            "motion_critic": -9.47,
+            "tmr_sim": 0.141,
+            "motion_critic": -9.01,
             "anatomy": 18.0
           }
         }
@@ -4325,8 +4318,8 @@
         "num_frames": 60,
         "fps": 30,
         "gen_sec": 69.224,
-        "type": "native_world_deltas",
-        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+        "type": "humanml3d",
+        "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
         "metrics": {
           "score": -1.4694,
           "foot_skate": 0.2217,
@@ -4338,26 +4331,26 @@
         "audit": {
           "passed": true,
           "num_violations": 0,
-          "max_clip_cm": 0.51,
+          "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
         },
         "score": {
           "total": 62,
-          "accuracy": 35.5,
-          "naturalness": 26.4,
+          "accuracy": 34.3,
+          "naturalness": 27.4,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #2/5",
-          "critique": "Kin 75% (r_rise=0.67m r_vy=4.9m/s r_fwd=0.51m) \u00b7 TMR 0.45 (#1/20) \u00b7 MotionCritic -10.3",
+          "critique": "Kin 71% (r_rise=0.65m r_vy=5.7m/s r_fwd=0.51m) \u00b7 TMR 0.45 (#1/20) \u00b7 MotionCritic -9.9",
           "breakdown": {
-            "vlm_match": 35.5,
-            "vlm_quality": 26.4,
-            "bt_strength": 75.3,
-            "tmr_sim": 0.445,
-            "motion_critic": -10.32,
+            "vlm_match": 34.3,
+            "vlm_quality": 27.4,
+            "bt_strength": 71.1,
+            "tmr_sim": 0.449,
+            "motion_critic": -9.87,
             "anatomy": 18.0
           }
         }
@@ -4385,21 +4378,21 @@
           "violations": []
         },
         "score": {
-          "total": 52,
-          "accuracy": 27.2,
-          "naturalness": 24.8,
+          "total": 50,
+          "accuracy": 26.7,
+          "naturalness": 22.9,
           "prompt_rank": 5,
-          "rank": 3,
+          "rank": 5,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-          "record": "Local #3/5",
-          "critique": "Kin 87% (drop=0.31m lat_lean=69deg) \u00b7 TMR 0.08 (#5/20) \u00b7 MotionCritic -9.6",
+          "record": "Local #5/5",
+          "critique": "Kin 86% (drop=0.30m lat_lean=67deg) \u00b7 TMR 0.08 (#5/20) \u00b7 MotionCritic -12.0",
           "breakdown": {
-            "vlm_match": 27.2,
-            "vlm_quality": 24.8,
-            "bt_strength": 87.1,
-            "tmr_sim": 0.084,
-            "motion_critic": -9.58,
+            "vlm_match": 26.7,
+            "vlm_quality": 22.9,
+            "bt_strength": 85.5,
+            "tmr_sim": 0.082,
+            "motion_critic": -11.99,
             "anatomy": 18.0
           }
         }
@@ -4428,20 +4421,20 @@
         },
         "score": {
           "total": 66,
-          "accuracy": 28.5,
-          "naturalness": 37.0,
-          "prompt_rank": 13,
+          "accuracy": 28.4,
+          "naturalness": 37.5,
+          "prompt_rank": 14,
           "rank": 4,
           "is_winner": false,
           "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
           "record": "Local #4/5",
-          "critique": "Kin 92% (both_hi=0.27m rise=2.36m) \u00b7 TMR -0.04 (#13/20) \u00b7 MotionCritic -1.8",
+          "critique": "Kin 91% (both_hi=0.27m rise=2.36m) \u00b7 TMR -0.03 (#14/20) \u00b7 MotionCritic -1.8",
           "breakdown": {
-            "vlm_match": 28.5,
-            "vlm_quality": 37.0,
-            "bt_strength": 91.5,
-            "tmr_sim": -0.037,
-            "motion_critic": -1.76,
+            "vlm_match": 28.4,
+            "vlm_quality": 37.5,
+            "bt_strength": 91.3,
+            "tmr_sim": -0.034,
+            "motion_critic": -1.77,
             "anatomy": 18.0
           }
         }
@@ -4474,21 +4467,21 @@
             "violations": []
           },
           "score": {
-            "total": 84,
-            "accuracy": 50.0,
-            "naturalness": 34.3,
+            "total": 81,
+            "accuracy": 46.9,
+            "naturalness": 34.1,
             "prompt_rank": 1,
-            "rank": 3,
+            "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #3/5",
-            "critique": "Kin 100% (min_hd=0.09m osc=0.57m claps=3) \u00b7 TMR 0.89 (#1/20) \u00b7 MotionCritic -5.7",
+            "record": "Local #2/5",
+            "critique": "Kin 90% (min_hd=0.13m osc=0.53m claps=2) \u00b7 TMR 0.90 (#1/20) \u00b7 MotionCritic -5.8",
             "breakdown": {
-              "vlm_match": 50.0,
-              "vlm_quality": 34.3,
-              "bt_strength": 99.9,
-              "tmr_sim": 0.893,
-              "motion_critic": -5.68,
+              "vlm_match": 46.9,
+              "vlm_quality": 34.1,
+              "bt_strength": 90.0,
+              "tmr_sim": 0.898,
+              "motion_critic": -5.81,
               "anatomy": 18.0
             }
           }
@@ -4516,21 +4509,21 @@
             "violations": []
           },
           "score": {
-            "total": 87,
+            "total": 86,
             "accuracy": 50.0,
-            "naturalness": 37.1,
+            "naturalness": 36.1,
             "prompt_rank": 1,
-            "rank": 3,
+            "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #3/5",
-            "critique": "Kin 100% (max_pitch=82.4deg end_pitch=6.7deg) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -4.5",
+            "record": "Local #2/5",
+            "critique": "Kin 100% (max_pitch=82.3deg end_pitch=6.7deg) \u00b7 TMR 0.81 (#1/20) \u00b7 MotionCritic -5.2",
             "breakdown": {
               "vlm_match": 50.0,
-              "vlm_quality": 37.1,
+              "vlm_quality": 36.1,
               "bt_strength": 100.0,
-              "tmr_sim": 0.835,
-              "motion_critic": -4.49,
+              "tmr_sim": 0.812,
+              "motion_critic": -5.15,
               "anatomy": 18.0
             }
           }
@@ -4559,20 +4552,20 @@
           },
           "score": {
             "total": 77,
-            "accuracy": 40.0,
-            "naturalness": 37.2,
+            "accuracy": 39.7,
+            "naturalness": 37.4,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 79% (spread=0.83m sh_lift=0.048m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic -3.5",
+            "critique": "Kin 79% (spread=0.83m sh_lift=0.048m) \u00b7 TMR 0.53 (#1/20) \u00b7 MotionCritic -3.3",
             "breakdown": {
-              "vlm_match": 40.0,
-              "vlm_quality": 37.2,
-              "bt_strength": 78.8,
-              "tmr_sim": 0.544,
-              "motion_critic": -3.47,
+              "vlm_match": 39.7,
+              "vlm_quality": 37.4,
+              "bt_strength": 78.9,
+              "tmr_sim": 0.533,
+              "motion_critic": -3.26,
               "anatomy": 18.0
             }
           }
@@ -4600,21 +4593,21 @@
             "violations": []
           },
           "score": {
-            "total": 84,
-            "accuracy": 44.6,
-            "naturalness": 38.9,
+            "total": 83,
+            "accuracy": 44.3,
+            "naturalness": 39.1,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 83% (r_fwd=0.51m hold=0.48m) \u00b7 TMR 0.84 (#1/20) \u00b7 MotionCritic -2.0",
+            "critique": "Kin 82% (r_fwd=0.51m hold=0.47m) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -1.8",
             "breakdown": {
-              "vlm_match": 44.6,
-              "vlm_quality": 38.9,
-              "bt_strength": 82.7,
-              "tmr_sim": 0.841,
-              "motion_critic": -1.99,
+              "vlm_match": 44.3,
+              "vlm_quality": 39.1,
+              "bt_strength": 81.8,
+              "tmr_sim": 0.829,
+              "motion_critic": -1.75,
               "anatomy": 18.0
             }
           }
@@ -4642,21 +4635,21 @@
             "violations": []
           },
           "score": {
-            "total": 79,
-            "accuracy": 46.2,
-            "naturalness": 32.6,
+            "total": 75,
+            "accuracy": 42.8,
+            "naturalness": 32.0,
             "prompt_rank": 1,
-            "rank": 3,
+            "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #3/5",
-            "critique": "Kin 98% (r_to_head=0.17m) \u00b7 TMR 0.53 (#1/20) \u00b7 MotionCritic -7.0",
+            "record": "Local #4/5",
+            "critique": "Kin 87% (r_to_head=0.23m) \u00b7 TMR 0.55 (#1/20) \u00b7 MotionCritic -7.5",
             "breakdown": {
-              "vlm_match": 46.2,
-              "vlm_quality": 32.6,
-              "bt_strength": 98.5,
-              "tmr_sim": 0.531,
-              "motion_critic": -7.0,
+              "vlm_match": 42.8,
+              "vlm_quality": 32.0,
+              "bt_strength": 86.6,
+              "tmr_sim": 0.554,
+              "motion_critic": -7.52,
               "anatomy": 18.0
             }
           }
@@ -4686,19 +4679,19 @@
           "score": {
             "total": 92,
             "accuracy": 48.6,
-            "naturalness": 43.6,
+            "naturalness": 43.4,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 100% (drop=0.53m end_py=0.94m) \u00b7 TMR 0.67 (#1/20) \u00b7 MotionCritic -1.3",
+            "critique": "Kin 100% (drop=0.53m end_py=0.93m) \u00b7 TMR 0.68 (#1/20) \u00b7 MotionCritic -1.6",
             "breakdown": {
               "vlm_match": 48.6,
-              "vlm_quality": 43.6,
+              "vlm_quality": 43.4,
               "bt_strength": 100.0,
-              "tmr_sim": 0.674,
-              "motion_critic": -1.33,
+              "tmr_sim": 0.676,
+              "motion_critic": -1.61,
               "anatomy": 18.0
             }
           }
@@ -4726,21 +4719,21 @@
             "violations": []
           },
           "score": {
-            "total": 58,
-            "accuracy": 15.1,
-            "naturalness": 43.3,
+            "total": 56,
+            "accuracy": 12.0,
+            "naturalness": 43.7,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 16% (r_split=0.59m drop=0.15m) \u00b7 TMR 0.40 (#1/20) \u00b7 MotionCritic -0.3",
+            "critique": "Kin 10% (r_split=0.54m drop=0.15m) \u00b7 TMR 0.38 (#1/20) \u00b7 MotionCritic -0.3",
             "breakdown": {
-              "vlm_match": 15.1,
-              "vlm_quality": 43.3,
-              "bt_strength": 16.2,
-              "tmr_sim": 0.396,
-              "motion_critic": -0.27,
+              "vlm_match": 12.0,
+              "vlm_quality": 43.7,
+              "bt_strength": 10.1,
+              "tmr_sim": 0.376,
+              "motion_critic": -0.34,
               "anatomy": 18.0
             }
           }
@@ -4768,21 +4761,21 @@
             "violations": []
           },
           "score": {
-            "total": 76,
-            "accuracy": 41.0,
-            "naturalness": 34.9,
+            "total": 71,
+            "accuracy": 35.4,
+            "naturalness": 35.2,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 71% (arms_hi=0.25m sw_rng=0.55m air=0.09m) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -5.7",
+            "critique": "Kin 55% (arms_hi=0.24m sw_rng=0.42m air=0.08m) \u00b7 TMR 0.74 (#1/20) \u00b7 MotionCritic -5.9",
             "breakdown": {
-              "vlm_match": 41.0,
-              "vlm_quality": 34.9,
-              "bt_strength": 71.1,
-              "tmr_sim": 0.777,
-              "motion_critic": -5.69,
+              "vlm_match": 35.4,
+              "vlm_quality": 35.2,
+              "bt_strength": 54.9,
+              "tmr_sim": 0.736,
+              "motion_critic": -5.88,
               "anatomy": 18.0
             }
           }
@@ -4810,21 +4803,21 @@
             "violations": []
           },
           "score": {
-            "total": 86,
+            "total": 87,
             "accuracy": 50.0,
-            "naturalness": 36.1,
+            "naturalness": 37.2,
             "prompt_rank": 1,
-            "rank": 4,
+            "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #4/5",
-            "critique": "Kin 100% (both_above_head=0.44m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -4.2",
+            "record": "Local #3/5",
+            "critique": "Kin 100% (both_above_head=0.44m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -3.4",
             "breakdown": {
               "vlm_match": 50.0,
-              "vlm_quality": 36.1,
+              "vlm_quality": 37.2,
               "bt_strength": 100.0,
-              "tmr_sim": 0.859,
-              "motion_critic": -4.24,
+              "tmr_sim": 0.861,
+              "motion_critic": -3.4,
               "anatomy": 18.0
             }
           }
@@ -4854,19 +4847,19 @@
           "score": {
             "total": 83,
             "accuracy": 48.9,
-            "naturalness": 33.7,
+            "naturalness": 33.8,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 100% (min_r_y=-0.00m rise=0.95m) \u00b7 TMR 0.70 (#1/20) \u00b7 MotionCritic -11.6",
+            "critique": "Kin 100% (min_r_y=0.01m rise=0.93m) \u00b7 TMR 0.70 (#1/20) \u00b7 MotionCritic -11.5",
             "breakdown": {
               "vlm_match": 48.9,
-              "vlm_quality": 33.7,
+              "vlm_quality": 33.8,
               "bt_strength": 100.0,
-              "tmr_sim": 0.697,
-              "motion_critic": -11.56,
+              "tmr_sim": 0.698,
+              "motion_critic": -11.5,
               "anatomy": 18.0
             }
           }
@@ -4894,21 +4887,21 @@
             "violations": []
           },
           "score": {
-            "total": 73,
-            "accuracy": 37.4,
-            "naturalness": 35.4,
+            "total": 72,
+            "accuracy": 37.0,
+            "naturalness": 34.7,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 59% (r_hi=0.32m r_fwd=0.41m spd=5.4m/s) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -8.2",
+            "critique": "Kin 58% (r_hi=0.31m r_fwd=0.40m spd=5.1m/s) \u00b7 TMR 0.81 (#1/20) \u00b7 MotionCritic -8.8",
             "breakdown": {
-              "vlm_match": 37.4,
-              "vlm_quality": 35.4,
-              "bt_strength": 59.3,
-              "tmr_sim": 0.818,
-              "motion_critic": -8.25,
+              "vlm_match": 37.0,
+              "vlm_quality": 34.7,
+              "bt_strength": 58.1,
+              "tmr_sim": 0.814,
+              "motion_critic": -8.76,
               "anatomy": 18.0
             }
           }
@@ -4937,20 +4930,20 @@
           },
           "score": {
             "total": 64,
-            "accuracy": 34.0,
-            "naturalness": 30.0,
+            "accuracy": 32.7,
+            "naturalness": 31.3,
             "prompt_rank": 2,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 65% (bat_hd=0.12m sweep=0.42m yaw=86d) \u00b7 TMR 0.80 (#2/20) \u00b7 MotionCritic -10.8",
+            "critique": "Kin 61% (bat_hd=0.22m sweep=0.42m yaw=85d) \u00b7 TMR 0.80 (#2/20) \u00b7 MotionCritic -9.9",
             "breakdown": {
-              "vlm_match": 34.0,
-              "vlm_quality": 30.0,
-              "bt_strength": 65.0,
+              "vlm_match": 32.7,
+              "vlm_quality": 31.3,
+              "bt_strength": 60.6,
               "tmr_sim": 0.8,
-              "motion_critic": -10.79,
+              "motion_critic": -9.92,
               "anatomy": 18.0
             }
           }
@@ -4979,20 +4972,20 @@
           },
           "score": {
             "total": 62,
-            "accuracy": 31.5,
-            "naturalness": 30.7,
+            "accuracy": 30.6,
+            "naturalness": 31.7,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 41% (golf_hd=0.11m min_hy=0.80m sweep=0.50m) \u00b7 TMR 0.89 (#1/20) \u00b7 MotionCritic -11.2",
+            "critique": "Kin 39% (golf_hd=0.21m min_hy=0.79m sweep=0.50m) \u00b7 TMR 0.87 (#1/20) \u00b7 MotionCritic -9.9",
             "breakdown": {
-              "vlm_match": 31.5,
-              "vlm_quality": 30.7,
-              "bt_strength": 41.0,
-              "tmr_sim": 0.887,
-              "motion_critic": -11.22,
+              "vlm_match": 30.6,
+              "vlm_quality": 31.7,
+              "bt_strength": 38.6,
+              "tmr_sim": 0.869,
+              "motion_critic": -9.92,
               "anatomy": 18.0
             }
           }
@@ -5062,21 +5055,21 @@
             "violations": []
           },
           "score": {
-            "total": 94,
-            "accuracy": 50.0,
-            "naturalness": 44.2,
+            "total": 93,
+            "accuracy": 49.9,
+            "naturalness": 43.0,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 100% (back=1.93m yaw=8d) \u00b7 TMR 0.79 (#1/20) \u00b7 MotionCritic -1.6",
+            "critique": "Kin 100% (back=1.93m yaw=8d) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -1.5",
             "breakdown": {
-              "vlm_match": 50.0,
-              "vlm_quality": 44.2,
+              "vlm_match": 49.9,
+              "vlm_quality": 43.0,
               "bt_strength": 100.0,
-              "tmr_sim": 0.788,
-              "motion_critic": -1.56,
+              "tmr_sim": 0.776,
+              "motion_critic": -1.54,
               "anatomy": 18.0
             }
           }
@@ -5104,21 +5097,21 @@
             "violations": []
           },
           "score": {
-            "total": 66,
-            "accuracy": 39.9,
-            "naturalness": 26.5,
+            "total": 69,
+            "accuracy": 40.0,
+            "naturalness": 28.6,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 70% (yaw_end=121deg disp=0.01m) \u00b7 TMR 0.72 (#1/20) \u00b7 MotionCritic -14.8",
+            "critique": "Kin 70% (yaw_end=121deg disp=0.01m) \u00b7 TMR 0.73 (#1/20) \u00b7 MotionCritic -11.1",
             "breakdown": {
-              "vlm_match": 39.9,
-              "vlm_quality": 26.5,
+              "vlm_match": 40.0,
+              "vlm_quality": 28.6,
               "bt_strength": 70.0,
-              "tmr_sim": 0.718,
-              "motion_critic": -14.84,
+              "tmr_sim": 0.727,
+              "motion_critic": -11.08,
               "anatomy": 18.0
             }
           }
@@ -5150,10 +5143,10 @@
             "accuracy": 29.8,
             "naturalness": 44.4,
             "prompt_rank": 1,
-            "rank": 4,
+            "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #4/5",
+            "record": "Local #3/5",
             "critique": "Kin 35% (air=0.07m l_lifted=1.00 fwd=0.02m) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -0.5",
             "breakdown": {
               "vlm_match": 29.8,
@@ -5188,21 +5181,21 @@
             "violations": []
           },
           "score": {
-            "total": 48,
-            "accuracy": 18.2,
-            "naturalness": 29.4,
+            "total": 46,
+            "accuracy": 15.7,
+            "naturalness": 30.8,
             "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 22% (r_rise=0.32m r_vy=2.7m/s r_fwd=0.24m) \u00b7 TMR 0.68 (#1/20) \u00b7 MotionCritic -15.4",
+            "critique": "Kin 18% (r_rise=0.28m r_vy=2.4m/s r_fwd=0.24m) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -12.9",
             "breakdown": {
-              "vlm_match": 18.2,
-              "vlm_quality": 29.4,
-              "bt_strength": 22.3,
-              "tmr_sim": 0.678,
-              "motion_critic": -15.39,
+              "vlm_match": 15.7,
+              "vlm_quality": 30.8,
+              "bt_strength": 17.5,
+              "tmr_sim": 0.663,
+              "motion_critic": -12.87,
               "anatomy": 18.0
             }
           }
@@ -5231,20 +5224,20 @@
           },
           "score": {
             "total": 74,
-            "accuracy": 37.9,
-            "naturalness": 36.6,
+            "accuracy": 37.8,
+            "naturalness": 36.7,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 67% (drop=0.32m lat_lean=19deg) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic -2.6",
+            "critique": "Kin 67% (drop=0.32m lat_lean=19deg) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic -2.4",
             "breakdown": {
-              "vlm_match": 37.9,
-              "vlm_quality": 36.6,
-              "bt_strength": 67.0,
-              "tmr_sim": 0.64,
-              "motion_critic": -2.56,
+              "vlm_match": 37.8,
+              "vlm_quality": 36.7,
+              "bt_strength": 66.7,
+              "tmr_sim": 0.641,
+              "motion_critic": -2.4,
               "anatomy": 18.0
             }
           }
@@ -5273,20 +5266,20 @@
           },
           "score": {
             "total": 78,
-            "accuracy": 38.5,
-            "naturalness": 39.4,
+            "accuracy": 38.6,
+            "naturalness": 38.9,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 90% (both_hi=0.26m rise=0.99m) \u00b7 TMR 0.37 (#1/20) \u00b7 MotionCritic -4.6",
+            "critique": "Kin 90% (both_hi=0.26m rise=0.99m) \u00b7 TMR 0.38 (#1/20) \u00b7 MotionCritic -4.7",
             "breakdown": {
-              "vlm_match": 38.5,
-              "vlm_quality": 39.4,
-              "bt_strength": 90.0,
-              "tmr_sim": 0.373,
-              "motion_critic": -4.61,
+              "vlm_match": 38.6,
+              "vlm_quality": 38.9,
+              "bt_strength": 90.1,
+              "tmr_sim": 0.376,
+              "motion_critic": -4.73,
               "anatomy": 18.0
             }
           }
@@ -5316,21 +5309,21 @@
             "violations": []
           },
           "score": {
-            "total": 86,
-            "accuracy": 48.6,
-            "naturalness": 36.9,
+            "total": 80,
+            "accuracy": 42.8,
+            "naturalness": 37.0,
             "prompt_rank": 1,
-            "rank": 2,
+            "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #2/5",
-            "critique": "Kin 95% (min_hd=0.10m osc=0.66m claps=4) \u00b7 TMR 0.93 (#1/20) \u00b7 MotionCritic -3.5",
+            "record": "Local #3/5",
+            "critique": "Kin 77% (min_hd=0.13m osc=0.63m claps=1) \u00b7 TMR 0.92 (#1/20) \u00b7 MotionCritic -3.5",
             "breakdown": {
-              "vlm_match": 48.6,
-              "vlm_quality": 36.9,
-              "bt_strength": 95.4,
-              "tmr_sim": 0.932,
-              "motion_critic": -3.52,
+              "vlm_match": 42.8,
+              "vlm_quality": 37.0,
+              "bt_strength": 76.7,
+              "tmr_sim": 0.924,
+              "motion_critic": -3.48,
               "anatomy": 18.0
             }
           }
@@ -5358,21 +5351,21 @@
             "violations": []
           },
           "score": {
-            "total": 90,
+            "total": 89,
             "accuracy": 50.0,
-            "naturalness": 39.8,
+            "naturalness": 39.4,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 100% (max_pitch=75.9deg end_pitch=-6.8deg) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -2.0",
+            "critique": "Kin 100% (max_pitch=75.8deg end_pitch=-6.8deg) \u00b7 TMR 0.80 (#1/20) \u00b7 MotionCritic -2.4",
             "breakdown": {
               "vlm_match": 50.0,
-              "vlm_quality": 39.8,
+              "vlm_quality": 39.4,
               "bt_strength": 100.0,
-              "tmr_sim": 0.822,
-              "motion_critic": -2.0,
+              "tmr_sim": 0.804,
+              "motion_critic": -2.44,
               "anatomy": 18.0
             }
           }
@@ -5444,19 +5437,19 @@
           "score": {
             "total": 85,
             "accuracy": 44.8,
-            "naturalness": 40.4,
+            "naturalness": 39.9,
             "prompt_rank": 1,
-            "rank": 2,
-            "is_winner": false,
+            "rank": 1,
+            "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #2/5",
-            "critique": "Kin 83% (r_fwd=0.52m hold=0.51m) \u00b7 TMR 0.90 (#1/20) \u00b7 MotionCritic -0.0",
+            "record": "Local #1/5",
+            "critique": "Kin 83% (r_fwd=0.52m hold=0.51m) \u00b7 TMR 0.87 (#1/20) \u00b7 MotionCritic -0.6",
             "breakdown": {
               "vlm_match": 44.8,
-              "vlm_quality": 40.4,
-              "bt_strength": 83.3,
-              "tmr_sim": 0.897,
-              "motion_critic": -0.04,
+              "vlm_quality": 39.9,
+              "bt_strength": 83.1,
+              "tmr_sim": 0.874,
+              "motion_critic": -0.57,
               "anatomy": 18.0
             }
           }
@@ -5484,21 +5477,21 @@
             "violations": []
           },
           "score": {
-            "total": 83,
-            "accuracy": 48.1,
-            "naturalness": 35.2,
+            "total": 80,
+            "accuracy": 45.8,
+            "naturalness": 33.8,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 98% (r_to_head=0.17m) \u00b7 TMR 0.68 (#1/20) \u00b7 MotionCritic -4.9",
+            "critique": "Kin 92% (r_to_head=0.20m) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -6.0",
             "breakdown": {
-              "vlm_match": 48.1,
-              "vlm_quality": 35.2,
-              "bt_strength": 98.4,
-              "tmr_sim": 0.679,
-              "motion_critic": -4.94,
+              "vlm_match": 45.8,
+              "vlm_quality": 33.8,
+              "bt_strength": 91.7,
+              "tmr_sim": 0.656,
+              "motion_critic": -6.05,
               "anatomy": 18.0
             }
           }
@@ -5568,21 +5561,21 @@
             "violations": []
           },
           "score": {
-            "total": 80,
-            "accuracy": 37.5,
-            "naturalness": 42.0,
+            "total": 79,
+            "accuracy": 37.4,
+            "naturalness": 41.9,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 65% (r_split=1.04m drop=0.21m) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -2.7",
+            "critique": "Kin 65% (r_split=1.04m drop=0.21m) \u00b7 TMR 0.65 (#1/20) \u00b7 MotionCritic -2.7",
             "breakdown": {
-              "vlm_match": 37.5,
-              "vlm_quality": 42.0,
-              "bt_strength": 65.1,
-              "tmr_sim": 0.655,
-              "motion_critic": -2.69,
+              "vlm_match": 37.4,
+              "vlm_quality": 41.9,
+              "bt_strength": 64.9,
+              "tmr_sim": 0.653,
+              "motion_critic": -2.66,
               "anatomy": 18.0
             }
           }
@@ -5605,7 +5598,7 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.16,
             "summary": "PASS (0 violations)",
             "violations": []
           },
@@ -5654,19 +5647,19 @@
           "score": {
             "total": 93,
             "accuracy": 50.0,
-            "naturalness": 43.4,
+            "naturalness": 42.6,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 100% (both_above_head=0.45m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic +4.7",
+            "critique": "Kin 100% (both_above_head=0.42m) \u00b7 TMR 0.84 (#1/20) \u00b7 MotionCritic +2.5",
             "breakdown": {
               "vlm_match": 50.0,
-              "vlm_quality": 43.4,
+              "vlm_quality": 42.6,
               "bt_strength": 100.0,
-              "tmr_sim": 0.875,
-              "motion_critic": 4.66,
+              "tmr_sim": 0.838,
+              "motion_critic": 2.45,
               "anatomy": 18.0
             }
           }
@@ -5696,19 +5689,19 @@
           "score": {
             "total": 84,
             "accuracy": 50.0,
-            "naturalness": 34.5,
+            "naturalness": 33.6,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 100% (min_r_y=0.16m rise=1.02m) \u00b7 TMR 0.91 (#1/20) \u00b7 MotionCritic -9.4",
+            "critique": "Kin 100% (min_r_y=0.16m rise=1.02m) \u00b7 TMR 0.91 (#1/20) \u00b7 MotionCritic -10.3",
             "breakdown": {
               "vlm_match": 50.0,
-              "vlm_quality": 34.5,
+              "vlm_quality": 33.6,
               "bt_strength": 100.0,
-              "tmr_sim": 0.912,
-              "motion_critic": -9.44,
+              "tmr_sim": 0.914,
+              "motion_critic": -10.29,
               "anatomy": 18.0
             }
           }
@@ -5736,21 +5729,21 @@
             "violations": []
           },
           "score": {
-            "total": 79,
-            "accuracy": 37.3,
-            "naturalness": 41.3,
+            "total": 77,
+            "accuracy": 36.9,
+            "naturalness": 40.0,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 59% (r_hi=0.27m r_fwd=0.43m spd=6.2m/s) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -3.9",
+            "critique": "Kin 58% (r_hi=0.26m r_fwd=0.43m spd=5.7m/s) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -4.8",
             "breakdown": {
-              "vlm_match": 37.3,
-              "vlm_quality": 41.3,
-              "bt_strength": 59.1,
-              "tmr_sim": 0.819,
-              "motion_critic": -3.94,
+              "vlm_match": 36.9,
+              "vlm_quality": 40.0,
+              "bt_strength": 57.7,
+              "tmr_sim": 0.817,
+              "motion_critic": -4.79,
               "anatomy": 18.0
             }
           }
@@ -5773,26 +5766,26 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.19,
+            "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
           },
           "score": {
             "total": 60,
-            "accuracy": 29.3,
+            "accuracy": 29.2,
             "naturalness": 31.2,
             "prompt_rank": 2,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 47% (bat_hd=0.28m sweep=0.36m yaw=117d) \u00b7 TMR 0.79 (#2/20) \u00b7 MotionCritic -11.7",
+            "critique": "Kin 47% (bat_hd=0.32m sweep=0.40m yaw=116d) \u00b7 TMR 0.76 (#2/20) \u00b7 MotionCritic -11.5",
             "breakdown": {
-              "vlm_match": 29.3,
+              "vlm_match": 29.2,
               "vlm_quality": 31.2,
-              "bt_strength": 47.0,
-              "tmr_sim": 0.785,
-              "motion_critic": -11.71,
+              "bt_strength": 47.2,
+              "tmr_sim": 0.757,
+              "motion_critic": -11.53,
               "anatomy": 18.0
             }
           }
@@ -5820,21 +5813,21 @@
             "violations": []
           },
           "score": {
-            "total": 60,
-            "accuracy": 33.2,
-            "naturalness": 27.2,
+            "total": 61,
+            "accuracy": 33.3,
+            "naturalness": 27.5,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 54% (golf_hd=0.21m min_hy=0.57m sweep=0.43m) \u00b7 TMR 0.61 (#1/20) \u00b7 MotionCritic -19.1",
+            "critique": "Kin 55% (golf_hd=0.24m min_hy=0.58m sweep=0.43m) \u00b7 TMR 0.61 (#1/20) \u00b7 MotionCritic -18.9",
             "breakdown": {
-              "vlm_match": 33.2,
-              "vlm_quality": 27.2,
-              "bt_strength": 54.3,
-              "tmr_sim": 0.615,
-              "motion_critic": -19.1,
+              "vlm_match": 33.3,
+              "vlm_quality": 27.5,
+              "bt_strength": 55.1,
+              "tmr_sim": 0.612,
+              "motion_critic": -18.85,
               "anatomy": 18.0
             }
           }
@@ -5857,7 +5850,7 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.23,
             "summary": "PASS (0 violations)",
             "violations": []
           },
@@ -5905,20 +5898,20 @@
           },
           "score": {
             "total": 91,
-            "accuracy": 49.6,
-            "naturalness": 41.4,
+            "accuracy": 49.7,
+            "naturalness": 41.1,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 99% (back=1.78m yaw=8d) \u00b7 TMR 0.77 (#1/20) \u00b7 MotionCritic -4.3",
+            "critique": "Kin 99% (back=1.78m yaw=8d) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -4.3",
             "breakdown": {
-              "vlm_match": 49.6,
-              "vlm_quality": 41.4,
+              "vlm_match": 49.7,
+              "vlm_quality": 41.1,
               "bt_strength": 99.1,
-              "tmr_sim": 0.768,
-              "motion_critic": -4.35,
+              "tmr_sim": 0.78,
+              "motion_critic": -4.31,
               "anatomy": 18.0
             }
           }
@@ -5947,20 +5940,20 @@
           },
           "score": {
             "total": 74,
-            "accuracy": 42.7,
+            "accuracy": 42.8,
             "naturalness": 31.6,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 100% (yaw_end=179deg disp=0.15m) \u00b7 TMR 0.35 (#1/20) \u00b7 MotionCritic -12.9",
+            "critique": "Kin 100% (yaw_end=179deg disp=0.15m) \u00b7 TMR 0.35 (#1/20) \u00b7 MotionCritic -12.7",
             "breakdown": {
-              "vlm_match": 42.7,
+              "vlm_match": 42.8,
               "vlm_quality": 31.6,
               "bt_strength": 100.0,
-              "tmr_sim": 0.346,
-              "motion_critic": -12.88,
+              "tmr_sim": 0.347,
+              "motion_critic": -12.69,
               "anatomy": 18.0
             }
           }
@@ -5988,21 +5981,21 @@
             "violations": []
           },
           "score": {
-            "total": 81,
-            "accuracy": 42.5,
-            "naturalness": 38.9,
+            "total": 80,
+            "accuracy": 41.6,
+            "naturalness": 37.9,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 80% (air=0.24m l_lifted=0.44 fwd=2.45m) \u00b7 TMR 0.68 (#1/20) \u00b7 MotionCritic -4.2",
+            "critique": "Kin 79% (air=0.24m l_lifted=0.43 fwd=2.45m) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic -4.8",
             "breakdown": {
-              "vlm_match": 42.5,
-              "vlm_quality": 38.9,
-              "bt_strength": 80.1,
-              "tmr_sim": 0.678,
-              "motion_critic": -4.23,
+              "vlm_match": 41.6,
+              "vlm_quality": 37.9,
+              "bt_strength": 79.0,
+              "tmr_sim": 0.636,
+              "motion_critic": -4.84,
               "anatomy": 18.0
             }
           }
@@ -6030,21 +6023,21 @@
             "violations": []
           },
           "score": {
-            "total": 65,
-            "accuracy": 23.2,
-            "naturalness": 41.4,
+            "total": 64,
+            "accuracy": 22.5,
+            "naturalness": 41.3,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 32% (r_rise=0.41m r_vy=1.6m/s r_fwd=0.47m) \u00b7 TMR 0.79 (#1/20) \u00b7 MotionCritic -3.1",
+            "critique": "Kin 31% (r_rise=0.41m r_vy=1.5m/s r_fwd=0.47m) \u00b7 TMR 0.80 (#1/20) \u00b7 MotionCritic -3.0",
             "breakdown": {
-              "vlm_match": 23.2,
-              "vlm_quality": 41.4,
-              "bt_strength": 32.4,
-              "tmr_sim": 0.794,
-              "motion_critic": -3.06,
+              "vlm_match": 22.5,
+              "vlm_quality": 41.3,
+              "bt_strength": 30.9,
+              "tmr_sim": 0.795,
+              "motion_critic": -3.02,
               "anatomy": 18.0
             }
           }
@@ -6114,21 +6107,21 @@
             "violations": []
           },
           "score": {
-            "total": 61,
-            "accuracy": 34.7,
-            "naturalness": 26.4,
+            "total": 60,
+            "accuracy": 35.2,
+            "naturalness": 25.2,
             "prompt_rank": 3,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 100% (both_hi=0.34m rise=1.02m) \u00b7 TMR 0.13 (#3/20) \u00b7 MotionCritic -13.5",
+            "critique": "Kin 100% (both_hi=0.34m rise=1.01m) \u00b7 TMR 0.15 (#3/20) \u00b7 MotionCritic -13.3",
             "breakdown": {
-              "vlm_match": 34.7,
-              "vlm_quality": 26.4,
+              "vlm_match": 35.2,
+              "vlm_quality": 25.2,
               "bt_strength": 100.0,
-              "tmr_sim": 0.13,
-              "motion_critic": -13.49,
+              "tmr_sim": 0.151,
+              "motion_critic": -13.35,
               "anatomy": 18.0
             }
           }
@@ -6158,21 +6151,21 @@
             "violations": []
           },
           "score": {
-            "total": 87,
-            "accuracy": 48.0,
-            "naturalness": 39.1,
+            "total": 85,
+            "accuracy": 46.4,
+            "naturalness": 38.6,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 93% (min_hd=0.10m osc=0.52m claps=5) \u00b7 TMR 0.95 (#1/20) \u00b7 MotionCritic -2.7",
+            "critique": "Kin 88% (min_hd=0.17m osc=0.45m claps=3) \u00b7 TMR 0.94 (#1/20) \u00b7 MotionCritic -3.1",
             "breakdown": {
-              "vlm_match": 48.0,
-              "vlm_quality": 39.1,
-              "bt_strength": 93.4,
-              "tmr_sim": 0.946,
-              "motion_critic": -2.71,
+              "vlm_match": 46.4,
+              "vlm_quality": 38.6,
+              "bt_strength": 88.5,
+              "tmr_sim": 0.94,
+              "motion_critic": -3.06,
               "anatomy": 18.0
             }
           }
@@ -6200,21 +6193,21 @@
             "violations": []
           },
           "score": {
-            "total": 88,
-            "accuracy": 48.7,
-            "naturalness": 39.4,
+            "total": 86,
+            "accuracy": 48.4,
+            "naturalness": 37.1,
             "prompt_rank": 1,
-            "rank": 2,
+            "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #2/5",
-            "critique": "Kin 100% (max_pitch=70.9deg end_pitch=-3.6deg) \u00b7 TMR 0.69 (#1/20) \u00b7 MotionCritic -3.0",
+            "record": "Local #3/5",
+            "critique": "Kin 100% (max_pitch=70.9deg end_pitch=-3.6deg) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -4.8",
             "breakdown": {
-              "vlm_match": 48.7,
-              "vlm_quality": 39.4,
+              "vlm_match": 48.4,
+              "vlm_quality": 37.1,
               "bt_strength": 100.0,
-              "tmr_sim": 0.685,
-              "motion_critic": -2.98,
+              "tmr_sim": 0.664,
+              "motion_critic": -4.83,
               "anatomy": 18.0
             }
           }
@@ -6284,21 +6277,21 @@
             "violations": []
           },
           "score": {
-            "total": 85,
-            "accuracy": 44.9,
-            "naturalness": 40.5,
+            "total": 84,
+            "accuracy": 44.6,
+            "naturalness": 39.6,
             "prompt_rank": 1,
-            "rank": 1,
-            "is_winner": true,
+            "rank": 2,
+            "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #1/5",
-            "critique": "Kin 83% (r_fwd=0.51m hold=0.49m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -1.4",
+            "record": "Local #2/5",
+            "critique": "Kin 83% (r_fwd=0.51m hold=0.49m) \u00b7 TMR 0.84 (#1/20) \u00b7 MotionCritic -2.3",
             "breakdown": {
-              "vlm_match": 44.9,
-              "vlm_quality": 40.5,
-              "bt_strength": 83.4,
-              "tmr_sim": 0.864,
-              "motion_critic": -1.45,
+              "vlm_match": 44.6,
+              "vlm_quality": 39.6,
+              "bt_strength": 82.7,
+              "tmr_sim": 0.84,
+              "motion_critic": -2.34,
               "anatomy": 18.0
             }
           }
@@ -6326,21 +6319,21 @@
             "violations": []
           },
           "score": {
-            "total": 85,
-            "accuracy": 43.9,
-            "naturalness": 40.9,
+            "total": 84,
+            "accuracy": 43.2,
+            "naturalness": 40.6,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 91% (r_to_head=0.21m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic -0.4",
+            "critique": "Kin 89% (r_to_head=0.21m) \u00b7 TMR 0.53 (#1/20) \u00b7 MotionCritic -0.7",
             "breakdown": {
-              "vlm_match": 43.9,
-              "vlm_quality": 40.9,
-              "bt_strength": 90.7,
-              "tmr_sim": 0.543,
-              "motion_critic": -0.38,
+              "vlm_match": 43.2,
+              "vlm_quality": 40.6,
+              "bt_strength": 88.8,
+              "tmr_sim": 0.533,
+              "motion_critic": -0.65,
               "anatomy": 18.0
             }
           }
@@ -6362,43 +6355,36 @@
           },
           "audit": {
             "passed": false,
-            "num_violations": 2,
+            "num_violations": 1,
             "max_clip_cm": 0.0,
-            "summary": "FAIL (2 issues \u00b7 worst: waist axial twist 175\u00b0 > 90\u00b0 (36f))",
+            "summary": "FAIL (1 issues \u00b7 worst: waist axial twist 178\u00b0 > 90\u00b0 (37f))",
             "violations": [
               {
                 "rule": "NO_BROKEN_SPINE_OR_NECK",
-                "detail": "waist axial twist 175\u00b0 > 90\u00b0 (36f)",
+                "detail": "waist axial twist 178\u00b0 > 90\u00b0 (37f)",
                 "frame": 53,
-                "severity": 84.8,
-                "count": 36
-              },
-              {
-                "rule": "NO_BONE_STRETCHING",
-                "detail": "neck length changed 24% (2f)",
-                "frame": 22,
-                "severity": 23.9,
-                "count": 2
+                "severity": 87.6,
+                "count": 37
               }
             ]
           },
           "score": {
-            "total": 70,
-            "accuracy": 32.3,
-            "naturalness": 37.5,
+            "total": 72,
+            "accuracy": 32.7,
+            "naturalness": 39.8,
             "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 54% (drop=0.02m end_py=0.98m) \u00b7 TMR 0.52 (#1/20) \u00b7 MotionCritic +4.0",
+            "critique": "Kin 55% (drop=0.02m end_py=0.97m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic +3.0",
             "breakdown": {
-              "vlm_match": 32.3,
-              "vlm_quality": 37.5,
-              "bt_strength": 54.3,
-              "tmr_sim": 0.523,
-              "motion_critic": 4.04,
-              "anatomy": 11.5
+              "vlm_match": 32.7,
+              "vlm_quality": 39.8,
+              "bt_strength": 55.0,
+              "tmr_sim": 0.536,
+              "motion_critic": 2.97,
+              "anatomy": 14.8
             }
           }
         },
@@ -6425,21 +6411,21 @@
             "violations": []
           },
           "score": {
-            "total": 70,
-            "accuracy": 30.3,
-            "naturalness": 40.1,
+            "total": 69,
+            "accuracy": 29.3,
+            "naturalness": 40.0,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 47% (r_split=0.81m drop=0.01m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic -3.7",
+            "critique": "Kin 44% (r_split=0.79m drop=0.01m) \u00b7 TMR 0.54 (#1/20) \u00b7 MotionCritic -3.5",
             "breakdown": {
-              "vlm_match": 30.3,
-              "vlm_quality": 40.1,
-              "bt_strength": 47.4,
+              "vlm_match": 29.3,
+              "vlm_quality": 40.0,
+              "bt_strength": 44.0,
               "tmr_sim": 0.535,
-              "motion_critic": -3.68,
+              "motion_critic": -3.51,
               "anatomy": 18.0
             }
           }
@@ -6467,21 +6453,21 @@
             "violations": []
           },
           "score": {
-            "total": 86,
-            "accuracy": 44.1,
-            "naturalness": 42.3,
+            "total": 84,
+            "accuracy": 41.9,
+            "naturalness": 41.9,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 82% (arms_hi=0.37m sw_rng=0.82m air=0.10m) \u00b7 TMR 0.76 (#1/20) \u00b7 MotionCritic +5.5",
+            "critique": "Kin 76% (arms_hi=0.36m sw_rng=0.79m air=0.06m) \u00b7 TMR 0.74 (#1/20) \u00b7 MotionCritic +3.4",
             "breakdown": {
-              "vlm_match": 44.1,
-              "vlm_quality": 42.3,
-              "bt_strength": 81.9,
-              "tmr_sim": 0.755,
-              "motion_critic": 5.52,
+              "vlm_match": 41.9,
+              "vlm_quality": 41.9,
+              "bt_strength": 75.5,
+              "tmr_sim": 0.744,
+              "motion_critic": 3.43,
               "anatomy": 18.0
             }
           }
@@ -6509,21 +6495,21 @@
             "violations": []
           },
           "score": {
-            "total": 94,
-            "accuracy": 49.5,
-            "naturalness": 44.2,
+            "total": 93,
+            "accuracy": 49.1,
+            "naturalness": 43.7,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 98% (both_above_head=0.45m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic +3.7",
+            "critique": "Kin 97% (both_above_head=0.45m) \u00b7 TMR 0.85 (#1/20) \u00b7 MotionCritic +2.4",
             "breakdown": {
-              "vlm_match": 49.5,
-              "vlm_quality": 44.2,
-              "bt_strength": 98.3,
-              "tmr_sim": 0.857,
-              "motion_critic": 3.7,
+              "vlm_match": 49.1,
+              "vlm_quality": 43.7,
+              "bt_strength": 97.1,
+              "tmr_sim": 0.855,
+              "motion_critic": 2.38,
               "anatomy": 18.0
             }
           }
@@ -6552,20 +6538,20 @@
           },
           "score": {
             "total": 76,
-            "accuracy": 46.4,
-            "naturalness": 30.1,
+            "accuracy": 46.5,
+            "naturalness": 30.0,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 92% (min_r_y=0.24m rise=0.67m) \u00b7 TMR 0.70 (#1/20) \u00b7 MotionCritic -14.1",
+            "critique": "Kin 92% (min_r_y=0.24m rise=0.67m) \u00b7 TMR 0.69 (#1/20) \u00b7 MotionCritic -14.0",
             "breakdown": {
-              "vlm_match": 46.4,
-              "vlm_quality": 30.1,
-              "bt_strength": 91.9,
-              "tmr_sim": 0.699,
-              "motion_critic": -14.06,
+              "vlm_match": 46.5,
+              "vlm_quality": 30.0,
+              "bt_strength": 92.4,
+              "tmr_sim": 0.695,
+              "motion_critic": -13.96,
               "anatomy": 18.0
             }
           }
@@ -6594,20 +6580,20 @@
           },
           "score": {
             "total": 82,
-            "accuracy": 42.0,
-            "naturalness": 39.8,
+            "accuracy": 41.8,
+            "naturalness": 39.9,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 74% (r_hi=0.42m r_fwd=0.42m spd=5.6m/s) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -4.7",
+            "critique": "Kin 74% (r_hi=0.41m r_fwd=0.42m spd=5.2m/s) \u00b7 TMR 0.85 (#1/20) \u00b7 MotionCritic -4.3",
             "breakdown": {
-              "vlm_match": 42.0,
-              "vlm_quality": 39.8,
-              "bt_strength": 74.1,
-              "tmr_sim": 0.858,
-              "motion_critic": -4.65,
+              "vlm_match": 41.8,
+              "vlm_quality": 39.9,
+              "bt_strength": 73.6,
+              "tmr_sim": 0.85,
+              "motion_critic": -4.33,
               "anatomy": 18.0
             }
           }
@@ -6635,21 +6621,21 @@
             "violations": []
           },
           "score": {
-            "total": 74,
-            "accuracy": 32.0,
-            "naturalness": 42.1,
+            "total": 73,
+            "accuracy": 30.9,
+            "naturalness": 42.2,
             "prompt_rank": 2,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 65% (bat_hd=0.11m sweep=0.44m yaw=312d) \u00b7 TMR 0.56 (#2/20) \u00b7 MotionCritic +2.0",
+            "critique": "Kin 63% (bat_hd=0.20m sweep=0.45m yaw=312d) \u00b7 TMR 0.53 (#2/20) \u00b7 MotionCritic +2.1",
             "breakdown": {
-              "vlm_match": 32.0,
-              "vlm_quality": 42.1,
-              "bt_strength": 65.0,
-              "tmr_sim": 0.56,
-              "motion_critic": 1.97,
+              "vlm_match": 30.9,
+              "vlm_quality": 42.2,
+              "bt_strength": 62.8,
+              "tmr_sim": 0.529,
+              "motion_critic": 2.07,
               "anatomy": 18.0
             }
           }
@@ -6677,21 +6663,21 @@
             "violations": []
           },
           "score": {
-            "total": 69,
-            "accuracy": 28.8,
-            "naturalness": 39.9,
+            "total": 68,
+            "accuracy": 28.0,
+            "naturalness": 39.7,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 37% (golf_hd=0.10m min_hy=0.84m sweep=0.41m) \u00b7 TMR 0.75 (#1/20) \u00b7 MotionCritic -0.9",
+            "critique": "Kin 36% (golf_hd=0.20m min_hy=0.82m sweep=0.42m) \u00b7 TMR 0.72 (#1/20) \u00b7 MotionCritic -1.1",
             "breakdown": {
-              "vlm_match": 28.8,
-              "vlm_quality": 39.9,
-              "bt_strength": 37.4,
-              "tmr_sim": 0.75,
-              "motion_critic": -0.89,
+              "vlm_match": 28.0,
+              "vlm_quality": 39.7,
+              "bt_strength": 36.5,
+              "tmr_sim": 0.718,
+              "motion_critic": -1.15,
               "anatomy": 18.0
             }
           }
@@ -6719,21 +6705,21 @@
             "violations": []
           },
           "score": {
-            "total": 65,
+            "total": 63,
             "accuracy": 21.8,
-            "naturalness": 43.3,
+            "naturalness": 41.5,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 30% (right=0.02m fwd=0.63m yaw=4d) \u00b7 TMR 0.62 (#1/20) \u00b7 MotionCritic +3.8",
+            "critique": "Kin 30% (right=0.02m fwd=0.63m yaw=4d) \u00b7 TMR 0.59 (#1/20) \u00b7 MotionCritic +3.2",
             "breakdown": {
               "vlm_match": 21.8,
-              "vlm_quality": 43.3,
+              "vlm_quality": 41.5,
               "bt_strength": 29.7,
-              "tmr_sim": 0.617,
-              "motion_critic": 3.79,
+              "tmr_sim": 0.589,
+              "motion_critic": 3.16,
               "anatomy": 18.0
             }
           }
@@ -6761,21 +6747,21 @@
             "violations": []
           },
           "score": {
-            "total": 61,
-            "accuracy": 21.9,
-            "naturalness": 39.0,
+            "total": 59,
+            "accuracy": 21.1,
+            "naturalness": 37.5,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 35% (back=-0.55m yaw=6d) \u00b7 TMR 0.31 (#1/20) \u00b7 MotionCritic -2.9",
+            "critique": "Kin 35% (back=-0.55m yaw=6d) \u00b7 TMR 0.29 (#1/20) \u00b7 MotionCritic -3.6",
             "breakdown": {
-              "vlm_match": 21.9,
-              "vlm_quality": 39.0,
+              "vlm_match": 21.1,
+              "vlm_quality": 37.5,
               "bt_strength": 35.0,
-              "tmr_sim": 0.308,
-              "motion_critic": -2.94,
+              "tmr_sim": 0.292,
+              "motion_critic": -3.62,
               "anatomy": 18.0
             }
           }
@@ -6803,21 +6789,21 @@
             "violations": []
           },
           "score": {
-            "total": 55,
-            "accuracy": 21.5,
-            "naturalness": 33.8,
+            "total": 57,
+            "accuracy": 21.7,
+            "naturalness": 34.9,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 30% (yaw_end=19deg disp=0.51m) \u00b7 TMR 0.36 (#1/20) \u00b7 MotionCritic -7.0",
+            "critique": "Kin 30% (yaw_end=19deg disp=0.51m) \u00b7 TMR 0.39 (#1/20) \u00b7 MotionCritic -6.0",
             "breakdown": {
-              "vlm_match": 21.5,
-              "vlm_quality": 33.8,
+              "vlm_match": 21.7,
+              "vlm_quality": 34.9,
               "bt_strength": 30.0,
-              "tmr_sim": 0.364,
-              "motion_critic": -7.01,
+              "tmr_sim": 0.386,
+              "motion_critic": -6.02,
               "anatomy": 18.0
             }
           }
@@ -6845,21 +6831,21 @@
             "violations": []
           },
           "score": {
-            "total": 74,
-            "accuracy": 29.6,
-            "naturalness": 44.8,
+            "total": 73,
+            "accuracy": 29.3,
+            "naturalness": 43.7,
             "prompt_rank": 1,
-            "rank": 3,
+            "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #3/5",
-            "critique": "Kin 39% (air=0.04m l_lifted=0.94 fwd=0.59m) \u00b7 TMR 0.67 (#1/20) \u00b7 MotionCritic +7.5",
+            "record": "Local #4/5",
+            "critique": "Kin 39% (air=0.02m l_lifted=0.94 fwd=0.59m) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic +7.3",
             "breakdown": {
-              "vlm_match": 29.6,
-              "vlm_quality": 44.8,
+              "vlm_match": 29.3,
+              "vlm_quality": 43.7,
               "bt_strength": 39.2,
-              "tmr_sim": 0.669,
-              "motion_critic": 7.45,
+              "tmr_sim": 0.641,
+              "motion_critic": 7.29,
               "anatomy": 18.0
             }
           }
@@ -6887,21 +6873,21 @@
             "violations": []
           },
           "score": {
-            "total": 60,
-            "accuracy": 21.3,
-            "naturalness": 38.6,
+            "total": 59,
+            "accuracy": 19.9,
+            "naturalness": 39.0,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 29% (r_rise=0.28m r_vy=1.9m/s r_fwd=0.33m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic -4.5",
+            "critique": "Kin 26% (r_rise=0.28m r_vy=1.6m/s r_fwd=0.33m) \u00b7 TMR 0.87 (#1/20) \u00b7 MotionCritic -4.1",
             "breakdown": {
-              "vlm_match": 21.3,
-              "vlm_quality": 38.6,
-              "bt_strength": 28.6,
-              "tmr_sim": 0.877,
-              "motion_critic": -4.45,
+              "vlm_match": 19.9,
+              "vlm_quality": 39.0,
+              "bt_strength": 25.7,
+              "tmr_sim": 0.872,
+              "motion_critic": -4.11,
               "anatomy": 18.0
             }
           }
@@ -6933,10 +6919,10 @@
             "accuracy": 8.4,
             "naturalness": 41.7,
             "prompt_rank": 1,
-            "rank": 5,
+            "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #5/5",
+            "record": "Local #4/5",
             "critique": "Kin 3% (drop=0.01m lat_lean=14deg) \u00b7 TMR 0.66 (#1/20) \u00b7 MotionCritic -2.0",
             "breakdown": {
               "vlm_match": 8.4,
@@ -6971,21 +6957,21 @@
             "violations": []
           },
           "score": {
-            "total": 85,
-            "accuracy": 40.1,
-            "naturalness": 44.8,
+            "total": 84,
+            "accuracy": 40.2,
+            "naturalness": 44.3,
             "prompt_rank": 2,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 99% (both_hi=0.34m rise=1.02m) \u00b7 TMR 0.55 (#2/20) \u00b7 MotionCritic +3.6",
+            "critique": "Kin 98% (both_hi=0.34m rise=1.02m) \u00b7 TMR 0.57 (#2/20) \u00b7 MotionCritic +2.6",
             "breakdown": {
-              "vlm_match": 40.1,
-              "vlm_quality": 44.8,
-              "bt_strength": 98.7,
-              "tmr_sim": 0.547,
-              "motion_critic": 3.57,
+              "vlm_match": 40.2,
+              "vlm_quality": 44.3,
+              "bt_strength": 97.8,
+              "tmr_sim": 0.571,
+              "motion_critic": 2.57,
               "anatomy": 18.0
             }
           }
@@ -7015,21 +7001,21 @@
             "violations": []
           },
           "score": {
-            "total": 82,
-            "accuracy": 41.3,
-            "naturalness": 40.5,
+            "total": 80,
+            "accuracy": 39.7,
+            "naturalness": 40.1,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 77% (min_hd=0.10m osc=0.48m claps=1) \u00b7 TMR 0.67 (#1/20) \u00b7 MotionCritic +0.2",
+            "critique": "Kin 76% (min_hd=0.16m osc=0.42m claps=1) \u00b7 TMR 0.57 (#1/20) \u00b7 MotionCritic -0.3",
             "breakdown": {
-              "vlm_match": 41.3,
-              "vlm_quality": 40.5,
-              "bt_strength": 76.8,
-              "tmr_sim": 0.671,
-              "motion_critic": 0.2,
+              "vlm_match": 39.7,
+              "vlm_quality": 40.1,
+              "bt_strength": 75.9,
+              "tmr_sim": 0.567,
+              "motion_critic": -0.33,
               "anatomy": 18.0
             }
           }
@@ -7057,21 +7043,21 @@
             "violations": []
           },
           "score": {
-            "total": 71,
+            "total": 70,
             "accuracy": 41.9,
-            "naturalness": 28.9,
+            "naturalness": 28.6,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 74% (max_pitch=43.6deg end_pitch=-3.2deg) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -10.8",
+            "critique": "Kin 74% (max_pitch=43.6deg end_pitch=-3.2deg) \u00b7 TMR 0.83 (#1/20) \u00b7 MotionCritic -11.0",
             "breakdown": {
               "vlm_match": 41.9,
-              "vlm_quality": 28.9,
-              "bt_strength": 73.8,
+              "vlm_quality": 28.6,
+              "bt_strength": 73.7,
               "tmr_sim": 0.834,
-              "motion_critic": -10.84,
+              "motion_critic": -11.02,
               "anatomy": 18.0
             }
           }
@@ -7187,10 +7173,10 @@
             "accuracy": 43.8,
             "naturalness": 32.5,
             "prompt_rank": 1,
-            "rank": 4,
+            "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #4/5",
+            "record": "Local #3/5",
             "critique": "Kin 86% (r_to_head=0.23m) \u00b7 TMR 0.64 (#1/20) \u00b7 MotionCritic -7.1",
             "breakdown": {
               "vlm_match": 43.8,
@@ -7268,20 +7254,20 @@
           },
           "score": {
             "total": 90,
-            "accuracy": 48.2,
-            "naturalness": 42.2,
+            "accuracy": 48.1,
+            "naturalness": 41.8,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 94% (r_split=0.90m drop=0.35m) \u00b7 TMR 0.80 (#1/20) \u00b7 MotionCritic -3.6",
+            "critique": "Kin 94% (r_split=0.89m drop=0.35m) \u00b7 TMR 0.80 (#1/20) \u00b7 MotionCritic -3.7",
             "breakdown": {
-              "vlm_match": 48.2,
-              "vlm_quality": 42.2,
-              "bt_strength": 94.2,
-              "tmr_sim": 0.795,
-              "motion_critic": -3.59,
+              "vlm_match": 48.1,
+              "vlm_quality": 41.8,
+              "bt_strength": 93.9,
+              "tmr_sim": 0.797,
+              "motion_critic": -3.71,
               "anatomy": 18.0
             }
           }
@@ -7310,20 +7296,20 @@
           },
           "score": {
             "total": 70,
-            "accuracy": 36.0,
-            "naturalness": 34.2,
+            "accuracy": 36.1,
+            "naturalness": 34.4,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 65% (arms_hi=0.35m sw_rng=0.13m air=0.24m) \u00b7 TMR 0.55 (#1/20) \u00b7 MotionCritic -8.9",
+            "critique": "Kin 65% (arms_hi=0.35m sw_rng=0.11m air=0.24m) \u00b7 TMR 0.55 (#1/20) \u00b7 MotionCritic -8.8",
             "breakdown": {
-              "vlm_match": 36.0,
-              "vlm_quality": 34.2,
+              "vlm_match": 36.1,
+              "vlm_quality": 34.4,
               "bt_strength": 65.0,
-              "tmr_sim": 0.551,
-              "motion_critic": -8.94,
+              "tmr_sim": 0.552,
+              "motion_critic": -8.76,
               "anatomy": 18.0
             }
           }
@@ -7351,21 +7337,21 @@
             "violations": []
           },
           "score": {
-            "total": 89,
+            "total": 86,
             "accuracy": 50.0,
-            "naturalness": 39.1,
+            "naturalness": 36.4,
             "prompt_rank": 1,
-            "rank": 3,
+            "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #3/5",
-            "critique": "Kin 100% (both_above_head=0.47m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic -1.5",
+            "record": "Local #4/5",
+            "critique": "Kin 100% (both_above_head=0.47m) \u00b7 TMR 0.87 (#1/20) \u00b7 MotionCritic -4.2",
             "breakdown": {
               "vlm_match": 50.0,
-              "vlm_quality": 39.1,
+              "vlm_quality": 36.4,
               "bt_strength": 100.0,
-              "tmr_sim": 0.88,
-              "motion_critic": -1.54,
+              "tmr_sim": 0.868,
+              "motion_critic": -4.24,
               "anatomy": 18.0
             }
           }
@@ -7393,21 +7379,21 @@
             "violations": []
           },
           "score": {
-            "total": 85,
+            "total": 84,
             "accuracy": 50.0,
-            "naturalness": 35.1,
+            "naturalness": 34.5,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #1/5",
-            "critique": "Kin 100% (min_r_y=0.18m rise=0.73m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -6.6",
+            "critique": "Kin 100% (min_r_y=0.17m rise=0.73m) \u00b7 TMR 0.86 (#1/20) \u00b7 MotionCritic -7.1",
             "breakdown": {
               "vlm_match": 50.0,
-              "vlm_quality": 35.1,
+              "vlm_quality": 34.5,
               "bt_strength": 100.0,
-              "tmr_sim": 0.861,
-              "motion_critic": -6.56,
+              "tmr_sim": 0.858,
+              "motion_critic": -7.1,
               "anatomy": 18.0
             }
           }
@@ -7436,20 +7422,20 @@
           },
           "score": {
             "total": 76,
-            "accuracy": 43.8,
-            "naturalness": 31.9,
+            "accuracy": 43.5,
+            "naturalness": 32.1,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #3/5",
-            "critique": "Kin 81% (r_hi=0.39m r_fwd=0.48m spd=5.9m/s) \u00b7 TMR 0.75 (#1/20) \u00b7 MotionCritic -11.1",
+            "critique": "Kin 81% (r_hi=0.39m r_fwd=0.48m spd=5.6m/s) \u00b7 TMR 0.74 (#1/20) \u00b7 MotionCritic -10.8",
             "breakdown": {
-              "vlm_match": 43.8,
-              "vlm_quality": 31.9,
-              "bt_strength": 81.1,
-              "tmr_sim": 0.753,
-              "motion_critic": -11.08,
+              "vlm_match": 43.5,
+              "vlm_quality": 32.1,
+              "bt_strength": 80.7,
+              "tmr_sim": 0.744,
+              "motion_critic": -10.81,
               "anatomy": 18.0
             }
           }
@@ -7478,20 +7464,20 @@
           },
           "score": {
             "total": 72,
-            "accuracy": 35.7,
-            "naturalness": 35.8,
+            "accuracy": 36.2,
+            "naturalness": 35.9,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 55% (bat_hd=0.20m sweep=0.46m yaw=64d) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -7.7",
+            "critique": "Kin 56% (bat_hd=0.22m sweep=0.46m yaw=64d) \u00b7 TMR 0.77 (#1/20) \u00b7 MotionCritic -7.6",
             "breakdown": {
-              "vlm_match": 35.7,
-              "vlm_quality": 35.8,
-              "bt_strength": 54.9,
-              "tmr_sim": 0.776,
-              "motion_critic": -7.66,
+              "vlm_match": 36.2,
+              "vlm_quality": 35.9,
+              "bt_strength": 56.5,
+              "tmr_sim": 0.774,
+              "motion_critic": -7.62,
               "anatomy": 18.0
             }
           }
@@ -7519,21 +7505,21 @@
             "violations": []
           },
           "score": {
-            "total": 66,
-            "accuracy": 31.3,
-            "naturalness": 34.9,
+            "total": 63,
+            "accuracy": 29.4,
+            "naturalness": 33.5,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 44% (golf_hd=0.16m min_hy=0.74m sweep=0.49m) \u00b7 TMR 0.75 (#1/20) \u00b7 MotionCritic -8.0",
+            "critique": "Kin 42% (golf_hd=0.23m min_hy=0.74m sweep=0.43m) \u00b7 TMR 0.67 (#1/20) \u00b7 MotionCritic -9.2",
             "breakdown": {
-              "vlm_match": 31.3,
-              "vlm_quality": 34.9,
-              "bt_strength": 43.8,
-              "tmr_sim": 0.754,
-              "motion_critic": -8.01,
+              "vlm_match": 29.4,
+              "vlm_quality": 33.5,
+              "bt_strength": 41.8,
+              "tmr_sim": 0.674,
+              "motion_critic": -9.2,
               "anatomy": 18.0
             }
           }
@@ -7556,7 +7542,7 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.0,
+            "max_clip_cm": 0.2,
             "summary": "PASS (0 violations)",
             "violations": []
           },
@@ -7687,21 +7673,21 @@
             "violations": []
           },
           "score": {
-            "total": 78,
-            "accuracy": 38.5,
+            "total": 77,
+            "accuracy": 37.3,
             "naturalness": 39.8,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 63% (air=0.12m l_lifted=0.60 fwd=3.66m) \u00b7 TMR 0.82 (#1/20) \u00b7 MotionCritic -5.3",
+            "critique": "Kin 59% (air=0.10m l_lifted=0.60 fwd=3.66m) \u00b7 TMR 0.78 (#1/20) \u00b7 MotionCritic -5.0",
             "breakdown": {
-              "vlm_match": 38.5,
+              "vlm_match": 37.3,
               "vlm_quality": 39.8,
-              "bt_strength": 62.8,
-              "tmr_sim": 0.819,
-              "motion_critic": -5.27,
+              "bt_strength": 59.2,
+              "tmr_sim": 0.778,
+              "motion_critic": -4.98,
               "anatomy": 18.0
             }
           }
@@ -7730,20 +7716,20 @@
           },
           "score": {
             "total": 49,
-            "accuracy": 12.4,
-            "naturalness": 37.0,
+            "accuracy": 12.2,
+            "naturalness": 37.1,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 11% (r_rise=0.16m r_vy=0.6m/s r_fwd=0.37m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic -5.6",
+            "critique": "Kin 10% (r_rise=0.16m r_vy=0.5m/s r_fwd=0.37m) \u00b7 TMR 0.88 (#1/20) \u00b7 MotionCritic -5.5",
             "breakdown": {
-              "vlm_match": 12.4,
-              "vlm_quality": 37.0,
-              "bt_strength": 10.8,
-              "tmr_sim": 0.876,
-              "motion_critic": -5.58,
+              "vlm_match": 12.2,
+              "vlm_quality": 37.1,
+              "bt_strength": 10.3,
+              "tmr_sim": 0.875,
+              "motion_critic": -5.45,
               "anatomy": 18.0
             }
           }
@@ -7775,10 +7761,10 @@
             "accuracy": 18.7,
             "naturalness": 32.1,
             "prompt_rank": 1,
-            "rank": 4,
+            "rank": 3,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #4/5",
+            "record": "Local #3/5",
             "critique": "Kin 23% (drop=0.08m lat_lean=14deg) \u00b7 TMR 0.51 (#1/20) \u00b7 MotionCritic -8.7",
             "breakdown": {
               "vlm_match": 18.7,
@@ -7881,8 +7867,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -0.6719,
             "foot_skate": 0.1181,
@@ -7894,26 +7880,26 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.05,
+            "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
           },
           "score": {
-            "total": 69,
-            "accuracy": 26.9,
-            "naturalness": 42.0,
+            "total": 68,
+            "accuracy": 26.4,
+            "naturalness": 41.5,
             "prompt_rank": 4,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 74% (max_pitch=55.0deg end_pitch=54.8deg) \u00b7 TMR 0.28 (#4/20) \u00b7 MotionCritic +4.7",
+            "critique": "Kin 74% (max_pitch=55.0deg end_pitch=54.8deg) \u00b7 TMR 0.25 (#4/20) \u00b7 MotionCritic +3.5",
             "breakdown": {
-              "vlm_match": 26.9,
-              "vlm_quality": 42.0,
+              "vlm_match": 26.4,
+              "vlm_quality": 41.5,
               "bt_strength": 74.5,
-              "tmr_sim": 0.28,
-              "motion_critic": 4.71,
+              "tmr_sim": 0.253,
+              "motion_critic": 3.46,
               "anatomy": 18.0
             }
           }
@@ -8007,8 +7993,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -4.034,
             "foot_skate": 0.0699,
@@ -8025,21 +8011,21 @@
             "violations": []
           },
           "score": {
-            "total": 55,
-            "accuracy": 17.7,
-            "naturalness": 37.7,
+            "total": 58,
+            "accuracy": 16.5,
+            "naturalness": 41.1,
             "prompt_rank": 7,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 56% (r_to_head=0.34m) \u00b7 TMR 0.07 (#7/20) \u00b7 MotionCritic -1.5",
+            "critique": "Kin 53% (r_to_head=0.34m) \u00b7 TMR 0.06 (#7/20) \u00b7 MotionCritic +3.1",
             "breakdown": {
-              "vlm_match": 17.7,
-              "vlm_quality": 37.7,
-              "bt_strength": 56.4,
-              "tmr_sim": 0.067,
-              "motion_critic": -1.48,
+              "vlm_match": 16.5,
+              "vlm_quality": 41.1,
+              "bt_strength": 52.6,
+              "tmr_sim": 0.064,
+              "motion_critic": 3.13,
               "anatomy": 18.0
             }
           }
@@ -8091,8 +8077,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -0.6182,
             "foot_skate": 0.132,
@@ -8110,20 +8096,20 @@
           },
           "score": {
             "total": 50,
-            "accuracy": 22.1,
-            "naturalness": 28.0,
+            "accuracy": 22.0,
+            "naturalness": 28.4,
             "prompt_rank": 14,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 71% (r_split=0.92m drop=0.24m) \u00b7 TMR -0.11 (#14/20) \u00b7 MotionCritic -9.6",
+            "critique": "Kin 71% (r_split=1.03m drop=0.24m) \u00b7 TMR -0.10 (#14/20) \u00b7 MotionCritic -9.4",
             "breakdown": {
-              "vlm_match": 22.1,
-              "vlm_quality": 28.0,
-              "bt_strength": 71.2,
-              "tmr_sim": -0.107,
-              "motion_critic": -9.56,
+              "vlm_match": 22.0,
+              "vlm_quality": 28.4,
+              "bt_strength": 70.9,
+              "tmr_sim": -0.104,
+              "motion_critic": -9.37,
               "anatomy": 18.0
             }
           }
@@ -8152,20 +8138,20 @@
           },
           "score": {
             "total": 63,
-            "accuracy": 28.9,
-            "naturalness": 33.9,
+            "accuracy": 29.4,
+            "naturalness": 34.0,
             "prompt_rank": 3,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 78% (arms_hi=0.31m sw_rng=0.38m air=1.48m) \u00b7 TMR 0.19 (#3/20) \u00b7 MotionCritic -1.7",
+            "critique": "Kin 80% (arms_hi=0.30m sw_rng=0.40m air=1.41m) \u00b7 TMR 0.19 (#3/20) \u00b7 MotionCritic -1.6",
             "breakdown": {
-              "vlm_match": 28.9,
-              "vlm_quality": 33.9,
-              "bt_strength": 78.0,
-              "tmr_sim": 0.194,
-              "motion_critic": -1.67,
+              "vlm_match": 29.4,
+              "vlm_quality": 34.0,
+              "bt_strength": 79.9,
+              "tmr_sim": 0.192,
+              "motion_critic": -1.57,
               "anatomy": 18.0
             }
           }
@@ -8175,8 +8161,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -2.4581,
             "foot_skate": 0.6131,
@@ -8193,21 +8179,21 @@
             "violations": []
           },
           "score": {
-            "total": 73,
-            "accuracy": 37.5,
-            "naturalness": 35.8,
+            "total": 76,
+            "accuracy": 37.1,
+            "naturalness": 38.5,
             "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 96% (both_above_head=0.32m) \u00b7 TMR 0.24 (#1/20) \u00b7 MotionCritic +0.5",
+            "critique": "Kin 96% (both_above_head=0.33m) \u00b7 TMR 0.23 (#1/20) \u00b7 MotionCritic +3.3",
             "breakdown": {
-              "vlm_match": 37.5,
-              "vlm_quality": 35.8,
-              "bt_strength": 95.8,
-              "tmr_sim": 0.238,
-              "motion_critic": 0.51,
+              "vlm_match": 37.1,
+              "vlm_quality": 38.5,
+              "bt_strength": 95.6,
+              "tmr_sim": 0.229,
+              "motion_critic": 3.31,
               "anatomy": 18.0
             }
           }
@@ -8217,8 +8203,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -3.8668,
             "foot_skate": 0.0393,
@@ -8235,21 +8221,21 @@
             "violations": []
           },
           "score": {
-            "total": 53,
+            "total": 52,
             "accuracy": 13.7,
-            "naturalness": 39.0,
+            "naturalness": 38.8,
             "prompt_rank": 2,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 17% (min_r_y=0.90m rise=0.26m) \u00b7 TMR 0.35 (#2/20) \u00b7 MotionCritic +1.0",
+            "critique": "Kin 17% (min_r_y=0.89m rise=0.26m) \u00b7 TMR 0.35 (#2/20) \u00b7 MotionCritic +0.8",
             "breakdown": {
               "vlm_match": 13.7,
-              "vlm_quality": 39.0,
+              "vlm_quality": 38.8,
               "bt_strength": 17.4,
               "tmr_sim": 0.355,
-              "motion_critic": 0.96,
+              "motion_critic": 0.75,
               "anatomy": 18.0
             }
           }
@@ -8259,8 +8245,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -3.087,
             "foot_skate": 0.7495,
@@ -8277,21 +8263,21 @@
             "violations": []
           },
           "score": {
-            "total": 46,
-            "accuracy": 25.8,
-            "naturalness": 20.5,
+            "total": 48,
+            "accuracy": 26.7,
+            "naturalness": 20.8,
             "prompt_rank": 9,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 83% (r_hi=0.40m r_fwd=0.49m spd=11.2m/s) \u00b7 TMR -0.00 (#9/20) \u00b7 MotionCritic -18.9",
+            "critique": "Kin 86% (r_hi=0.44m r_fwd=0.48m spd=10.8m/s) \u00b7 TMR -0.00 (#9/20) \u00b7 MotionCritic -17.5",
             "breakdown": {
-              "vlm_match": 25.8,
-              "vlm_quality": 20.5,
-              "bt_strength": 83.0,
-              "tmr_sim": -0.004,
-              "motion_critic": -18.89,
+              "vlm_match": 26.7,
+              "vlm_quality": 20.8,
+              "bt_strength": 85.6,
+              "tmr_sim": -0.003,
+              "motion_critic": -17.5,
               "anatomy": 18.0
             }
           }
@@ -8301,8 +8287,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -1.0157,
             "foot_skate": 0.1869,
@@ -8319,21 +8305,21 @@
             "violations": []
           },
           "score": {
-            "total": 50,
-            "accuracy": 19.1,
-            "naturalness": 31.1,
+            "total": 51,
+            "accuracy": 19.6,
+            "naturalness": 31.5,
             "prompt_rank": 2,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 33% (bat_hd=0.28m sweep=0.31m yaw=106d) \u00b7 TMR 0.38 (#2/20) \u00b7 MotionCritic -9.0",
+            "critique": "Kin 34% (bat_hd=0.29m sweep=0.29m yaw=106d) \u00b7 TMR 0.39 (#2/20) \u00b7 MotionCritic -9.5",
             "breakdown": {
-              "vlm_match": 19.1,
-              "vlm_quality": 31.1,
-              "bt_strength": 32.6,
-              "tmr_sim": 0.384,
-              "motion_critic": -9.04,
+              "vlm_match": 19.6,
+              "vlm_quality": 31.5,
+              "bt_strength": 34.4,
+              "tmr_sim": 0.385,
+              "motion_critic": -9.48,
               "anatomy": 18.0
             }
           }
@@ -8343,8 +8329,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -1.2664,
             "foot_skate": 0.2813,
@@ -8361,21 +8347,21 @@
             "violations": []
           },
           "score": {
-            "total": 46,
-            "accuracy": 8.7,
-            "naturalness": 37.7,
+            "total": 50,
+            "accuracy": 10.6,
+            "naturalness": 39.1,
             "prompt_rank": 2,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 10% (golf_hd=0.30m min_hy=1.12m sweep=0.08m) \u00b7 TMR 0.21 (#2/20) \u00b7 MotionCritic -4.0",
+            "critique": "Kin 15% (golf_hd=0.30m min_hy=1.11m sweep=0.08m) \u00b7 TMR 0.22 (#2/20) \u00b7 MotionCritic -3.3",
             "breakdown": {
-              "vlm_match": 8.7,
-              "vlm_quality": 37.7,
-              "bt_strength": 10.2,
-              "tmr_sim": 0.207,
-              "motion_critic": -3.95,
+              "vlm_match": 10.6,
+              "vlm_quality": 39.1,
+              "bt_strength": 15.3,
+              "tmr_sim": 0.222,
+              "motion_critic": -3.32,
               "anatomy": 18.0
             }
           }
@@ -8404,20 +8390,20 @@
           },
           "score": {
             "total": 59,
-            "accuracy": 21.5,
-            "naturalness": 37.8,
+            "accuracy": 21.4,
+            "naturalness": 37.9,
             "prompt_rank": 3,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 60% (right=1.14m fwd=3.95m yaw=6d) \u00b7 TMR 0.11 (#3/20) \u00b7 MotionCritic +1.9",
+            "critique": "Kin 60% (right=1.14m fwd=3.94m yaw=6d) \u00b7 TMR 0.11 (#3/20) \u00b7 MotionCritic +1.9",
             "breakdown": {
-              "vlm_match": 21.5,
-              "vlm_quality": 37.8,
+              "vlm_match": 21.4,
+              "vlm_quality": 37.9,
               "bt_strength": 59.9,
-              "tmr_sim": 0.111,
-              "motion_critic": 1.89,
+              "tmr_sim": 0.108,
+              "motion_critic": 1.91,
               "anatomy": 18.0
             }
           }
@@ -8427,8 +8413,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -1.3801,
             "foot_skate": 0.3222,
@@ -8440,26 +8426,26 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.42,
+            "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
           },
           "score": {
-            "total": 60,
-            "accuracy": 17.3,
-            "naturalness": 42.6,
+            "total": 58,
+            "accuracy": 16.6,
+            "naturalness": 41.8,
             "prompt_rank": 2,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 35% (back=0.46m yaw=8d) \u00b7 TMR 0.22 (#2/20) \u00b7 MotionCritic +1.5",
+            "critique": "Kin 34% (back=0.46m yaw=8d) \u00b7 TMR 0.21 (#2/20) \u00b7 MotionCritic -0.1",
             "breakdown": {
-              "vlm_match": 17.3,
-              "vlm_quality": 42.6,
-              "bt_strength": 35.0,
-              "tmr_sim": 0.222,
-              "motion_critic": 1.49,
+              "vlm_match": 16.6,
+              "vlm_quality": 41.8,
+              "bt_strength": 33.9,
+              "tmr_sim": 0.214,
+              "motion_critic": -0.13,
               "anatomy": 18.0
             }
           }
@@ -8529,21 +8515,21 @@
             "violations": []
           },
           "score": {
-            "total": 61,
-            "accuracy": 34.4,
-            "naturalness": 27.0,
+            "total": 63,
+            "accuracy": 34.5,
+            "naturalness": 28.2,
             "prompt_rank": 2,
             "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #5/5",
-            "critique": "Kin 96% (air=1.39m l_lifted=0.65 fwd=3.08m) \u00b7 TMR 0.14 (#2/20) \u00b7 MotionCritic -9.5",
+            "critique": "Kin 96% (air=1.39m l_lifted=0.65 fwd=3.08m) \u00b7 TMR 0.14 (#2/20) \u00b7 MotionCritic -9.0",
             "breakdown": {
-              "vlm_match": 34.4,
-              "vlm_quality": 27.0,
+              "vlm_match": 34.5,
+              "vlm_quality": 28.2,
               "bt_strength": 96.1,
-              "tmr_sim": 0.138,
-              "motion_critic": -9.47,
+              "tmr_sim": 0.141,
+              "motion_critic": -9.01,
               "anatomy": 18.0
             }
           }
@@ -8553,8 +8539,8 @@
           "num_frames": 60,
           "fps": 30,
           "gen_sec": 69.224,
-          "type": "native_world_deltas",
-          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Native 52-Bone PASS",
+          "type": "humanml3d",
+          "tuning_note": "Auto-Local \u00b7 Best-of-3 \u00b7 Real-Mesh Hand/Body Anti-Clip PASS",
           "metrics": {
             "score": -1.4694,
             "foot_skate": 0.2217,
@@ -8566,26 +8552,26 @@
           "audit": {
             "passed": true,
             "num_violations": 0,
-            "max_clip_cm": 0.51,
+            "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
           },
           "score": {
             "total": 62,
-            "accuracy": 35.5,
-            "naturalness": 26.4,
+            "accuracy": 34.3,
+            "naturalness": 27.4,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #2/5",
-            "critique": "Kin 75% (r_rise=0.67m r_vy=4.9m/s r_fwd=0.51m) \u00b7 TMR 0.45 (#1/20) \u00b7 MotionCritic -10.3",
+            "critique": "Kin 71% (r_rise=0.65m r_vy=5.7m/s r_fwd=0.51m) \u00b7 TMR 0.45 (#1/20) \u00b7 MotionCritic -9.9",
             "breakdown": {
-              "vlm_match": 35.5,
-              "vlm_quality": 26.4,
-              "bt_strength": 75.3,
-              "tmr_sim": 0.445,
-              "motion_critic": -10.32,
+              "vlm_match": 34.3,
+              "vlm_quality": 27.4,
+              "bt_strength": 71.1,
+              "tmr_sim": 0.449,
+              "motion_critic": -9.87,
               "anatomy": 18.0
             }
           }
@@ -8613,21 +8599,21 @@
             "violations": []
           },
           "score": {
-            "total": 52,
-            "accuracy": 27.2,
-            "naturalness": 24.8,
+            "total": 50,
+            "accuracy": 26.7,
+            "naturalness": 22.9,
             "prompt_rank": 5,
-            "rank": 3,
+            "rank": 5,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
-            "record": "Local #3/5",
-            "critique": "Kin 87% (drop=0.31m lat_lean=69deg) \u00b7 TMR 0.08 (#5/20) \u00b7 MotionCritic -9.6",
+            "record": "Local #5/5",
+            "critique": "Kin 86% (drop=0.30m lat_lean=67deg) \u00b7 TMR 0.08 (#5/20) \u00b7 MotionCritic -12.0",
             "breakdown": {
-              "vlm_match": 27.2,
-              "vlm_quality": 24.8,
-              "bt_strength": 87.1,
-              "tmr_sim": 0.084,
-              "motion_critic": -9.58,
+              "vlm_match": 26.7,
+              "vlm_quality": 22.9,
+              "bt_strength": 85.5,
+              "tmr_sim": 0.082,
+              "motion_critic": -11.99,
               "anatomy": 18.0
             }
           }
@@ -8656,20 +8642,20 @@
           },
           "score": {
             "total": 66,
-            "accuracy": 28.5,
-            "naturalness": 37.0,
-            "prompt_rank": 13,
+            "accuracy": 28.4,
+            "naturalness": 37.5,
+            "prompt_rank": 14,
             "rank": 4,
             "is_winner": false,
             "judge": "100% Local Offline (MotionCritic + TMR + 3D Kinematics)",
             "record": "Local #4/5",
-            "critique": "Kin 92% (both_hi=0.27m rise=2.36m) \u00b7 TMR -0.04 (#13/20) \u00b7 MotionCritic -1.8",
+            "critique": "Kin 91% (both_hi=0.27m rise=2.36m) \u00b7 TMR -0.03 (#14/20) \u00b7 MotionCritic -1.8",
             "breakdown": {
-              "vlm_match": 28.5,
-              "vlm_quality": 37.0,
-              "bt_strength": 91.5,
-              "tmr_sim": -0.037,
-              "motion_critic": -1.76,
+              "vlm_match": 28.4,
+              "vlm_quality": 37.5,
+              "bt_strength": 91.3,
+              "tmr_sim": -0.034,
+              "motion_critic": -1.77,
               "anatomy": 18.0
             }
           }
@@ -8682,31 +8668,31 @@
       {
         "model_id": "mdm",
         "name": "MDM",
-        "avg_score": 74.9,
-        "wins": 9
+        "avg_score": 74.2,
+        "wins": 8
       },
       {
         "model_id": "momask",
         "name": "MoMask",
-        "avg_score": 77.6,
-        "wins": 4
+        "avg_score": 76.8,
+        "wins": 5
       },
       {
         "model_id": "mardm",
         "name": "MARDM",
-        "avg_score": 76.0,
+        "avg_score": 75.2,
         "wins": 3
       },
       {
         "model_id": "motiongpt",
         "name": "MotionGPT",
-        "avg_score": 75.0,
+        "avg_score": 74.4,
         "wins": 3
       },
       {
         "model_id": "unimate",
         "name": "UniMate",
-        "avg_score": 60.5,
+        "avg_score": 61.0,
         "wins": 1
       }
     ]

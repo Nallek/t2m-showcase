@@ -221,17 +221,25 @@ let camTargetGoal = new THREE.Vector3(0, 0.95, 0);
 let camPosGoal = new THREE.Vector3(0, 2.7, 8.6);
 let camLerping = false;
 
+function isMobileView() {
+  return window.innerWidth <= 900;
+}
+
 function setCameraPreset(preset) {
   const isSpot = state.mode === 'spotlight';
-  const focusX = isSpot ? 0 : 0;
-  const dist = isSpot ? 3.2 : Math.max(8.8, state.actors.size * 2.18);
+  const focusX = 0;
+  const aspect = Math.max(0.4, viewport.clientWidth / Math.max(1, viewport.clientHeight));
+  const isPortrait = aspect < 0.95;
+  const dist = isSpot
+    ? (isPortrait ? 4.15 : 3.2)
+    : (isPortrait ? Math.max(13.2, state.actors.size * 2.95) : Math.max(8.8, state.actors.size * 2.18));
 
   if (preset === 'front') {
-    camPosGoal.set(focusX, isSpot ? 1.45 : 2.35, dist);
-    camTargetGoal.set(focusX, 0.95, 0);
+    camPosGoal.set(focusX, isSpot ? 1.42 : 2.35, dist);
+    camTargetGoal.set(focusX, isSpot && isPortrait ? 0.88 : 0.95, 0);
   } else if (preset === 'threeQuarter') {
-    camPosGoal.set(focusX + dist * 0.45, isSpot ? 1.7 : 2.7, dist * 0.82);
-    camTargetGoal.set(focusX, 0.92, 0);
+    camPosGoal.set(focusX + dist * 0.45, isSpot ? 1.62 : 2.7, dist * 0.82);
+    camTargetGoal.set(focusX, isSpot && isPortrait ? 0.88 : 0.92, 0);
   } else if (preset === 'side') {
     camPosGoal.set(focusX + dist * 0.95, isSpot ? 1.35 : 2.0, 0.2);
     camTargetGoal.set(focusX, 0.92, 0);
@@ -333,7 +341,7 @@ async function loadClip(modelId, promptId, variant = state.variant) {
     state.clipCache.set(key, null);
     return null;
   }
-  const resp = await fetch(`./data/${entry.file}?v=10`);
+  const resp = await fetch(`./data/${entry.file}?v=11`);
   if (!resp.ok) {
     state.clipCache.set(key, null);
     return null;
@@ -401,7 +409,16 @@ function updateAuditBadges() {
     });
   }
 
+  state.orderedModelIds = ordered.map((m) => m.id);
+  // On mobile spotlight, auto-focus #1 winner when switching prompts if current model isn't set
+  if (isMobileView() && state.mode === 'spotlight' && state.orderedModelIds.length && (!state.spotlightModelId || !state.orderedModelIds.includes(state.spotlightModelId))) {
+    state.spotlightModelId = state.orderedModelIds[0];
+  }
+
   const listEl = document.getElementById('modelList');
+  const mobBar = document.getElementById('mobileModelBar');
+  if (mobBar) mobBar.innerHTML = '';
+
   ordered.forEach((m, idx) => {
     const mid = m.id;
     const actor = state.actors.get(mid);
@@ -442,7 +459,66 @@ function updateAuditBadges() {
       }
       listEl.appendChild(btn);
     }
+
+    // Build mobile horizontal 1-tap ranked model pill
+    if (mobBar) {
+      const mp = document.createElement('button');
+      const isAct = state.mode === 'spotlight' && state.spotlightModelId === mid;
+      mp.className = 'm-model-pill' + (isWin ? ' winner' : '') + (isAct ? ' active' : '');
+      mp.dataset.modelId = mid;
+      mp.innerHTML = `<span class="m-dot" style="background:${m.color}"></span>${isWin ? '👑 ' : ''}${m.name}${score ? ` <span class="m-sc">${score.total}</span>` : ''}`;
+      mp.onclick = () => {
+        state.mode = 'spotlight';
+        state.spotlightModelId = mid;
+        updateLayout();
+      };
+      mobBar.appendChild(mp);
+    }
   });
+
+  if (mobBar) {
+    const allBtn = document.createElement('button');
+    allBtn.className = 'm-model-pill' + (state.mode === 'compare' ? ' active' : '');
+    allBtn.textContent = 'All 5';
+    allBtn.onclick = () => {
+      state.mode = 'compare';
+      updateLayout();
+    };
+    mobBar.appendChild(allBtn);
+  }
+  updateMobileInfoBar();
+}
+
+function updateMobileInfoBar() {
+  const titleEl = document.getElementById('mInfoTitle');
+  const subEl = document.getElementById('mInfoSub');
+  const mobBar = document.getElementById('mobileModelBar');
+  if (mobBar) {
+    mobBar.querySelectorAll('.m-model-pill').forEach((el) => {
+      if (el.dataset.modelId) {
+        el.classList.toggle('active', state.mode === 'spotlight' && state.spotlightModelId === el.dataset.modelId);
+      } else {
+        el.classList.toggle('active', state.mode === 'compare');
+      }
+    });
+  }
+  if (!titleEl || !subEl || !state.manifest) return;
+  if (state.mode === 'compare') {
+    titleEl.textContent = 'Side-by-Side (All 5 Models)';
+    subEl.textContent = 'Tap any model pill above for full-screen focus';
+    return;
+  }
+  const mid = state.spotlightModelId || state.orderedModelIds?.[0];
+  const m = state.manifest.models.find((x) => x.id === mid);
+  const entry = getClipMap(state.variant)?.[mid]?.[state.activePromptId];
+  const sc = entry?.score;
+  const au = entry?.audit;
+  if (!m) return;
+  const rk = sc ? (sc.is_winner ? '👑 #1' : `#${sc.rank}`) : '';
+  const scTxt = sc ? `${sc.total}/100` : '';
+  const passTxt = au ? (au.passed ? '✓ PASS' : `✗ FAIL (${au.num_violations})`) : '';
+  titleEl.textContent = `${rk} ${m.name} · ${scTxt} · ${passTxt}`.trim();
+  subEl.textContent = sc?.critique ? `${sc.critique}` : 'Tap for score & anatomy breakdown ⓘ';
 }
 
 function updateLayout() {
@@ -468,7 +544,24 @@ function updateLayout() {
   });
 
   updateSpotlightCard();
+  updateMobileInfoBar();
+  syncMobileDrawerButtons();
   setCameraPreset(isSpot ? 'threeQuarter' : 'front');
+}
+
+function syncMobileDrawerButtons() {
+  const mIn = document.getElementById('mBtnInPlace');
+  const mSk = document.getElementById('mBtnSkeleton');
+  const mSR = document.getElementById('mBtnStrictRaw');
+  const mA5 = document.getElementById('mBtnAll5');
+  if (mIn) mIn.textContent = `In-Place: ${state.inPlace ? 'ON' : 'OFF'}`;
+  if (mSk) mSk.textContent = `Skeleton: ${state.showSkeleton ? 'ON' : 'OFF'}`;
+  const hasRaw = !!(state.manifest?.variants?.raw && Object.keys(state.manifest.variants.raw).length);
+  if (mSR) {
+    mSR.style.display = hasRaw ? '' : 'none';
+    mSR.textContent = `Mode: ${state.variant === 'strict' ? 'Strict' : 'Raw'}`;
+  }
+  if (mA5) mA5.textContent = state.mode === 'spotlight' ? 'View: 1 Model' : 'View: All 5';
 }
 
 function updateSpotlightCard() {
@@ -667,9 +760,13 @@ function buildSidebar() {
       </div>
       <div class="p-sub">${p.prompt}</div>
     `;
-    btn.onclick = () => {
-      selectPrompt(p.id);
+    btn.onclick = async () => {
       document.getElementById('sidebar').classList.remove('open');
+      await selectPrompt(p.id);
+      if (isMobileView() && state.mode === 'spotlight' && state.orderedModelIds?.length) {
+        state.spotlightModelId = state.orderedModelIds[0];
+        updateLayout();
+      }
     };
     promptList.appendChild(btn);
   }
@@ -876,7 +973,7 @@ function updateVariantControls() {
 
 async function switchBatch(batchId) {
   if (!state.manifests[batchId]) {
-    const url = batchId === 'batch2' ? './data/manifest_batch2.json?v=10' : './data/manifest.json?v=10';
+    const url = batchId === 'batch2' ? './data/manifest_batch2.json?v=11' : './data/manifest.json?v=11';
     const resp = await fetch(url);
     if (!resp.ok) throw new Error(`Missing ${url}`);
     state.manifests[batchId] = await resp.json();
@@ -889,10 +986,14 @@ async function switchBatch(batchId) {
   if (b1) b1.classList.toggle('active', batchId === 'batch1');
   updateVariantControls();
   buildSidebar();
-  updateLayout();
   if (state.manifest.prompts.length > 0) {
     await selectPrompt(state.manifest.prompts[0].id);
+    if (isMobileView() && state.orderedModelIds?.length) {
+      state.mode = 'spotlight';
+      state.spotlightModelId = state.orderedModelIds[0];
+    }
   }
+  updateLayout();
 }
 
 const _bB2 = document.getElementById('btnBatch2');
@@ -900,13 +1001,81 @@ const _bB1 = document.getElementById('btnBatch1');
 if (_bB2) _bB2.onclick = () => switchBatch('batch2');
 if (_bB1) _bB1.onclick = () => switchBatch('batch1');
 
+// Mobile prev/next model, prev/next prompt, details drawer & view toggles
+function stepModel(delta) {
+  const arr = state.orderedModelIds || state.manifest?.models?.map((m) => m.id) || [];
+  if (!arr.length) return;
+  if (state.mode !== 'spotlight') {
+    state.mode = 'spotlight';
+    state.spotlightModelId = arr[0];
+  } else {
+    const cur = Math.max(0, arr.indexOf(state.spotlightModelId));
+    state.spotlightModelId = arr[(cur + delta + arr.length) % arr.length];
+  }
+  updateLayout();
+}
+function stepPrompt(delta) {
+  const arr = state.manifest?.prompts || [];
+  if (!arr.length) return;
+  const cur = Math.max(0, arr.findIndex((p) => p.id === state.activePromptId));
+  const next = arr[(cur + delta + arr.length) % arr.length];
+  selectPrompt(next.id).then(() => {
+    if (isMobileView() && state.mode === 'spotlight' && state.orderedModelIds?.length) {
+      state.spotlightModelId = state.orderedModelIds[0];
+      updateLayout();
+    }
+  });
+}
+document.getElementById('btnPrevModel')?.addEventListener('click', () => stepModel(-1));
+document.getElementById('btnNextModel')?.addEventListener('click', () => stepModel(1));
+document.getElementById('btnPrevPrompt')?.addEventListener('click', () => stepPrompt(-1));
+document.getElementById('btnNextPrompt')?.addEventListener('click', () => stepPrompt(1));
+document.getElementById('promptText')?.addEventListener('click', () => {
+  if (isMobileView()) document.getElementById('sidebar').classList.toggle('open');
+});
+document.getElementById('btnMobileDetails')?.addEventListener('click', () => {
+  if (state.mode !== 'spotlight' && state.orderedModelIds?.length) {
+    state.mode = 'spotlight';
+    state.spotlightModelId = state.orderedModelIds[0];
+    updateLayout();
+  }
+  document.getElementById('spotlightCard')?.classList.toggle('mobile-expanded');
+});
+document.getElementById('btnCloseCard')?.addEventListener('click', () => {
+  document.getElementById('spotlightCard')?.classList.remove('mobile-expanded');
+});
+document.getElementById('mBtnInPlace')?.addEventListener('click', () => {
+  state.inPlace = !state.inPlace;
+  btnInPlace?.classList.toggle('active', state.inPlace);
+  syncMobileDrawerButtons();
+  updateActorFrames(state.currentTime);
+});
+document.getElementById('mBtnSkeleton')?.addEventListener('click', () => {
+  state.showSkeleton = !state.showSkeleton;
+  btnSkeleton?.classList.toggle('active', state.showSkeleton);
+  syncMobileDrawerButtons();
+  updateActorFrames(state.currentTime);
+});
+document.getElementById('mBtnStrictRaw')?.addEventListener('click', () => {
+  setVariant(state.variant === 'strict' ? 'raw' : 'strict');
+  syncMobileDrawerButtons();
+});
+document.getElementById('mBtnAll5')?.addEventListener('click', () => {
+  state.mode = state.mode === 'spotlight' ? 'compare' : 'spotlight';
+  if (state.mode === 'spotlight' && !state.spotlightModelId && state.orderedModelIds?.length) {
+    state.spotlightModelId = state.orderedModelIds[0];
+  }
+  updateLayout();
+  document.getElementById('sidebar').classList.remove('open');
+});
+
 // ---- Boot ----
 async function init() {
   try {
     const loader = new GLTFLoader();
     const [gltf, m2Resp] = await Promise.all([
       loader.loadAsync('./assets/mannequin_cc0.glb'),
-      fetch('./data/manifest_batch2.json?v=10'),
+      fetch('./data/manifest_batch2.json?v=11'),
     ]);
     state.baseGltf = gltf;
     if (m2Resp.ok) {
@@ -914,7 +1083,7 @@ async function init() {
       state.batch = 'batch2';
       state.manifest = state.manifests.batch2;
     } else {
-      const m1Resp = await fetch('./data/manifest.json?v=10');
+      const m1Resp = await fetch('./data/manifest.json?v=11');
       state.manifests.batch1 = await m1Resp.json();
       state.batch = 'batch1';
       state.manifest = state.manifests.batch1;
@@ -923,12 +1092,18 @@ async function init() {
     buildActors(state.manifest.models);
     updateVariantControls();
     buildSidebar();
+    if (isMobileView()) {
+      state.mode = 'spotlight';
+    }
     state.spotlightModelId = state.manifest.models[0]?.id || null;
-    updateLayout();
 
     if (state.manifest.prompts.length > 0) {
       await selectPrompt(state.manifest.prompts[0].id);
+      if (isMobileView() && state.orderedModelIds?.length) {
+        state.spotlightModelId = state.orderedModelIds[0];
+      }
     }
+    updateLayout();
     requestAnimationFrame(animate);
   } catch (err) {
     document.getElementById('loadingText').textContent = `Failed to load showcase: ${err.message}`;
