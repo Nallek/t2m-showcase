@@ -173,6 +173,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 75,
+          "accuracy": 37.6,
+          "naturalness": 37.3,
+          "prompt_rank": 2,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.736,
+            "bigru_sim": 0.67,
+            "disc_prob": 0.731,
+            "anatomy": 18.0,
+            "foot_contact": 1.1,
+            "smoothness": 8.2,
+            "balance": 10.0
+          }
         }
       },
       "run": {
@@ -197,6 +214,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 85,
+          "accuracy": 46.7,
+          "naturalness": 38.1,
+          "prompt_rank": 1,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.858,
+            "bigru_sim": 0.785,
+            "disc_prob": 0.938,
+            "anatomy": 18.0,
+            "foot_contact": 2.7,
+            "smoothness": 7.4,
+            "balance": 10.0
+          }
         }
       },
       "punch": {
@@ -221,6 +255,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 83,
+          "accuracy": 37.2,
+          "naturalness": 45.6,
+          "prompt_rank": 1,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.567,
+            "bigru_sim": 0.925,
+            "disc_prob": 0.684,
+            "anatomy": 18.0,
+            "foot_contact": 8.8,
+            "smoothness": 8.8,
+            "balance": 10.0
+          }
         }
       },
       "kick": {
@@ -245,6 +296,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 90,
+          "accuracy": 44.4,
+          "naturalness": 45.9,
+          "prompt_rank": 1,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.698,
+            "bigru_sim": 0.949,
+            "disc_prob": 0.932,
+            "anatomy": 18.0,
+            "foot_contact": 9.8,
+            "smoothness": 8.1,
+            "balance": 10.0
+          }
         }
       },
       "jump": {
@@ -269,6 +337,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 95,
+          "accuracy": 47.6,
+          "naturalness": 47.6,
+          "prompt_rank": 2,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.839,
+            "bigru_sim": 0.989,
+            "disc_prob": 0.983,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 7.6,
+            "balance": 10.0
+          }
         }
       },
       "sit": {
@@ -293,6 +378,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 85,
+          "accuracy": 36.8,
+          "naturalness": 48.4,
+          "prompt_rank": 2,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.56,
+            "bigru_sim": 0.982,
+            "disc_prob": 0.72,
+            "anatomy": 18.0,
+            "foot_contact": 11.2,
+            "smoothness": 9.3,
+            "balance": 10.0
+          }
         }
       },
       "wave": {
@@ -317,6 +419,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 96,
+          "accuracy": 47.3,
+          "naturalness": 48.7,
+          "prompt_rank": 1,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.772,
+            "bigru_sim": 0.997,
+            "disc_prob": 0.998,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 8.7,
+            "balance": 10.0
+          }
         }
       },
       "dance": {
@@ -341,6 +460,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 80,
+          "accuracy": 41.5,
+          "naturalness": 38.8,
+          "prompt_rank": 2,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.729,
+            "bigru_sim": 0.785,
+            "disc_prob": 0.918,
+            "anatomy": 18.0,
+            "foot_contact": 4.9,
+            "smoothness": 5.9,
+            "balance": 10.0
+          }
         }
       },
       "zombie": {
@@ -365,6 +501,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 65,
+          "accuracy": 23.0,
+          "naturalness": 41.9,
+          "prompt_rank": 2,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.423,
+            "bigru_sim": 0.852,
+            "disc_prob": 0.104,
+            "anatomy": 18.0,
+            "foot_contact": 4.4,
+            "smoothness": 9.5,
+            "balance": 10.0
+          }
         }
       },
       "sneak": {
@@ -389,6 +542,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 82,
+          "accuracy": 35.5,
+          "naturalness": 46.2,
+          "prompt_rank": 2,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.533,
+            "bigru_sim": 0.945,
+            "disc_prob": 0.713,
+            "anatomy": 18.0,
+            "foot_contact": 8.6,
+            "smoothness": 9.6,
+            "balance": 10.0
+          }
         }
       }
     },
@@ -414,6 +584,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 82,
+          "accuracy": 45.8,
+          "naturalness": 36.7,
+          "prompt_rank": 1,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.731,
+            "bigru_sim": 0.967,
+            "disc_prob": 0.965,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 8.7,
+            "balance": 10.0
+          }
         }
       },
       "run": {
@@ -437,6 +624,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 87,
+          "accuracy": 46.1,
+          "naturalness": 41.3,
+          "prompt_rank": 2,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.856,
+            "bigru_sim": 0.837,
+            "disc_prob": 0.967,
+            "anatomy": 18.0,
+            "foot_contact": 5.3,
+            "smoothness": 8.0,
+            "balance": 10.0
+          }
         }
       },
       "punch": {
@@ -460,6 +664,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 68,
+          "accuracy": 21.9,
+          "naturalness": 46.3,
+          "prompt_rank": 3,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.511,
+            "bigru_sim": 0.677,
+            "disc_prob": 0.123,
+            "anatomy": 18.0,
+            "foot_contact": 9.3,
+            "smoothness": 9.0,
+            "balance": 10.0
+          }
         }
       },
       "kick": {
@@ -483,6 +704,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 93,
+          "accuracy": 44.8,
+          "naturalness": 47.8,
+          "prompt_rank": 2,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.739,
+            "bigru_sim": 0.978,
+            "disc_prob": 0.973,
+            "anatomy": 18.0,
+            "foot_contact": 10.9,
+            "smoothness": 8.8,
+            "balance": 10.0
+          }
         }
       },
       "jump": {
@@ -506,6 +744,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 96,
+          "accuracy": 48.3,
+          "naturalness": 48.0,
+          "prompt_rank": 2,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.863,
+            "bigru_sim": 0.988,
+            "disc_prob": 0.978,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 8.0,
+            "balance": 10.0
+          }
         }
       },
       "sit": {
@@ -529,6 +784,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 84,
+          "accuracy": 34.5,
+          "naturalness": 49.2,
+          "prompt_rank": 1,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.52,
+            "bigru_sim": 0.892,
+            "disc_prob": 0.616,
+            "anatomy": 18.0,
+            "foot_contact": 11.4,
+            "smoothness": 9.8,
+            "balance": 10.0
+          }
         }
       },
       "wave": {
@@ -552,6 +824,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 93,
+          "accuracy": 45.5,
+          "naturalness": 47.3,
+          "prompt_rank": 2,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.756,
+            "bigru_sim": 0.996,
+            "disc_prob": 0.998,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 7.3,
+            "balance": 10.0
+          }
         }
       },
       "dance": {
@@ -575,6 +864,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 82,
+          "accuracy": 38.5,
+          "naturalness": 43.2,
+          "prompt_rank": 2,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.607,
+            "bigru_sim": 0.843,
+            "disc_prob": 0.883,
+            "anatomy": 18.0,
+            "foot_contact": 7.4,
+            "smoothness": 7.9,
+            "balance": 10.0
+          }
         }
       },
       "zombie": {
@@ -598,6 +904,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 76,
+          "accuracy": 28.6,
+          "naturalness": 47.3,
+          "prompt_rank": 2,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.48,
+            "bigru_sim": 0.946,
+            "disc_prob": 0.314,
+            "anatomy": 18.0,
+            "foot_contact": 9.9,
+            "smoothness": 9.4,
+            "balance": 10.0
+          }
         }
       },
       "sneak": {
@@ -621,6 +944,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 75,
+          "accuracy": 39.4,
+          "naturalness": 35.6,
+          "prompt_rank": 2,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.724,
+            "bigru_sim": 0.784,
+            "disc_prob": 0.771,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 7.6,
+            "balance": 10.0
+          }
         }
       }
     },
@@ -646,6 +986,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 79,
+          "accuracy": 41.9,
+          "naturalness": 37.1,
+          "prompt_rank": 2,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.741,
+            "bigru_sim": 0.827,
+            "disc_prob": 0.884,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 9.1,
+            "balance": 10.0
+          }
         }
       },
       "run": {
@@ -669,6 +1026,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 85,
+          "accuracy": 42.3,
+          "naturalness": 43.1,
+          "prompt_rank": 1,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.673,
+            "bigru_sim": 0.848,
+            "disc_prob": 0.92,
+            "anatomy": 18.0,
+            "foot_contact": 6.3,
+            "smoothness": 8.8,
+            "balance": 10.0
+          }
         }
       },
       "punch": {
@@ -692,6 +1066,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 82,
+          "accuracy": 35.2,
+          "naturalness": 47.1,
+          "prompt_rank": 2,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.555,
+            "bigru_sim": 0.885,
+            "disc_prob": 0.704,
+            "anatomy": 18.0,
+            "foot_contact": 9.4,
+            "smoothness": 9.7,
+            "balance": 10.0
+          }
         }
       },
       "kick": {
@@ -715,6 +1106,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 92,
+          "accuracy": 45.9,
+          "naturalness": 46.1,
+          "prompt_rank": 1,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.733,
+            "bigru_sim": 0.969,
+            "disc_prob": 0.955,
+            "anatomy": 18.0,
+            "foot_contact": 9.5,
+            "smoothness": 9.1,
+            "balance": 9.5
+          }
         }
       },
       "jump": {
@@ -753,6 +1161,23 @@
               "count": 3
             }
           ]
+        },
+        "score": {
+          "total": 64,
+          "accuracy": 40.2,
+          "naturalness": 24.0,
+          "prompt_rank": 1,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.615,
+            "bigru_sim": 0.869,
+            "disc_prob": 0.862,
+            "anatomy": 12.8,
+            "foot_contact": 7.4,
+            "smoothness": 5.0,
+            "balance": 10.0
+          }
         }
       },
       "sit": {
@@ -784,6 +1209,23 @@
               "count": 48
             }
           ]
+        },
+        "score": {
+          "total": 43,
+          "accuracy": 19.4,
+          "naturalness": 24.0,
+          "prompt_rank": 2,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.444,
+            "bigru_sim": 0.269,
+            "disc_prob": 0.364,
+            "anatomy": 15.4,
+            "foot_contact": 0.0,
+            "smoothness": 8.7,
+            "balance": 6.0
+          }
         }
       },
       "wave": {
@@ -807,6 +1249,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 97,
+          "accuracy": 46.9,
+          "naturalness": 50.0,
+          "prompt_rank": 1,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.76,
+            "bigru_sim": 0.994,
+            "disc_prob": 0.996,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 10.0,
+            "balance": 10.0
+          }
         }
       },
       "dance": {
@@ -830,6 +1289,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 56,
+          "accuracy": 16.9,
+          "naturalness": 39.6,
+          "prompt_rank": 3,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.386,
+            "bigru_sim": 0.641,
+            "disc_prob": 0.038,
+            "anatomy": 18.0,
+            "foot_contact": 6.4,
+            "smoothness": 5.3,
+            "balance": 10.0
+          }
         }
       },
       "zombie": {
@@ -853,6 +1329,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 48,
+          "accuracy": 10.2,
+          "naturalness": 37.3,
+          "prompt_rank": 2,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.218,
+            "bigru_sim": 0.385,
+            "disc_prob": 0.023,
+            "anatomy": 18.0,
+            "foot_contact": 0.5,
+            "smoothness": 8.9,
+            "balance": 10.0
+          }
         }
       },
       "sneak": {
@@ -876,6 +1369,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 83,
+          "accuracy": 35.1,
+          "naturalness": 48.1,
+          "prompt_rank": 1,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.683,
+            "bigru_sim": 0.575,
+            "disc_prob": 0.642,
+            "anatomy": 18.0,
+            "foot_contact": 11.1,
+            "smoothness": 10.0,
+            "balance": 9.1
+          }
         }
       }
     },
@@ -901,6 +1411,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 80,
+          "accuracy": 43.5,
+          "naturalness": 36.5,
+          "prompt_rank": 1,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.713,
+            "bigru_sim": 0.894,
+            "disc_prob": 0.884,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 8.5,
+            "balance": 10.0
+          }
         }
       },
       "run": {
@@ -924,6 +1451,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 78,
+          "accuracy": 44.5,
+          "naturalness": 33.5,
+          "prompt_rank": 1,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.732,
+            "bigru_sim": 0.866,
+            "disc_prob": 0.973,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 5.5,
+            "balance": 10.0
+          }
         }
       },
       "punch": {
@@ -947,6 +1491,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 37,
+          "accuracy": 0.0,
+          "naturalness": 36.6,
+          "prompt_rank": 9,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": -0.052,
+            "bigru_sim": -0.223,
+            "disc_prob": 0.0,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 8.6,
+            "balance": 10.0
+          }
         }
       },
       "kick": {
@@ -970,6 +1531,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 47,
+          "accuracy": 0.0,
+          "naturalness": 46.9,
+          "prompt_rank": 9,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": -0.099,
+            "bigru_sim": -0.047,
+            "disc_prob": 0.0,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 6.9,
+            "balance": 10.0
+          }
         }
       },
       "jump": {
@@ -993,6 +1571,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 80,
+          "accuracy": 33.6,
+          "naturalness": 46.9,
+          "prompt_rank": 1,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.618,
+            "bigru_sim": 0.604,
+            "disc_prob": 0.633,
+            "anatomy": 18.0,
+            "foot_contact": 11.2,
+            "smoothness": 9.2,
+            "balance": 8.5
+          }
         }
       },
       "sit": {
@@ -1016,6 +1611,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 87,
+          "accuracy": 36.8,
+          "naturalness": 50.0,
+          "prompt_rank": 2,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.555,
+            "bigru_sim": 0.966,
+            "disc_prob": 0.741,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 10.0,
+            "balance": 10.0
+          }
         }
       },
       "wave": {
@@ -1039,6 +1651,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 88,
+          "accuracy": 40.0,
+          "naturalness": 47.9,
+          "prompt_rank": 1,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.502,
+            "bigru_sim": 0.997,
+            "disc_prob": 0.992,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 7.9,
+            "balance": 10.0
+          }
         }
       },
       "dance": {
@@ -1062,6 +1691,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 58,
+          "accuracy": 10.1,
+          "naturalness": 47.6,
+          "prompt_rank": 2,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.256,
+            "bigru_sim": 0.152,
+            "disc_prob": 0.121,
+            "anatomy": 18.0,
+            "foot_contact": 10.0,
+            "smoothness": 9.6,
+            "balance": 10.0
+          }
         }
       },
       "zombie": {
@@ -1085,6 +1731,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 53,
+          "accuracy": 10.5,
+          "naturalness": 42.8,
+          "prompt_rank": 2,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.08,
+            "bigru_sim": 0.452,
+            "disc_prob": 0.118,
+            "anatomy": 18.0,
+            "foot_contact": 5.3,
+            "smoothness": 9.5,
+            "balance": 10.0
+          }
         }
       },
       "sneak": {
@@ -1108,6 +1771,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 85,
+          "accuracy": 41.5,
+          "naturalness": 43.1,
+          "prompt_rank": 1,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.812,
+            "bigru_sim": 0.79,
+            "disc_prob": 0.646,
+            "anatomy": 18.0,
+            "foot_contact": 5.7,
+            "smoothness": 9.4,
+            "balance": 10.0
+          }
         }
       }
     },
@@ -1133,6 +1813,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 72,
+          "accuracy": 37.1,
+          "naturalness": 35.3,
+          "prompt_rank": 1,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.754,
+            "bigru_sim": 0.463,
+            "disc_prob": 0.751,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 7.3,
+            "balance": 10.0
+          }
         }
       },
       "run": {
@@ -1156,6 +1853,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 80,
+          "accuracy": 46.9,
+          "naturalness": 33.3,
+          "prompt_rank": 1,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.836,
+            "bigru_sim": 0.833,
+            "disc_prob": 0.97,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 7.3,
+            "balance": 8.0
+          }
         }
       },
       "punch": {
@@ -1179,6 +1893,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 77,
+          "accuracy": 36.4,
+          "naturalness": 40.2,
+          "prompt_rank": 2,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.669,
+            "bigru_sim": 0.751,
+            "disc_prob": 0.696,
+            "anatomy": 18.0,
+            "foot_contact": 7.2,
+            "smoothness": 5.0,
+            "balance": 10.0
+          }
         }
       },
       "kick": {
@@ -1202,6 +1933,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 50,
+          "accuracy": 20.9,
+          "naturalness": 29.0,
+          "prompt_rank": 3,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.52,
+            "bigru_sim": 0.551,
+            "disc_prob": 0.153,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 5.6,
+            "balance": 5.4
+          }
         }
       },
       "jump": {
@@ -1225,6 +1973,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 50,
+          "accuracy": 18.9,
+          "naturalness": 31.0,
+          "prompt_rank": 2,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.382,
+            "bigru_sim": 0.54,
+            "disc_prob": 0.187,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 5.0,
+            "balance": 8.0
+          }
         }
       },
       "sit": {
@@ -1248,6 +2013,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 61,
+          "accuracy": 18.1,
+          "naturalness": 42.9,
+          "prompt_rank": 3,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.088,
+            "bigru_sim": 0.98,
+            "disc_prob": 0.269,
+            "anatomy": 18.0,
+            "foot_contact": 11.8,
+            "smoothness": 6.9,
+            "balance": 6.2
+          }
         }
       },
       "wave": {
@@ -1271,6 +2053,23 @@
           "max_clip_cm": 0.7,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 81,
+          "accuracy": 37.1,
+          "naturalness": 43.8,
+          "prompt_rank": 2,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.645,
+            "bigru_sim": 0.648,
+            "disc_prob": 0.891,
+            "anatomy": 18.0,
+            "foot_contact": 9.2,
+            "smoothness": 6.6,
+            "balance": 10.0
+          }
         }
       },
       "dance": {
@@ -1294,6 +2093,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 69,
+          "accuracy": 19.9,
+          "naturalness": 48.7,
+          "prompt_rank": 2,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.298,
+            "bigru_sim": 0.52,
+            "disc_prob": 0.442,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 8.7,
+            "balance": 10.0
+          }
         }
       },
       "zombie": {
@@ -1317,6 +2133,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 49,
+          "accuracy": 18.1,
+          "naturalness": 31.0,
+          "prompt_rank": 2,
+          "rank": 4,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.426,
+            "bigru_sim": 0.168,
+            "disc_prob": 0.366,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 5.0,
+            "balance": 8.0
+          }
         }
       },
       "sneak": {
@@ -1340,6 +2173,23 @@
           "max_clip_cm": 0.0,
           "summary": "PASS (0 violations)",
           "violations": []
+        },
+        "score": {
+          "total": 65,
+          "accuracy": 30.7,
+          "naturalness": 34.0,
+          "prompt_rank": 2,
+          "rank": 5,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.476,
+            "bigru_sim": 0.911,
+            "disc_prob": 0.509,
+            "anatomy": 18.0,
+            "foot_contact": 0.0,
+            "smoothness": 8.1,
+            "balance": 7.9
+          }
         }
       }
     }
@@ -1390,6 +2240,23 @@
                 "count": 2
               }
             ]
+          },
+          "score": {
+            "total": 66,
+            "accuracy": 41.0,
+            "naturalness": 24.8,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.745,
+              "bigru_sim": 0.784,
+              "disc_prob": 0.847,
+              "anatomy": 7.6,
+              "foot_contact": 0.0,
+              "smoothness": 7.2,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -1435,6 +2302,23 @@
                 "count": 4
               }
             ]
+          },
+          "score": {
+            "total": 73,
+            "accuracy": 45.0,
+            "naturalness": 28.4,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.786,
+              "bigru_sim": 0.79,
+              "disc_prob": 0.948,
+              "anatomy": 7.6,
+              "foot_contact": 5.0,
+              "smoothness": 5.7,
+              "balance": 10.0
+            }
           }
         },
         "punch": {
@@ -1473,6 +2357,23 @@
                 "count": 2
               }
             ]
+          },
+          "score": {
+            "total": 67,
+            "accuracy": 38.2,
+            "naturalness": 29.2,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.695,
+              "bigru_sim": 0.888,
+              "disc_prob": 0.643,
+              "anatomy": 8.9,
+              "foot_contact": 4.1,
+              "smoothness": 6.2,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -1518,6 +2419,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 66,
+            "accuracy": 45.9,
+            "naturalness": 19.9,
+            "prompt_rank": 1,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.736,
+              "bigru_sim": 0.966,
+              "disc_prob": 0.951,
+              "anatomy": 0.0,
+              "foot_contact": 3.9,
+              "smoothness": 6.0,
+              "balance": 10.0
+            }
           }
         },
         "jump": {
@@ -1549,6 +2467,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 84,
+            "accuracy": 46.9,
+            "naturalness": 37.2,
+            "prompt_rank": 2,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.815,
+              "bigru_sim": 0.988,
+              "disc_prob": 0.977,
+              "anatomy": 12.8,
+              "foot_contact": 7.8,
+              "smoothness": 6.6,
+              "balance": 10.0
+            }
           }
         },
         "sit": {
@@ -1594,6 +2529,23 @@
                 "count": 6
               }
             ]
+          },
+          "score": {
+            "total": 56,
+            "accuracy": 39.2,
+            "naturalness": 17.3,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.664,
+              "bigru_sim": 0.955,
+              "disc_prob": 0.711,
+              "anatomy": 0.0,
+              "foot_contact": 2.3,
+              "smoothness": 5.0,
+              "balance": 10.0
+            }
           }
         },
         "wave": {
@@ -1632,6 +2584,23 @@
                 "count": 2
               }
             ]
+          },
+          "score": {
+            "total": 85,
+            "accuracy": 46.0,
+            "naturalness": 38.9,
+            "prompt_rank": 1,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.727,
+              "bigru_sim": 0.994,
+              "disc_prob": 0.996,
+              "anatomy": 10.2,
+              "foot_contact": 10.7,
+              "smoothness": 7.9,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -1677,6 +2646,23 @@
                 "count": 2
               }
             ]
+          },
+          "score": {
+            "total": 64,
+            "accuracy": 44.0,
+            "naturalness": 19.7,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.812,
+              "bigru_sim": 0.866,
+              "disc_prob": 0.857,
+              "anatomy": 0.0,
+              "foot_contact": 4.1,
+              "smoothness": 5.6,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -1708,6 +2694,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 47,
+            "accuracy": 10.0,
+            "naturalness": 37.1,
+            "prompt_rank": 4,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.267,
+              "bigru_sim": 0.276,
+              "disc_prob": 0.223,
+              "anatomy": 12.8,
+              "foot_contact": 6.1,
+              "smoothness": 8.2,
+              "balance": 10.0
+            }
           }
         },
         "sneak": {
@@ -1753,6 +2756,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 57,
+            "accuracy": 40.3,
+            "naturalness": 16.4,
+            "prompt_rank": 1,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.646,
+              "bigru_sim": 0.944,
+              "disc_prob": 0.738,
+              "anatomy": 0.0,
+              "foot_contact": 0.1,
+              "smoothness": 6.3,
+              "balance": 10.0
+            }
           }
         }
       },
@@ -1771,6 +2791,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 80,
+            "accuracy": 44.6,
+            "naturalness": 35.1,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.738,
+              "bigru_sim": 0.967,
+              "disc_prob": 0.969,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 7.1,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -1787,6 +2824,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 87,
+            "accuracy": 46.5,
+            "naturalness": 40.5,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.851,
+              "bigru_sim": 0.88,
+              "disc_prob": 0.979,
+              "anatomy": 18.0,
+              "foot_contact": 5.5,
+              "smoothness": 7.0,
+              "balance": 10.0
+            }
           }
         },
         "punch": {
@@ -1818,6 +2872,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 74,
+            "accuracy": 35.0,
+            "naturalness": 39.1,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.588,
+              "bigru_sim": 0.903,
+              "disc_prob": 0.508,
+              "anatomy": 12.8,
+              "foot_contact": 8.0,
+              "smoothness": 8.3,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -1863,6 +2934,23 @@
                 "count": 2
               }
             ]
+          },
+          "score": {
+            "total": 66,
+            "accuracy": 43.9,
+            "naturalness": 22.1,
+            "prompt_rank": 1,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.668,
+              "bigru_sim": 0.97,
+              "disc_prob": 0.93,
+              "anatomy": 0.0,
+              "foot_contact": 5.6,
+              "smoothness": 6.5,
+              "balance": 10.0
+            }
           }
         },
         "jump": {
@@ -1894,6 +2982,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 87,
+            "accuracy": 48.0,
+            "naturalness": 39.1,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.801,
+              "bigru_sim": 0.992,
+              "disc_prob": 0.98,
+              "anatomy": 12.8,
+              "foot_contact": 9.5,
+              "smoothness": 6.8,
+              "balance": 10.0
+            }
           }
         },
         "sit": {
@@ -1939,6 +3044,23 @@
                 "count": 14
               }
             ]
+          },
+          "score": {
+            "total": 55,
+            "accuracy": 38.0,
+            "naturalness": 17.4,
+            "prompt_rank": 1,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.559,
+              "bigru_sim": 0.977,
+              "disc_prob": 0.712,
+              "anatomy": 0.0,
+              "foot_contact": 1.7,
+              "smoothness": 5.8,
+              "balance": 10.0
+            }
           }
         },
         "wave": {
@@ -1955,6 +3077,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 93,
+            "accuracy": 45.8,
+            "naturalness": 46.9,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.718,
+              "bigru_sim": 0.994,
+              "disc_prob": 0.996,
+              "anatomy": 18.0,
+              "foot_contact": 11.9,
+              "smoothness": 7.1,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -2000,6 +3139,23 @@
                 "count": 2
               }
             ]
+          },
+          "score": {
+            "total": 63,
+            "accuracy": 38.8,
+            "naturalness": 24.3,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.712,
+              "bigru_sim": 0.79,
+              "disc_prob": 0.648,
+              "anatomy": 0.0,
+              "foot_contact": 7.8,
+              "smoothness": 6.5,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -2038,6 +3194,23 @@
                 "count": 10
               }
             ]
+          },
+          "score": {
+            "total": 67,
+            "accuracy": 40.6,
+            "naturalness": 26.6,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.659,
+              "bigru_sim": 0.827,
+              "disc_prob": 0.969,
+              "anatomy": 10.2,
+              "foot_contact": 0.0,
+              "smoothness": 6.4,
+              "balance": 10.0
+            }
           }
         },
         "sneak": {
@@ -2083,6 +3256,23 @@
                 "count": 4
               }
             ]
+          },
+          "score": {
+            "total": 59,
+            "accuracy": 40.5,
+            "naturalness": 18.6,
+            "prompt_rank": 1,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.677,
+              "bigru_sim": 0.884,
+              "disc_prob": 0.749,
+              "anatomy": 0.0,
+              "foot_contact": 1.6,
+              "smoothness": 7.0,
+              "balance": 10.0
+            }
           }
         }
       },
@@ -2116,6 +3306,23 @@
                 "count": 62
               }
             ]
+          },
+          "score": {
+            "total": 65,
+            "accuracy": 34.3,
+            "naturalness": 30.9,
+            "prompt_rank": 1,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.723,
+              "bigru_sim": 0.451,
+              "disc_prob": 0.618,
+              "anatomy": 12.8,
+              "foot_contact": 0.0,
+              "smoothness": 8.1,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -2140,6 +3347,23 @@
                 "count": 22
               }
             ]
+          },
+          "score": {
+            "total": 78,
+            "accuracy": 43.1,
+            "naturalness": 34.8,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.687,
+              "bigru_sim": 0.856,
+              "disc_prob": 0.955,
+              "anatomy": 15.4,
+              "foot_contact": 1.4,
+              "smoothness": 8.0,
+              "balance": 10.0
+            }
           }
         },
         "punch": {
@@ -2171,6 +3395,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 68,
+            "accuracy": 36.6,
+            "naturalness": 31.0,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.589,
+              "bigru_sim": 0.928,
+              "disc_prob": 0.596,
+              "anatomy": 12.8,
+              "foot_contact": 0.0,
+              "smoothness": 8.2,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -2209,6 +3450,23 @@
                 "count": 6
               }
             ]
+          },
+          "score": {
+            "total": 79,
+            "accuracy": 45.9,
+            "naturalness": 32.7,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.723,
+              "bigru_sim": 0.987,
+              "disc_prob": 0.966,
+              "anatomy": 10.2,
+              "foot_contact": 3.7,
+              "smoothness": 8.9,
+              "balance": 10.0
+            }
           }
         },
         "jump": {
@@ -2254,6 +3512,23 @@
                 "count": 11
               }
             ]
+          },
+          "score": {
+            "total": 70,
+            "accuracy": 46.0,
+            "naturalness": 24.0,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.818,
+              "bigru_sim": 0.91,
+              "disc_prob": 0.972,
+              "anatomy": 5.0,
+              "foot_contact": 6.6,
+              "smoothness": 8.0,
+              "balance": 10.0
+            }
           }
         },
         "sit": {
@@ -2299,6 +3574,23 @@
                 "count": 13
               }
             ]
+          },
+          "score": {
+            "total": 59,
+            "accuracy": 36.9,
+            "naturalness": 21.7,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.639,
+              "bigru_sim": 0.724,
+              "disc_prob": 0.716,
+              "anatomy": 0.0,
+              "foot_contact": 1.7,
+              "smoothness": 10.0,
+              "balance": 10.0
+            }
           }
         },
         "wave": {
@@ -2315,6 +3607,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 91,
+            "accuracy": 45.9,
+            "naturalness": 45.4,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.722,
+              "bigru_sim": 0.996,
+              "disc_prob": 0.996,
+              "anatomy": 18.0,
+              "foot_contact": 7.4,
+              "smoothness": 10.0,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -2353,6 +3662,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 46,
+            "accuracy": 24.3,
+            "naturalness": 21.3,
+            "prompt_rank": 2,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.57,
+              "bigru_sim": 0.574,
+              "disc_prob": 0.176,
+              "anatomy": 3.2,
+              "foot_contact": 1.1,
+              "smoothness": 7.0,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -2384,6 +3710,23 @@
                 "count": 80
               }
             ]
+          },
+          "score": {
+            "total": 50,
+            "accuracy": 16.9,
+            "naturalness": 32.6,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.447,
+              "bigru_sim": 0.097,
+              "disc_prob": 0.237,
+              "anatomy": 12.8,
+              "foot_contact": 0.0,
+              "smoothness": 9.8,
+              "balance": 10.0
+            }
           }
         },
         "sneak": {
@@ -2422,6 +3765,23 @@
                 "count": 5
               }
             ]
+          },
+          "score": {
+            "total": 64,
+            "accuracy": 39.6,
+            "naturalness": 24.0,
+            "prompt_rank": 2,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.677,
+              "bigru_sim": 0.929,
+              "disc_prob": 0.74,
+              "anatomy": 10.2,
+              "foot_contact": 0.0,
+              "smoothness": 9.5,
+              "balance": 10.0
+            }
           }
         }
       },
@@ -2440,6 +3800,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 79,
+            "accuracy": 44.3,
+            "naturalness": 35.0,
+            "prompt_rank": 2,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.74,
+              "bigru_sim": 0.942,
+              "disc_prob": 0.956,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 7.0,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -2485,6 +3862,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 63,
+            "accuracy": 40.2,
+            "naturalness": 22.6,
+            "prompt_rank": 1,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.651,
+              "bigru_sim": 0.784,
+              "disc_prob": 0.873,
+              "anatomy": 7.6,
+              "foot_contact": 0.0,
+              "smoothness": 5.0,
+              "balance": 10.0
+            }
           }
         },
         "punch": {
@@ -2530,6 +3924,23 @@
                 "count": 40
               }
             ]
+          },
+          "score": {
+            "total": 46,
+            "accuracy": 25.1,
+            "naturalness": 20.5,
+            "prompt_rank": 2,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.448,
+              "bigru_sim": 0.87,
+              "disc_prob": 0.193,
+              "anatomy": 2.1,
+              "foot_contact": 2.8,
+              "smoothness": 5.6,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -2575,6 +3986,23 @@
                 "count": 7
               }
             ]
+          },
+          "score": {
+            "total": 69,
+            "accuracy": 45.6,
+            "naturalness": 23.5,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.728,
+              "bigru_sim": 0.953,
+              "disc_prob": 0.979,
+              "anatomy": 0.0,
+              "foot_contact": 6.1,
+              "smoothness": 7.3,
+              "balance": 10.0
+            }
           }
         },
         "jump": {
@@ -2591,6 +4019,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 91,
+            "accuracy": 47.0,
+            "naturalness": 44.1,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.762,
+              "bigru_sim": 0.995,
+              "disc_prob": 0.982,
+              "anatomy": 18.0,
+              "foot_contact": 9.3,
+              "smoothness": 6.7,
+              "balance": 10.0
+            }
           }
         },
         "sit": {
@@ -2636,6 +4081,23 @@
                 "count": 15
               }
             ]
+          },
+          "score": {
+            "total": 68,
+            "accuracy": 41.6,
+            "naturalness": 26.1,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.652,
+              "bigru_sim": 0.971,
+              "disc_prob": 0.797,
+              "anatomy": 0.0,
+              "foot_contact": 8.3,
+              "smoothness": 7.8,
+              "balance": 10.0
+            }
           }
         },
         "wave": {
@@ -2660,6 +4122,23 @@
                 "count": 14
               }
             ]
+          },
+          "score": {
+            "total": 90,
+            "accuracy": 46.9,
+            "naturalness": 43.4,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.757,
+              "bigru_sim": 0.994,
+              "disc_prob": 0.997,
+              "anatomy": 15.4,
+              "foot_contact": 10.3,
+              "smoothness": 7.7,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -2705,6 +4184,23 @@
                 "count": 19
               }
             ]
+          },
+          "score": {
+            "total": 63,
+            "accuracy": 43.6,
+            "naturalness": 19.8,
+            "prompt_rank": 2,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.781,
+              "bigru_sim": 0.838,
+              "disc_prob": 0.918,
+              "anatomy": 0.0,
+              "foot_contact": 4.6,
+              "smoothness": 5.1,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -2750,6 +4246,23 @@
                 "count": 50
               }
             ]
+          },
+          "score": {
+            "total": 63,
+            "accuracy": 39.7,
+            "naturalness": 23.2,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.609,
+              "bigru_sim": 0.753,
+              "disc_prob": 0.965,
+              "anatomy": 2.4,
+              "foot_contact": 3.5,
+              "smoothness": 7.3,
+              "balance": 10.0
+            }
           }
         },
         "sneak": {
@@ -2774,6 +4287,23 @@
                 "count": 5
               }
             ]
+          },
+          "score": {
+            "total": 75,
+            "accuracy": 35.0,
+            "naturalness": 40.3,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.656,
+              "bigru_sim": 0.718,
+              "disc_prob": 0.548,
+              "anatomy": 15.4,
+              "foot_contact": 6.5,
+              "smoothness": 8.4,
+              "balance": 10.0
+            }
           }
         }
       },
@@ -2792,6 +4322,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 68,
+            "accuracy": 32.8,
+            "naturalness": 35.6,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.739,
+              "bigru_sim": 0.281,
+              "disc_prob": 0.646,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 7.6,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -2816,6 +4363,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 70,
+            "accuracy": 46.8,
+            "naturalness": 22.8,
+            "prompt_rank": 1,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.813,
+              "bigru_sim": 0.874,
+              "disc_prob": 0.972,
+              "anatomy": 12.0,
+              "foot_contact": 0.7,
+              "smoothness": 3.2,
+              "balance": 6.9
+            }
           }
         },
         "punch": {
@@ -2832,6 +4396,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 77,
+            "accuracy": 35.9,
+            "naturalness": 41.0,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.717,
+              "bigru_sim": 0.596,
+              "disc_prob": 0.611,
+              "anatomy": 18.0,
+              "foot_contact": 8.0,
+              "smoothness": 5.0,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -2856,6 +4437,23 @@
                 "count": 3
               }
             ]
+          },
+          "score": {
+            "total": 76,
+            "accuracy": 45.4,
+            "naturalness": 30.4,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.717,
+              "bigru_sim": 0.969,
+              "disc_prob": 0.964,
+              "anatomy": 15.4,
+              "foot_contact": 0.0,
+              "smoothness": 5.0,
+              "balance": 10.0
+            }
           }
         },
         "jump": {
@@ -2880,6 +4478,23 @@
                 "count": 3
               }
             ]
+          },
+          "score": {
+            "total": 60,
+            "accuracy": 33.3,
+            "naturalness": 27.0,
+            "prompt_rank": 1,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.343,
+              "bigru_sim": 0.904,
+              "disc_prob": 0.866,
+              "anatomy": 15.4,
+              "foot_contact": 0.0,
+              "smoothness": 3.6,
+              "balance": 8.0
+            }
           }
         },
         "sit": {
@@ -2911,6 +4526,23 @@
                 "count": 22
               }
             ]
+          },
+          "score": {
+            "total": 65,
+            "accuracy": 40.9,
+            "naturalness": 24.0,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.595,
+              "bigru_sim": 0.951,
+              "disc_prob": 0.879,
+              "anatomy": 10.8,
+              "foot_contact": 10.2,
+              "smoothness": 7.6,
+              "balance": 2.6
+            }
           }
         },
         "wave": {
@@ -2927,6 +4559,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 75,
+            "accuracy": 30.8,
+            "naturalness": 43.8,
+            "prompt_rank": 1,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.384,
+              "bigru_sim": 0.67,
+              "disc_prob": 0.826,
+              "anatomy": 18.0,
+              "foot_contact": 9.6,
+              "smoothness": 6.1,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -2972,6 +4621,23 @@
                 "count": 1
               }
             ]
+          },
+          "score": {
+            "total": 57,
+            "accuracy": 40.7,
+            "naturalness": 16.2,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.795,
+              "bigru_sim": 0.763,
+              "disc_prob": 0.75,
+              "anatomy": 0.0,
+              "foot_contact": 1.2,
+              "smoothness": 5.0,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -2988,6 +4654,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 61,
+            "accuracy": 30.5,
+            "naturalness": 30.9,
+            "prompt_rank": 2,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.731,
+              "bigru_sim": 0.443,
+              "disc_prob": 0.435,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 4.9,
+              "balance": 8.0
+            }
           }
         },
         "sneak": {
@@ -3004,6 +4687,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 73,
+            "accuracy": 41.7,
+            "naturalness": 31.7,
+            "prompt_rank": 2,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.745,
+              "bigru_sim": 0.869,
+              "disc_prob": 0.82,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 6.1,
+              "balance": 7.6
+            }
           }
         }
       }
@@ -3039,6 +4739,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 75,
+            "accuracy": 37.6,
+            "naturalness": 37.3,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.736,
+              "bigru_sim": 0.67,
+              "disc_prob": 0.731,
+              "anatomy": 18.0,
+              "foot_contact": 1.1,
+              "smoothness": 8.2,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -3063,6 +4780,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 85,
+            "accuracy": 46.7,
+            "naturalness": 38.1,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.858,
+              "bigru_sim": 0.785,
+              "disc_prob": 0.938,
+              "anatomy": 18.0,
+              "foot_contact": 2.7,
+              "smoothness": 7.4,
+              "balance": 10.0
+            }
           }
         },
         "punch": {
@@ -3087,6 +4821,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 83,
+            "accuracy": 37.2,
+            "naturalness": 45.6,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.567,
+              "bigru_sim": 0.925,
+              "disc_prob": 0.684,
+              "anatomy": 18.0,
+              "foot_contact": 8.8,
+              "smoothness": 8.8,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -3111,6 +4862,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 90,
+            "accuracy": 44.4,
+            "naturalness": 45.9,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.698,
+              "bigru_sim": 0.949,
+              "disc_prob": 0.932,
+              "anatomy": 18.0,
+              "foot_contact": 9.8,
+              "smoothness": 8.1,
+              "balance": 10.0
+            }
           }
         },
         "jump": {
@@ -3135,6 +4903,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 95,
+            "accuracy": 47.6,
+            "naturalness": 47.6,
+            "prompt_rank": 2,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.839,
+              "bigru_sim": 0.989,
+              "disc_prob": 0.983,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 7.6,
+              "balance": 10.0
+            }
           }
         },
         "sit": {
@@ -3159,6 +4944,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 85,
+            "accuracy": 36.8,
+            "naturalness": 48.4,
+            "prompt_rank": 2,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.56,
+              "bigru_sim": 0.982,
+              "disc_prob": 0.72,
+              "anatomy": 18.0,
+              "foot_contact": 11.2,
+              "smoothness": 9.3,
+              "balance": 10.0
+            }
           }
         },
         "wave": {
@@ -3183,6 +4985,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 96,
+            "accuracy": 47.3,
+            "naturalness": 48.7,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.772,
+              "bigru_sim": 0.997,
+              "disc_prob": 0.998,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 8.7,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -3207,6 +5026,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 80,
+            "accuracy": 41.5,
+            "naturalness": 38.8,
+            "prompt_rank": 2,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.729,
+              "bigru_sim": 0.785,
+              "disc_prob": 0.918,
+              "anatomy": 18.0,
+              "foot_contact": 4.9,
+              "smoothness": 5.9,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -3231,6 +5067,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 65,
+            "accuracy": 23.0,
+            "naturalness": 41.9,
+            "prompt_rank": 2,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.423,
+              "bigru_sim": 0.852,
+              "disc_prob": 0.104,
+              "anatomy": 18.0,
+              "foot_contact": 4.4,
+              "smoothness": 9.5,
+              "balance": 10.0
+            }
           }
         },
         "sneak": {
@@ -3255,6 +5108,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 82,
+            "accuracy": 35.5,
+            "naturalness": 46.2,
+            "prompt_rank": 2,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.533,
+              "bigru_sim": 0.945,
+              "disc_prob": 0.713,
+              "anatomy": 18.0,
+              "foot_contact": 8.6,
+              "smoothness": 9.6,
+              "balance": 10.0
+            }
           }
         }
       },
@@ -3280,6 +5150,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 82,
+            "accuracy": 45.8,
+            "naturalness": 36.7,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.731,
+              "bigru_sim": 0.967,
+              "disc_prob": 0.965,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 8.7,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -3303,6 +5190,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 87,
+            "accuracy": 46.1,
+            "naturalness": 41.3,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.856,
+              "bigru_sim": 0.837,
+              "disc_prob": 0.967,
+              "anatomy": 18.0,
+              "foot_contact": 5.3,
+              "smoothness": 8.0,
+              "balance": 10.0
+            }
           }
         },
         "punch": {
@@ -3326,6 +5230,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 68,
+            "accuracy": 21.9,
+            "naturalness": 46.3,
+            "prompt_rank": 3,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.511,
+              "bigru_sim": 0.677,
+              "disc_prob": 0.123,
+              "anatomy": 18.0,
+              "foot_contact": 9.3,
+              "smoothness": 9.0,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -3349,6 +5270,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 93,
+            "accuracy": 44.8,
+            "naturalness": 47.8,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.739,
+              "bigru_sim": 0.978,
+              "disc_prob": 0.973,
+              "anatomy": 18.0,
+              "foot_contact": 10.9,
+              "smoothness": 8.8,
+              "balance": 10.0
+            }
           }
         },
         "jump": {
@@ -3372,6 +5310,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 96,
+            "accuracy": 48.3,
+            "naturalness": 48.0,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.863,
+              "bigru_sim": 0.988,
+              "disc_prob": 0.978,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 8.0,
+              "balance": 10.0
+            }
           }
         },
         "sit": {
@@ -3395,6 +5350,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 84,
+            "accuracy": 34.5,
+            "naturalness": 49.2,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.52,
+              "bigru_sim": 0.892,
+              "disc_prob": 0.616,
+              "anatomy": 18.0,
+              "foot_contact": 11.4,
+              "smoothness": 9.8,
+              "balance": 10.0
+            }
           }
         },
         "wave": {
@@ -3418,6 +5390,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 93,
+            "accuracy": 45.5,
+            "naturalness": 47.3,
+            "prompt_rank": 2,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.756,
+              "bigru_sim": 0.996,
+              "disc_prob": 0.998,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 7.3,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -3441,6 +5430,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 82,
+            "accuracy": 38.5,
+            "naturalness": 43.2,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.607,
+              "bigru_sim": 0.843,
+              "disc_prob": 0.883,
+              "anatomy": 18.0,
+              "foot_contact": 7.4,
+              "smoothness": 7.9,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -3464,6 +5470,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 76,
+            "accuracy": 28.6,
+            "naturalness": 47.3,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.48,
+              "bigru_sim": 0.946,
+              "disc_prob": 0.314,
+              "anatomy": 18.0,
+              "foot_contact": 9.9,
+              "smoothness": 9.4,
+              "balance": 10.0
+            }
           }
         },
         "sneak": {
@@ -3487,6 +5510,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 75,
+            "accuracy": 39.4,
+            "naturalness": 35.6,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.724,
+              "bigru_sim": 0.784,
+              "disc_prob": 0.771,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 7.6,
+              "balance": 10.0
+            }
           }
         }
       },
@@ -3512,6 +5552,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 79,
+            "accuracy": 41.9,
+            "naturalness": 37.1,
+            "prompt_rank": 2,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.741,
+              "bigru_sim": 0.827,
+              "disc_prob": 0.884,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 9.1,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -3535,6 +5592,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 85,
+            "accuracy": 42.3,
+            "naturalness": 43.1,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.673,
+              "bigru_sim": 0.848,
+              "disc_prob": 0.92,
+              "anatomy": 18.0,
+              "foot_contact": 6.3,
+              "smoothness": 8.8,
+              "balance": 10.0
+            }
           }
         },
         "punch": {
@@ -3558,6 +5632,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 82,
+            "accuracy": 35.2,
+            "naturalness": 47.1,
+            "prompt_rank": 2,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.555,
+              "bigru_sim": 0.885,
+              "disc_prob": 0.704,
+              "anatomy": 18.0,
+              "foot_contact": 9.4,
+              "smoothness": 9.7,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -3581,6 +5672,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 92,
+            "accuracy": 45.9,
+            "naturalness": 46.1,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.733,
+              "bigru_sim": 0.969,
+              "disc_prob": 0.955,
+              "anatomy": 18.0,
+              "foot_contact": 9.5,
+              "smoothness": 9.1,
+              "balance": 9.5
+            }
           }
         },
         "jump": {
@@ -3619,6 +5727,23 @@
                 "count": 3
               }
             ]
+          },
+          "score": {
+            "total": 64,
+            "accuracy": 40.2,
+            "naturalness": 24.0,
+            "prompt_rank": 1,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.615,
+              "bigru_sim": 0.869,
+              "disc_prob": 0.862,
+              "anatomy": 12.8,
+              "foot_contact": 7.4,
+              "smoothness": 5.0,
+              "balance": 10.0
+            }
           }
         },
         "sit": {
@@ -3650,6 +5775,23 @@
                 "count": 48
               }
             ]
+          },
+          "score": {
+            "total": 43,
+            "accuracy": 19.4,
+            "naturalness": 24.0,
+            "prompt_rank": 2,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.444,
+              "bigru_sim": 0.269,
+              "disc_prob": 0.364,
+              "anatomy": 15.4,
+              "foot_contact": 0.0,
+              "smoothness": 8.7,
+              "balance": 6.0
+            }
           }
         },
         "wave": {
@@ -3673,6 +5815,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 97,
+            "accuracy": 46.9,
+            "naturalness": 50.0,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.76,
+              "bigru_sim": 0.994,
+              "disc_prob": 0.996,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 10.0,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -3696,6 +5855,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 56,
+            "accuracy": 16.9,
+            "naturalness": 39.6,
+            "prompt_rank": 3,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.386,
+              "bigru_sim": 0.641,
+              "disc_prob": 0.038,
+              "anatomy": 18.0,
+              "foot_contact": 6.4,
+              "smoothness": 5.3,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -3719,6 +5895,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 48,
+            "accuracy": 10.2,
+            "naturalness": 37.3,
+            "prompt_rank": 2,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.218,
+              "bigru_sim": 0.385,
+              "disc_prob": 0.023,
+              "anatomy": 18.0,
+              "foot_contact": 0.5,
+              "smoothness": 8.9,
+              "balance": 10.0
+            }
           }
         },
         "sneak": {
@@ -3742,6 +5935,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 83,
+            "accuracy": 35.1,
+            "naturalness": 48.1,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.683,
+              "bigru_sim": 0.575,
+              "disc_prob": 0.642,
+              "anatomy": 18.0,
+              "foot_contact": 11.1,
+              "smoothness": 10.0,
+              "balance": 9.1
+            }
           }
         }
       },
@@ -3767,6 +5977,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 80,
+            "accuracy": 43.5,
+            "naturalness": 36.5,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.713,
+              "bigru_sim": 0.894,
+              "disc_prob": 0.884,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 8.5,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -3790,6 +6017,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 78,
+            "accuracy": 44.5,
+            "naturalness": 33.5,
+            "prompt_rank": 1,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.732,
+              "bigru_sim": 0.866,
+              "disc_prob": 0.973,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 5.5,
+              "balance": 10.0
+            }
           }
         },
         "punch": {
@@ -3813,6 +6057,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 37,
+            "accuracy": 0.0,
+            "naturalness": 36.6,
+            "prompt_rank": 9,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": -0.052,
+              "bigru_sim": -0.223,
+              "disc_prob": 0.0,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 8.6,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -3836,6 +6097,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 47,
+            "accuracy": 0.0,
+            "naturalness": 46.9,
+            "prompt_rank": 9,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": -0.099,
+              "bigru_sim": -0.047,
+              "disc_prob": 0.0,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 6.9,
+              "balance": 10.0
+            }
           }
         },
         "jump": {
@@ -3859,6 +6137,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 80,
+            "accuracy": 33.6,
+            "naturalness": 46.9,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.618,
+              "bigru_sim": 0.604,
+              "disc_prob": 0.633,
+              "anatomy": 18.0,
+              "foot_contact": 11.2,
+              "smoothness": 9.2,
+              "balance": 8.5
+            }
           }
         },
         "sit": {
@@ -3882,6 +6177,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 87,
+            "accuracy": 36.8,
+            "naturalness": 50.0,
+            "prompt_rank": 2,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.555,
+              "bigru_sim": 0.966,
+              "disc_prob": 0.741,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 10.0,
+              "balance": 10.0
+            }
           }
         },
         "wave": {
@@ -3905,6 +6217,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 88,
+            "accuracy": 40.0,
+            "naturalness": 47.9,
+            "prompt_rank": 1,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.502,
+              "bigru_sim": 0.997,
+              "disc_prob": 0.992,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 7.9,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -3928,6 +6257,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 58,
+            "accuracy": 10.1,
+            "naturalness": 47.6,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.256,
+              "bigru_sim": 0.152,
+              "disc_prob": 0.121,
+              "anatomy": 18.0,
+              "foot_contact": 10.0,
+              "smoothness": 9.6,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -3951,6 +6297,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 53,
+            "accuracy": 10.5,
+            "naturalness": 42.8,
+            "prompt_rank": 2,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.08,
+              "bigru_sim": 0.452,
+              "disc_prob": 0.118,
+              "anatomy": 18.0,
+              "foot_contact": 5.3,
+              "smoothness": 9.5,
+              "balance": 10.0
+            }
           }
         },
         "sneak": {
@@ -3974,6 +6337,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 85,
+            "accuracy": 41.5,
+            "naturalness": 43.1,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.812,
+              "bigru_sim": 0.79,
+              "disc_prob": 0.646,
+              "anatomy": 18.0,
+              "foot_contact": 5.7,
+              "smoothness": 9.4,
+              "balance": 10.0
+            }
           }
         }
       },
@@ -3999,6 +6379,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 72,
+            "accuracy": 37.1,
+            "naturalness": 35.3,
+            "prompt_rank": 1,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.754,
+              "bigru_sim": 0.463,
+              "disc_prob": 0.751,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 7.3,
+              "balance": 10.0
+            }
           }
         },
         "run": {
@@ -4022,6 +6419,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 80,
+            "accuracy": 46.9,
+            "naturalness": 33.3,
+            "prompt_rank": 1,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.836,
+              "bigru_sim": 0.833,
+              "disc_prob": 0.97,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 7.3,
+              "balance": 8.0
+            }
           }
         },
         "punch": {
@@ -4045,6 +6459,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 77,
+            "accuracy": 36.4,
+            "naturalness": 40.2,
+            "prompt_rank": 2,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.669,
+              "bigru_sim": 0.751,
+              "disc_prob": 0.696,
+              "anatomy": 18.0,
+              "foot_contact": 7.2,
+              "smoothness": 5.0,
+              "balance": 10.0
+            }
           }
         },
         "kick": {
@@ -4068,6 +6499,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 50,
+            "accuracy": 20.9,
+            "naturalness": 29.0,
+            "prompt_rank": 3,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.52,
+              "bigru_sim": 0.551,
+              "disc_prob": 0.153,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 5.6,
+              "balance": 5.4
+            }
           }
         },
         "jump": {
@@ -4091,6 +6539,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 50,
+            "accuracy": 18.9,
+            "naturalness": 31.0,
+            "prompt_rank": 2,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.382,
+              "bigru_sim": 0.54,
+              "disc_prob": 0.187,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 5.0,
+              "balance": 8.0
+            }
           }
         },
         "sit": {
@@ -4114,6 +6579,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 61,
+            "accuracy": 18.1,
+            "naturalness": 42.9,
+            "prompt_rank": 3,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.088,
+              "bigru_sim": 0.98,
+              "disc_prob": 0.269,
+              "anatomy": 18.0,
+              "foot_contact": 11.8,
+              "smoothness": 6.9,
+              "balance": 6.2
+            }
           }
         },
         "wave": {
@@ -4137,6 +6619,23 @@
             "max_clip_cm": 0.7,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 81,
+            "accuracy": 37.1,
+            "naturalness": 43.8,
+            "prompt_rank": 2,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.645,
+              "bigru_sim": 0.648,
+              "disc_prob": 0.891,
+              "anatomy": 18.0,
+              "foot_contact": 9.2,
+              "smoothness": 6.6,
+              "balance": 10.0
+            }
           }
         },
         "dance": {
@@ -4160,6 +6659,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 69,
+            "accuracy": 19.9,
+            "naturalness": 48.7,
+            "prompt_rank": 2,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.298,
+              "bigru_sim": 0.52,
+              "disc_prob": 0.442,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 8.7,
+              "balance": 10.0
+            }
           }
         },
         "zombie": {
@@ -4183,6 +6699,23 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 49,
+            "accuracy": 18.1,
+            "naturalness": 31.0,
+            "prompt_rank": 2,
+            "rank": 4,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.426,
+              "bigru_sim": 0.168,
+              "disc_prob": 0.366,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 5.0,
+              "balance": 8.0
+            }
           }
         },
         "sneak": {
@@ -4206,9 +6739,92 @@
             "max_clip_cm": 0.0,
             "summary": "PASS (0 violations)",
             "violations": []
+          },
+          "score": {
+            "total": 65,
+            "accuracy": 30.7,
+            "naturalness": 34.0,
+            "prompt_rank": 2,
+            "rank": 5,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.476,
+              "bigru_sim": 0.911,
+              "disc_prob": 0.509,
+              "anatomy": 18.0,
+              "foot_contact": 0.0,
+              "smoothness": 8.1,
+              "balance": 7.9
+            }
           }
         }
       }
     }
+  },
+  "leaderboard": {
+    "strict": [
+      {
+        "id": "momask",
+        "name": "MoMask",
+        "avg_score": 83.6,
+        "wins": 6
+      },
+      {
+        "id": "mardm",
+        "name": "MARDM",
+        "avg_score": 83.6,
+        "wins": 1
+      },
+      {
+        "id": "mdm",
+        "name": "MDM",
+        "avg_score": 72.9,
+        "wins": 1
+      },
+      {
+        "id": "motiongpt",
+        "name": "MotionGPT",
+        "avg_score": 69.3,
+        "wins": 2
+      },
+      {
+        "id": "unimate",
+        "name": "UniMate",
+        "avg_score": 65.4,
+        "wins": 0
+      }
+    ],
+    "raw": [
+      {
+        "id": "momask",
+        "name": "MoMask",
+        "avg_score": 73.1,
+        "wins": 4
+      },
+      {
+        "id": "motiongpt",
+        "name": "MotionGPT",
+        "avg_score": 70.7,
+        "wins": 3
+      },
+      {
+        "id": "unimate",
+        "name": "UniMate",
+        "avg_score": 68.2,
+        "wins": 1
+      },
+      {
+        "id": "mdm",
+        "name": "MDM",
+        "avg_score": 67.0,
+        "wins": 1
+      },
+      {
+        "id": "mardm",
+        "name": "MARDM",
+        "avg_score": 66.5,
+        "wins": 1
+      }
+    ]
   }
 }

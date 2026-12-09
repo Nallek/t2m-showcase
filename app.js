@@ -64,72 +64,88 @@ grid.position.y = 0.002;
 scene.add(grid);
 
 // ---- Helpers ----
-function drawLabelCanvas(canvas, title, subtitle, accentHex, audit) {
+function drawLabelCanvas(canvas, title, subtitle, accentHex, audit, score) {
   const ctx = canvas.getContext('2d');
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-  // Pill background
-  ctx.fillStyle = 'rgba(13, 18, 28, 0.90)';
-  ctx.strokeStyle = accentHex;
-  ctx.lineWidth = 4;
+  const isWinner = !!(score && score.is_winner);
+
+  // Pill background (gold border glow for #1 winner!)
+  ctx.fillStyle = isWinner ? 'rgba(26, 23, 14, 0.94)' : 'rgba(13, 18, 28, 0.90)';
+  ctx.strokeStyle = isWinner ? '#facc15' : accentHex;
+  ctx.lineWidth = isWinner ? 5 : 4;
   ctx.beginPath();
   ctx.roundRect(14, 14, 484, 112, 24);
   ctx.fill();
   ctx.stroke();
 
-  // Accent dot
-  ctx.fillStyle = accentHex;
-  ctx.beginPath();
-  ctx.arc(54, 58, 12, 0, Math.PI * 2);
-  ctx.fill();
-
-  // Title
-  ctx.fillStyle = '#f1f5f9';
-  ctx.font = 'bold 36px Inter, Segoe UI, sans-serif';
-  ctx.fillText(title, 80, 68);
-
-  // Audit badge (top-right inside nameplate)
-  if (audit) {
-    const pass = !!audit.passed;
-    const badgeText = pass ? '✓ PASS' : `✗ FAIL (${audit.num_violations})`;
-    ctx.font = 'bold 21px Inter, Segoe UI, sans-serif';
-    const tw = ctx.measureText(badgeText).width;
-    const bw = tw + 26;
-    const bx = 482 - bw;
-    ctx.fillStyle = pass ? 'rgba(16, 185, 129, 0.24)' : 'rgba(244, 63, 94, 0.26)';
-    ctx.strokeStyle = pass ? '#34d399' : '#fb7185';
-    ctx.lineWidth = 2.5;
+  // Accent dot or crown
+  if (isWinner) {
+    ctx.font = '30px Segoe UI Emoji, Apple Color Emoji, sans-serif';
+    ctx.fillText('👑', 34, 66);
+  } else {
+    ctx.fillStyle = accentHex;
     ctx.beginPath();
-    ctx.roundRect(bx, 32, bw, 36, 18);
+    ctx.arc(54, 58, 12, 0, Math.PI * 2);
     ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = pass ? '#6ee7b7' : '#fda4af';
-    ctx.fillText(badgeText, bx + 13, 57);
   }
 
-  // Subtitle
+  // Title
+  ctx.fillStyle = isWinner ? '#fef08a' : '#f1f5f9';
+  ctx.font = 'bold 34px Inter, Segoe UI, sans-serif';
+  ctx.fillText(title, 80, 66);
+
+  // Score pill (top-right)
+  if (score) {
+    const s = score.total;
+    const scoreText = `${s}/100`;
+    ctx.font = 'bold 24px Inter, Segoe UI, sans-serif';
+    const tw = ctx.measureText(scoreText).width;
+    const bw = tw + 26;
+    const bx = 482 - bw;
+    const tier = s >= 78 ? 'high' : s >= 62 ? 'mid' : 'low';
+    ctx.fillStyle = tier === 'high' ? 'rgba(16, 185, 129, 0.25)' : tier === 'mid' ? 'rgba(245, 158, 11, 0.25)' : 'rgba(244, 63, 94, 0.26)';
+    ctx.strokeStyle = tier === 'high' ? '#34d399' : tier === 'mid' ? '#fbbf24' : '#fb7185';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.roundRect(bx, 28, bw, 38, 19);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = tier === 'high' ? '#6ee7b7' : tier === 'mid' ? '#fde68a' : '#fda4af';
+    ctx.fillText(scoreText, bx + 13, 55);
+  }
+
+  // Subtitle + compact audit tag
+  const auditTag = audit ? (audit.passed ? '✓ PASS' : `✗ FAIL (${audit.num_violations})`) : '';
   ctx.fillStyle = '#94a3b8';
-  ctx.font = '23px Inter, Segoe UI, sans-serif';
-  ctx.fillText(subtitle, 80, 104);
+  ctx.font = '21px Inter, Segoe UI, sans-serif';
+  ctx.fillText(score ? `Acc ${Math.round(score.accuracy)}/50 · Nat ${Math.round(score.naturalness)}/50` : subtitle, 80, 103);
+
+  if (auditTag) {
+    ctx.font = 'bold 19px Inter, Segoe UI, sans-serif';
+    const aw = ctx.measureText(auditTag).width;
+    ctx.fillStyle = audit.passed ? '#34d399' : '#fb7185';
+    ctx.fillText(auditTag, 478 - aw, 103);
+  }
 }
 
 function makeLabelSprite(title, subtitle, accentHex) {
   const canvas = document.createElement('canvas');
   canvas.width = 512;
   canvas.height = 140;
-  drawLabelCanvas(canvas, title, subtitle, accentHex, null);
+  drawLabelCanvas(canvas, title, subtitle, accentHex, null, null);
   const tex = new THREE.CanvasTexture(canvas);
   tex.colorSpace = THREE.SRGBColorSpace;
   const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false });
   const sprite = new THREE.Sprite(mat);
-  sprite.scale.set(1.55, 0.42, 1);
+  sprite.scale.set(1.58, 0.43, 1);
   sprite.userData = { canvas, tex, title, subtitle, accentHex };
   return sprite;
 }
 
-function updateLabelAudit(sprite, audit) {
+function updateLabelAudit(sprite, audit, score) {
   const { canvas, tex, title, subtitle, accentHex } = sprite.userData;
-  drawLabelCanvas(canvas, title, subtitle, accentHex, audit);
+  drawLabelCanvas(canvas, title, subtitle, accentHex, audit, score);
   tex.needsUpdate = true;
 }
 
@@ -185,6 +201,7 @@ const state = {
   playing: true,
   speed: 1.0,
   inPlace: true,
+  sortByScore: true,
   showSkeleton: false,
   showMesh: true,
   currentTime: 0,
@@ -362,16 +379,60 @@ async function selectPrompt(promptId, { keepTime = false } = {}) {
 
 function updateAuditBadges() {
   const map = getClipMap(state.variant);
-  for (const [mid, actor] of state.actors.entries()) {
+  const models = state.manifest.models;
+  const n = models.length;
+  const spacing = 2.05;
+
+  // Determine pedestal & sidebar order (ranked by 0-100 score when sortByScore is active)
+  const ordered = [...models];
+  if (state.sortByScore) {
+    ordered.sort((a, b) => {
+      const sa = map?.[a.id]?.[state.activePromptId]?.score?.total ?? -1;
+      const sb = map?.[b.id]?.[state.activePromptId]?.score?.total ?? -1;
+      return sb - sa;
+    });
+  }
+
+  const listEl = document.getElementById('modelList');
+  ordered.forEach((m, idx) => {
+    const mid = m.id;
+    const actor = state.actors.get(mid);
+    if (!actor) return;
     const entry = map?.[mid]?.[state.activePromptId];
     const audit = entry?.audit || null;
-    updateLabelAudit(actor.label, audit);
-    const pill = document.querySelector(`.model-item[data-model-id="${mid}"] .audit-pill`);
-    if (pill && audit) {
-      pill.textContent = audit.passed ? '✓ PASS' : `✗ ${audit.num_violations}`;
-      pill.className = 'audit-pill ' + (audit.passed ? 'pass' : 'fail');
+    const score = entry?.score || null;
+
+    // Update compareX position dynamically
+    const targetX = (idx - (n - 1) / 2) * spacing;
+    actor.container.userData.compareX = targetX;
+    if (state.mode === 'compare') {
+      actor.container.position.x = targetX;
     }
-  }
+
+    // Highlight #1 winner ring in gold!
+    const isWin = !!(score && score.is_winner);
+    actor.ring.material.color.set(isWin ? '#facc15' : m.color);
+    actor.ring.material.opacity = isWin ? 1.0 : 0.78;
+    updateLabelAudit(actor.label, audit, score);
+
+    // Update & reorder sidebar card
+    const btn = listEl.querySelector(`.model-item[data-model-id="${mid}"]`);
+    if (btn) {
+      btn.classList.toggle('winner', isWin);
+      const pill = btn.querySelector('.score-pill');
+      const sub = btn.querySelector('.model-sub');
+      if (pill && score) {
+        const tier = score.total >= 78 ? 'high' : score.total >= 62 ? 'mid' : 'low';
+        pill.textContent = (isWin ? '👑 ' : '') + `${score.total}/100`;
+        pill.className = `score-pill ${tier}`;
+      }
+      if (sub && score && audit) {
+        const icon = audit.passed ? '✓' : '✗';
+        sub.textContent = `${icon} Acc ${Math.round(score.accuracy)} · Nat ${Math.round(score.naturalness)} · ${m.short_arch}`;
+      }
+      listEl.appendChild(btn);
+    }
+  });
 }
 
 function updateLayout() {
@@ -424,10 +485,40 @@ function updateSpotlightCard() {
     clip?.type === 'native_world_deltas' ? 'Native 52-Bone' :
     clip?.type === 'native_bones' ? 'Native Rig' : 'Retargeted 22J';
   const audit = clip?._meta?.audit || clip?.audit;
+  const score = clip?._meta?.score;
+  let scoreHtml = '';
+  if (score) {
+    const accPct = Math.round((score.accuracy / 50) * 100);
+    const natPct = Math.round((score.naturalness / 50) * 100);
+    const rankStr = score.is_winner ? '👑 #1 Best Pick' : `Rank #${score.rank} of 5`;
+    const bd = score.breakdown || {};
+    scoreHtml = `
+      <div class="score-panel">
+        <div class="score-top">
+          <div class="score-big">${score.total}<span>/100</span></div>
+          <div class="score-rank">${rankStr}</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-head"><span>Prompt Accuracy (Match #${score.prompt_rank}/10)</span><strong>${score.accuracy.toFixed(1)} / 50</strong></div>
+          <div class="bar-track"><div class="bar-fill acc" style="width:${accPct}%"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-head"><span>Physical Naturalness</span><strong>${score.naturalness.toFixed(1)} / 50</strong></div>
+          <div class="bar-track"><div class="bar-fill nat" style="width:${natPct}%"></div></div>
+        </div>
+        <div class="sub-grid">
+          <span>Anatomy: ${bd.anatomy ?? '—'}/18</span>
+          <span>Foot Contact: ${bd.foot_contact ?? '—'}/12</span>
+          <span>Smoothness: ${bd.smoothness ?? '—'}/10</span>
+          <span>Balance: ${bd.balance ?? '—'}/10</span>
+        </div>
+      </div>
+    `;
+  }
   let auditHtml = '';
   if (audit) {
     if (audit.passed) {
-      auditHtml = `<div class="card-audit pass" style="grid-column: 1 / -1"><strong>✓ STRICT CHECK PASSED</strong><br/>0 violations · ${audit.max_clip_cm.toFixed(1)}cm max clip</div>`;
+      auditHtml = `<div class="card-audit pass" style="grid-column: 1 / -1"><strong>✓ STRICT CHECK PASSED</strong> · 0 violations · ${audit.max_clip_cm.toFixed(1)}cm max clip</div>`;
     } else {
       const items = (audit.violations || []).slice(0, 3).map((v) => `<li>${v.detail}</li>`).join('');
       auditHtml = `<div class="card-audit fail" style="grid-column: 1 / -1"><strong>✗ FAILED (${audit.num_violations} violations)</strong><ul>${items}</ul></div>`;
@@ -438,6 +529,7 @@ function updateSpotlightCard() {
     : '';
 
   statsEl.innerHTML = `
+    ${scoreHtml}
     ${auditHtml}
     ${noteHtml}
     <div class="stat-box"><div class="stat-k">Frames / FPS</div><div class="stat-v">${frames} @ ${fps}</div></div>
@@ -568,7 +660,7 @@ function buildSidebar() {
     btn.innerHTML = `
       <span class="model-swatch" style="background:${m.color}"></span>
       <div class="model-meta">
-        <div class="model-name">${m.name} <span class="audit-pill pass">...</span></div>
+        <div class="model-name">${m.name} <span class="score-pill high">...</span></div>
         <div class="model-sub">${m.short_arch}</div>
       </div>
     `;
@@ -647,6 +739,15 @@ const _bR = document.getElementById('btnRaw');
 if (_bS) _bS.onclick = () => setVariant('strict');
 if (_bT) _bT.onclick = () => setVariant('tuned');
 if (_bR) _bR.onclick = () => setVariant('raw');
+
+const btnSortScore = document.getElementById('btnSortScore');
+if (btnSortScore) {
+  btnSortScore.onclick = () => {
+    state.sortByScore = !state.sortByScore;
+    btnSortScore.classList.toggle('active', state.sortByScore);
+    updateAuditBadges();
+  };
+}
 
 const btnInPlace = document.getElementById('btnInPlace');
 btnInPlace.onclick = () => {
