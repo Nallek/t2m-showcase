@@ -325,7 +325,7 @@ async function loadClip(modelId, promptId, variant = state.variant) {
     state.clipCache.set(key, null);
     return null;
   }
-  const resp = await fetch(`./data/${entry.file}`);
+  const resp = await fetch(`./data/${entry.file}?v=8`);
   if (!resp.ok) {
     state.clipCache.set(key, null);
     return null;
@@ -844,7 +844,7 @@ async function init() {
     const loader = new GLTFLoader();
     const [gltf, manifestResp] = await Promise.all([
       loader.loadAsync('./assets/mannequin_cc0.glb'),
-      fetch('./data/manifest.json'),
+      fetch('./data/manifest.json?v=8'),
     ]);
     state.baseGltf = gltf;
     state.manifest = await manifestResp.json();

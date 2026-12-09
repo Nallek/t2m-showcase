@@ -155,17 +155,16 @@
         "file": "strict/mardm/walk.json",
         "num_frames": 80,
         "fps": 20,
-        "gen_sec": 107.697,
+        "gen_sec": 5.058,
         "type": "humanml3d",
-        "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W2) \u00b7 CFG 6.5 \u00b7 MARDM.edit Evolved \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.3699,
-          "after_skate": 0.3653,
-          "before_jitter": 0.01209,
-          "after_jitter": 0.00939,
+          "before_skate": 0.1344,
+          "after_skate": 0.0677,
+          "before_jitter": 0.00806,
+          "after_jitter": 0.00728,
           "raw_violations": 1,
-          "raw_max_clip_cm": 0.0,
-          "inpainted": false
+          "raw_max_clip_cm": 0.0
         },
         "audit": {
           "passed": true,
@@ -175,19 +174,19 @@
           "violations": []
         },
         "score": {
-          "total": 75,
-          "accuracy": 37.6,
-          "naturalness": 37.3,
-          "prompt_rank": 2,
-          "rank": 4,
+          "total": 92,
+          "accuracy": 46.1,
+          "naturalness": 46.2,
+          "prompt_rank": 1,
+          "rank": 3,
           "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.736,
-            "bigru_sim": 0.67,
-            "disc_prob": 0.731,
+            "clip_sim": 0.737,
+            "bigru_sim": 0.974,
+            "disc_prob": 0.979,
             "anatomy": 18.0,
-            "foot_contact": 1.1,
-            "smoothness": 8.2,
+            "foot_contact": 9.3,
+            "smoothness": 8.9,
             "balance": 10.0
           }
         }
@@ -216,9 +215,9 @@
           "violations": []
         },
         "score": {
-          "total": 85,
+          "total": 90,
           "accuracy": 46.7,
-          "naturalness": 38.1,
+          "naturalness": 43.1,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
@@ -227,7 +226,7 @@
             "bigru_sim": 0.785,
             "disc_prob": 0.938,
             "anatomy": 18.0,
-            "foot_contact": 2.7,
+            "foot_contact": 7.7,
             "smoothness": 7.4,
             "balance": 10.0
           }
@@ -257,18 +256,18 @@
           "violations": []
         },
         "score": {
-          "total": 83,
+          "total": 84,
           "accuracy": 37.2,
-          "naturalness": 45.6,
+          "naturalness": 47.2,
           "prompt_rank": 1,
-          "rank": 1,
-          "is_winner": true,
+          "rank": 3,
+          "is_winner": false,
           "breakdown": {
             "clip_sim": 0.567,
             "bigru_sim": 0.925,
             "disc_prob": 0.684,
             "anatomy": 18.0,
-            "foot_contact": 8.8,
+            "foot_contact": 10.4,
             "smoothness": 8.8,
             "balance": 10.0
           }
@@ -298,9 +297,9 @@
           "violations": []
         },
         "score": {
-          "total": 90,
+          "total": 92,
           "accuracy": 44.4,
-          "naturalness": 45.9,
+          "naturalness": 47.1,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
@@ -309,7 +308,7 @@
             "bigru_sim": 0.949,
             "disc_prob": 0.932,
             "anatomy": 18.0,
-            "foot_contact": 9.8,
+            "foot_contact": 11.0,
             "smoothness": 8.1,
             "balance": 10.0
           }
@@ -339,10 +338,10 @@
           "violations": []
         },
         "score": {
-          "total": 95,
-          "accuracy": 47.6,
+          "total": 97,
+          "accuracy": 49.0,
           "naturalness": 47.6,
-          "prompt_rank": 2,
+          "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "breakdown": {
@@ -380,10 +379,10 @@
           "violations": []
         },
         "score": {
-          "total": 85,
-          "accuracy": 36.8,
-          "naturalness": 48.4,
-          "prompt_rank": 2,
+          "total": 88,
+          "accuracy": 38.2,
+          "naturalness": 49.3,
+          "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "breakdown": {
@@ -391,7 +390,7 @@
             "bigru_sim": 0.982,
             "disc_prob": 0.72,
             "anatomy": 18.0,
-            "foot_contact": 11.2,
+            "foot_contact": 12.0,
             "smoothness": 9.3,
             "balance": 10.0
           }
@@ -442,17 +441,16 @@
         "file": "strict/mardm/dance.json",
         "num_frames": 80,
         "fps": 20,
-        "gen_sec": 101.567,
+        "gen_sec": 4.053,
         "type": "humanml3d",
-        "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W9) \u00b7 CFG 5.5 \u00b7 MARDM.edit Evolved \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.2956,
-          "after_skate": 0.2162,
-          "before_jitter": 0.03049,
-          "after_jitter": 0.01808,
-          "raw_violations": 6,
-          "raw_max_clip_cm": 1.54,
-          "inpainted": false
+          "before_skate": 0.1308,
+          "after_skate": 0.0346,
+          "before_jitter": 0.01683,
+          "after_jitter": 0.00918,
+          "raw_violations": 3,
+          "raw_max_clip_cm": 0.39
         },
         "audit": {
           "passed": true,
@@ -462,19 +460,19 @@
           "violations": []
         },
         "score": {
-          "total": 80,
-          "accuracy": 41.5,
-          "naturalness": 38.8,
-          "prompt_rank": 2,
-          "rank": 2,
-          "is_winner": false,
+          "total": 95,
+          "accuracy": 47.4,
+          "naturalness": 47.7,
+          "prompt_rank": 1,
+          "rank": 1,
+          "is_winner": true,
           "breakdown": {
-            "clip_sim": 0.729,
-            "bigru_sim": 0.785,
-            "disc_prob": 0.918,
+            "clip_sim": 0.847,
+            "bigru_sim": 0.9,
+            "disc_prob": 0.904,
             "anatomy": 18.0,
-            "foot_contact": 4.9,
-            "smoothness": 5.9,
+            "foot_contact": 11.5,
+            "smoothness": 8.2,
             "balance": 10.0
           }
         }
@@ -483,178 +481,14 @@
         "file": "strict/mardm/zombie.json",
         "num_frames": 80,
         "fps": 20,
-        "gen_sec": 113.739,
+        "gen_sec": 4.501,
         "type": "humanml3d",
-        "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W1) \u00b7 CFG 5.5 \u00b7 MARDM.edit Evolved \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.1803,
-          "after_skate": 0.1503,
-          "before_jitter": 0.00902,
-          "after_jitter": 0.00504,
-          "raw_violations": 3,
-          "raw_max_clip_cm": 0.0,
-          "inpainted": false
-        },
-        "audit": {
-          "passed": true,
-          "num_violations": 0,
-          "max_clip_cm": 0.0,
-          "summary": "PASS (0 violations)",
-          "violations": []
-        },
-        "score": {
-          "total": 65,
-          "accuracy": 23.0,
-          "naturalness": 41.9,
-          "prompt_rank": 2,
-          "rank": 2,
-          "is_winner": false,
-          "breakdown": {
-            "clip_sim": 0.423,
-            "bigru_sim": 0.852,
-            "disc_prob": 0.104,
-            "anatomy": 18.0,
-            "foot_contact": 4.4,
-            "smoothness": 9.5,
-            "balance": 10.0
-          }
-        }
-      },
-      "sneak": {
-        "file": "strict/mardm/sneak.json",
-        "num_frames": 80,
-        "fps": 20,
-        "gen_sec": 111.684,
-        "type": "humanml3d",
-        "tuning_note": "32 steps \u00b7 CFG 5.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
-        "metrics": {
-          "before_skate": 0.143,
-          "after_skate": 0.0784,
-          "before_jitter": 0.00888,
-          "after_jitter": 0.0044,
-          "raw_violations": 2,
-          "raw_max_clip_cm": 0.0,
-          "inpainted": false
-        },
-        "audit": {
-          "passed": true,
-          "num_violations": 0,
-          "max_clip_cm": 0.0,
-          "summary": "PASS (0 violations)",
-          "violations": []
-        },
-        "score": {
-          "total": 82,
-          "accuracy": 35.5,
-          "naturalness": 46.2,
-          "prompt_rank": 2,
-          "rank": 3,
-          "is_winner": false,
-          "breakdown": {
-            "clip_sim": 0.533,
-            "bigru_sim": 0.945,
-            "disc_prob": 0.713,
-            "anatomy": 18.0,
-            "foot_contact": 8.6,
-            "smoothness": 9.6,
-            "balance": 10.0
-          }
-        }
-      }
-    },
-    "momask": {
-      "walk": {
-        "file": "strict/momask/walk.json",
-        "num_frames": 80,
-        "fps": 20,
-        "gen_sec": 4.233,
-        "type": "humanml3d",
-        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
-        "metrics": {
-          "before_skate": 0.5391,
-          "after_skate": 0.3931,
-          "before_jitter": 0.01314,
-          "after_jitter": 0.00917,
-          "raw_violations": 0,
-          "raw_max_clip_cm": 0.0
-        },
-        "audit": {
-          "passed": true,
-          "num_violations": 0,
-          "max_clip_cm": 0.0,
-          "summary": "PASS (0 violations)",
-          "violations": []
-        },
-        "score": {
-          "total": 82,
-          "accuracy": 45.8,
-          "naturalness": 36.7,
-          "prompt_rank": 1,
-          "rank": 1,
-          "is_winner": true,
-          "breakdown": {
-            "clip_sim": 0.731,
-            "bigru_sim": 0.967,
-            "disc_prob": 0.965,
-            "anatomy": 18.0,
-            "foot_contact": 0.0,
-            "smoothness": 8.7,
-            "balance": 10.0
-          }
-        }
-      },
-      "run": {
-        "file": "strict/momask/run.json",
-        "num_frames": 72,
-        "fps": 20,
-        "gen_sec": 3.866,
-        "type": "humanml3d",
-        "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
-        "metrics": {
-          "before_skate": 0.1578,
-          "after_skate": 0.1651,
-          "before_jitter": 0.01474,
-          "after_jitter": 0.01049,
-          "raw_violations": 0,
-          "raw_max_clip_cm": 0.0
-        },
-        "audit": {
-          "passed": true,
-          "num_violations": 0,
-          "max_clip_cm": 0.0,
-          "summary": "PASS (0 violations)",
-          "violations": []
-        },
-        "score": {
-          "total": 87,
-          "accuracy": 46.1,
-          "naturalness": 41.3,
-          "prompt_rank": 2,
-          "rank": 1,
-          "is_winner": true,
-          "breakdown": {
-            "clip_sim": 0.856,
-            "bigru_sim": 0.837,
-            "disc_prob": 0.967,
-            "anatomy": 18.0,
-            "foot_contact": 5.3,
-            "smoothness": 8.0,
-            "balance": 10.0
-          }
-        }
-      },
-      "punch": {
-        "file": "strict/momask/punch.json",
-        "num_frames": 60,
-        "fps": 20,
-        "gen_sec": 4.134,
-        "type": "humanml3d",
-        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
-        "metrics": {
-          "before_skate": 0.1459,
-          "after_skate": 0.0696,
-          "before_jitter": 0.01403,
-          "after_jitter": 0.00602,
+          "before_skate": 0.142,
+          "after_skate": 0.0578,
+          "before_jitter": 0.01318,
+          "after_jitter": 0.0078,
           "raw_violations": 4,
           "raw_max_clip_cm": 0.0
         },
@@ -666,36 +500,36 @@
           "violations": []
         },
         "score": {
-          "total": 68,
-          "accuracy": 21.9,
-          "naturalness": 46.3,
-          "prompt_rank": 3,
-          "rank": 4,
+          "total": 88,
+          "accuracy": 40.3,
+          "naturalness": 47.2,
+          "prompt_rank": 1,
+          "rank": 3,
           "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.511,
-            "bigru_sim": 0.677,
-            "disc_prob": 0.123,
+            "clip_sim": 0.73,
+            "bigru_sim": 0.658,
+            "disc_prob": 0.849,
             "anatomy": 18.0,
-            "foot_contact": 9.3,
-            "smoothness": 9.0,
+            "foot_contact": 10.5,
+            "smoothness": 8.7,
             "balance": 10.0
           }
         }
       },
-      "kick": {
-        "file": "strict/momask/kick.json",
-        "num_frames": 60,
+      "sneak": {
+        "file": "strict/mardm/sneak.json",
+        "num_frames": 80,
         "fps": 20,
-        "gen_sec": 3.091,
+        "gen_sec": 4.512,
         "type": "humanml3d",
-        "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W7) \u00b7 CFG 4.5 \u00b7 MARDM.edit Evolved \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.147,
-          "after_skate": 0.0402,
-          "before_jitter": 0.01399,
-          "after_jitter": 0.00571,
-          "raw_violations": 5,
+          "before_skate": 0.0659,
+          "after_skate": 0.0124,
+          "before_jitter": 0.00694,
+          "after_jitter": 0.0036,
+          "raw_violations": 1,
           "raw_max_clip_cm": 0.0
         },
         "audit": {
@@ -706,19 +540,181 @@
           "violations": []
         },
         "score": {
-          "total": 93,
-          "accuracy": 44.8,
-          "naturalness": 47.8,
-          "prompt_rank": 2,
+          "total": 94,
+          "accuracy": 44.7,
+          "naturalness": 49.8,
+          "prompt_rank": 1,
+          "rank": 3,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.738,
+            "bigru_sim": 0.957,
+            "disc_prob": 0.866,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 9.8,
+            "balance": 10.0
+          }
+        }
+      }
+    },
+    "momask": {
+      "walk": {
+        "file": "strict/momask/walk.json",
+        "num_frames": 92,
+        "fps": 20,
+        "gen_sec": 0.033,
+        "type": "humanml3d",
+        "tuning_note": "95+ Search (W4) \u00b7 CFG 7.5 \u00b7 T=0.9 \u00b7 28s \u00b7 Strict PASS",
+        "metrics": {
+          "before_skate": 0.0518,
+          "after_skate": 0.0235,
+          "before_jitter": 0.00688,
+          "after_jitter": 0.00486,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        },
+        "score": {
+          "total": 95,
+          "accuracy": 46.0,
+          "naturalness": 48.9,
+          "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "breakdown": {
             "clip_sim": 0.739,
-            "bigru_sim": 0.978,
-            "disc_prob": 0.973,
+            "bigru_sim": 0.966,
+            "disc_prob": 0.978,
             "anatomy": 18.0,
-            "foot_contact": 10.9,
-            "smoothness": 8.8,
+            "foot_contact": 11.4,
+            "smoothness": 9.5,
+            "balance": 10.0
+          }
+        }
+      },
+      "run": {
+        "file": "strict/momask/run.json",
+        "num_frames": 84,
+        "fps": 20,
+        "gen_sec": 0.03,
+        "type": "humanml3d",
+        "tuning_note": "95+ Search (W1) \u00b7 CFG 6.5 \u00b7 T=0.9 \u00b7 20s \u00b7 Strict PASS",
+        "metrics": {
+          "before_skate": 0.0666,
+          "after_skate": 0.0484,
+          "before_jitter": 0.00934,
+          "after_jitter": 0.00637,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        },
+        "score": {
+          "total": 96,
+          "accuracy": 48.7,
+          "naturalness": 46.8,
+          "prompt_rank": 1,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.881,
+            "bigru_sim": 0.897,
+            "disc_prob": 0.978,
+            "anatomy": 18.0,
+            "foot_contact": 10.4,
+            "smoothness": 8.4,
+            "balance": 10.0
+          }
+        }
+      },
+      "punch": {
+        "file": "strict/momask/punch.json",
+        "num_frames": 72,
+        "fps": 20,
+        "gen_sec": 0.026,
+        "type": "humanml3d",
+        "tuning_note": "95+ Search (W1) \u00b7 CFG 6.5 \u00b7 T=0.9 \u00b7 20s \u00b7 Strict PASS",
+        "metrics": {
+          "before_skate": 0.0835,
+          "after_skate": 0.0303,
+          "before_jitter": 0.00986,
+          "after_jitter": 0.00431,
+          "raw_violations": 2,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        },
+        "score": {
+          "total": 96,
+          "accuracy": 46.3,
+          "naturalness": 49.3,
+          "prompt_rank": 1,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.811,
+            "bigru_sim": 0.952,
+            "disc_prob": 0.843,
+            "anatomy": 18.0,
+            "foot_contact": 11.8,
+            "smoothness": 9.5,
+            "balance": 10.0
+          }
+        }
+      },
+      "kick": {
+        "file": "strict/momask/kick.json",
+        "num_frames": 48,
+        "fps": 20,
+        "gen_sec": 0.027,
+        "type": "humanml3d",
+        "tuning_note": "95+ Search (W1) \u00b7 CFG 4.5 \u00b7 T=1.2 \u00b7 20s \u00b7 Strict PASS",
+        "metrics": {
+          "before_skate": 0.095,
+          "after_skate": 0.0165,
+          "before_jitter": 0.01293,
+          "after_jitter": 0.00532,
+          "raw_violations": 4,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        },
+        "score": {
+          "total": 96,
+          "accuracy": 46.8,
+          "naturalness": 49.3,
+          "prompt_rank": 1,
+          "rank": 1,
+          "is_winner": true,
+          "breakdown": {
+            "clip_sim": 0.771,
+            "bigru_sim": 0.965,
+            "disc_prob": 0.99,
+            "anatomy": 18.0,
+            "foot_contact": 12.0,
+            "smoothness": 9.3,
             "balance": 10.0
           }
         }
@@ -746,10 +742,10 @@
           "violations": []
         },
         "score": {
-          "total": 96,
-          "accuracy": 48.3,
+          "total": 98,
+          "accuracy": 49.7,
           "naturalness": 48.0,
-          "prompt_rank": 2,
+          "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "breakdown": {
@@ -765,16 +761,16 @@
       },
       "sit": {
         "file": "strict/momask/sit.json",
-        "num_frames": 72,
+        "num_frames": 84,
         "fps": 20,
-        "gen_sec": 1.992,
+        "gen_sec": 0.034,
         "type": "humanml3d",
-        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W1) \u00b7 CFG 4.5 \u00b7 T=0.75 \u00b7 28s \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.0871,
-          "after_skate": 0.0335,
-          "before_jitter": 0.00671,
-          "after_jitter": 0.00244,
+          "before_skate": 0.0975,
+          "after_skate": 0.017,
+          "before_jitter": 0.00898,
+          "after_jitter": 0.00283,
           "raw_violations": 1,
           "raw_max_clip_cm": 0.0
         },
@@ -786,19 +782,19 @@
           "violations": []
         },
         "score": {
-          "total": 84,
-          "accuracy": 34.5,
-          "naturalness": 49.2,
+          "total": 95,
+          "accuracy": 45.1,
+          "naturalness": 50.0,
           "prompt_rank": 1,
-          "rank": 3,
-          "is_winner": false,
+          "rank": 1,
+          "is_winner": true,
           "breakdown": {
-            "clip_sim": 0.52,
-            "bigru_sim": 0.892,
-            "disc_prob": 0.616,
+            "clip_sim": 0.776,
+            "bigru_sim": 0.978,
+            "disc_prob": 0.799,
             "anatomy": 18.0,
-            "foot_contact": 11.4,
-            "smoothness": 9.8,
+            "foot_contact": 12.0,
+            "smoothness": 10.0,
             "balance": 10.0
           }
         }
@@ -826,10 +822,10 @@
           "violations": []
         },
         "score": {
-          "total": 93,
-          "accuracy": 45.5,
+          "total": 94,
+          "accuracy": 46.9,
           "naturalness": 47.3,
-          "prompt_rank": 2,
+          "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
           "breakdown": {
@@ -845,17 +841,57 @@
       },
       "dance": {
         "file": "strict/momask/dance.json",
-        "num_frames": 80,
+        "num_frames": 92,
         "fps": 20,
-        "gen_sec": 6.227,
+        "gen_sec": 0.037,
         "type": "humanml3d",
-        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W9) \u00b7 CFG 7.5 \u00b7 T=0.75 \u00b7 28s \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.1857,
-          "after_skate": 0.149,
-          "before_jitter": 0.019,
-          "after_jitter": 0.01107,
-          "raw_violations": 3,
+          "before_skate": 0.1308,
+          "after_skate": 0.0439,
+          "before_jitter": 0.0152,
+          "after_jitter": 0.00656,
+          "raw_violations": 6,
+          "raw_max_clip_cm": 3.12
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        },
+        "score": {
+          "total": 94,
+          "accuracy": 46.4,
+          "naturalness": 47.9,
+          "prompt_rank": 1,
+          "rank": 2,
+          "is_winner": false,
+          "breakdown": {
+            "clip_sim": 0.808,
+            "bigru_sim": 0.943,
+            "disc_prob": 0.863,
+            "anatomy": 18.0,
+            "foot_contact": 11.1,
+            "smoothness": 8.8,
+            "balance": 10.0
+          }
+        }
+      },
+      "zombie": {
+        "file": "strict/momask/zombie.json",
+        "num_frames": 92,
+        "fps": 20,
+        "gen_sec": 0.037,
+        "type": "humanml3d",
+        "tuning_note": "95+ Search (W2) \u00b7 CFG 5.5 \u00b7 T=1.2 \u00b7 28s \u00b7 Strict PASS",
+        "metrics": {
+          "before_skate": 0.0809,
+          "after_skate": 0.0596,
+          "before_jitter": 0.00863,
+          "after_jitter": 0.00431,
+          "raw_violations": 4,
           "raw_max_clip_cm": 0.0
         },
         "audit": {
@@ -866,35 +902,35 @@
           "violations": []
         },
         "score": {
-          "total": 82,
-          "accuracy": 38.5,
-          "naturalness": 43.2,
-          "prompt_rank": 2,
-          "rank": 1,
-          "is_winner": true,
+          "total": 94,
+          "accuracy": 46.8,
+          "naturalness": 47.2,
+          "prompt_rank": 1,
+          "rank": 2,
+          "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.607,
-            "bigru_sim": 0.843,
-            "disc_prob": 0.883,
+            "clip_sim": 0.792,
+            "bigru_sim": 0.919,
+            "disc_prob": 0.961,
             "anatomy": 18.0,
-            "foot_contact": 7.4,
-            "smoothness": 7.9,
+            "foot_contact": 9.4,
+            "smoothness": 9.8,
             "balance": 10.0
           }
         }
       },
-      "zombie": {
-        "file": "strict/momask/zombie.json",
-        "num_frames": 80,
+      "sneak": {
+        "file": "strict/momask/sneak.json",
+        "num_frames": 92,
         "fps": 20,
-        "gen_sec": 3.72,
+        "gen_sec": 0.038,
         "type": "humanml3d",
-        "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W9) \u00b7 CFG 7.5 \u00b7 T=0.75 \u00b7 28s \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.0677,
-          "after_skate": 0.0574,
-          "before_jitter": 0.00847,
-          "after_jitter": 0.00534,
+          "before_skate": 0.085,
+          "after_skate": 0.051,
+          "before_jitter": 0.00739,
+          "after_jitter": 0.00389,
           "raw_violations": 0,
           "raw_max_clip_cm": 0.0
         },
@@ -906,59 +942,19 @@
           "violations": []
         },
         "score": {
-          "total": 76,
-          "accuracy": 28.6,
-          "naturalness": 47.3,
-          "prompt_rank": 2,
+          "total": 94,
+          "accuracy": 45.6,
+          "naturalness": 48.2,
+          "prompt_rank": 1,
           "rank": 1,
           "is_winner": true,
           "breakdown": {
-            "clip_sim": 0.48,
+            "clip_sim": 0.785,
             "bigru_sim": 0.946,
-            "disc_prob": 0.314,
+            "disc_prob": 0.848,
             "anatomy": 18.0,
-            "foot_contact": 9.9,
-            "smoothness": 9.4,
-            "balance": 10.0
-          }
-        }
-      },
-      "sneak": {
-        "file": "strict/momask/sneak.json",
-        "num_frames": 80,
-        "fps": 20,
-        "gen_sec": 6.652,
-        "type": "humanml3d",
-        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
-        "metrics": {
-          "before_skate": 0.2324,
-          "after_skate": 0.2112,
-          "before_jitter": 0.01446,
-          "after_jitter": 0.00856,
-          "raw_violations": 3,
-          "raw_max_clip_cm": 7.97
-        },
-        "audit": {
-          "passed": true,
-          "num_violations": 0,
-          "max_clip_cm": 0.0,
-          "summary": "PASS (0 violations)",
-          "violations": []
-        },
-        "score": {
-          "total": 75,
-          "accuracy": 39.4,
-          "naturalness": 35.6,
-          "prompt_rank": 2,
-          "rank": 4,
-          "is_winner": false,
-          "breakdown": {
-            "clip_sim": 0.724,
-            "bigru_sim": 0.784,
-            "disc_prob": 0.771,
-            "anatomy": 18.0,
-            "foot_contact": 0.0,
-            "smoothness": 7.6,
+            "foot_contact": 10.4,
+            "smoothness": 9.8,
             "balance": 10.0
           }
         }
@@ -969,14 +965,14 @@
         "file": "strict/mdm/walk.json",
         "num_frames": 80,
         "fps": 20,
-        "gen_sec": 3.14,
+        "gen_sec": 0.158,
         "type": "humanml3d",
-        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W1) \u00b7 CFG 2.5 \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.4572,
-          "after_skate": 0.4132,
-          "before_jitter": 0.00928,
-          "after_jitter": 0.00678,
+          "before_skate": 0.2758,
+          "after_skate": 0.1381,
+          "before_jitter": 0.00541,
+          "after_jitter": 0.0069,
           "raw_violations": 1,
           "raw_max_clip_cm": 0.0
         },
@@ -988,19 +984,19 @@
           "violations": []
         },
         "score": {
-          "total": 79,
-          "accuracy": 41.9,
-          "naturalness": 37.1,
-          "prompt_rank": 2,
-          "rank": 3,
+          "total": 91,
+          "accuracy": 44.6,
+          "naturalness": 46.3,
+          "prompt_rank": 1,
+          "rank": 4,
           "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.741,
-            "bigru_sim": 0.827,
-            "disc_prob": 0.884,
+            "clip_sim": 0.715,
+            "bigru_sim": 0.907,
+            "disc_prob": 0.969,
             "anatomy": 18.0,
-            "foot_contact": 0.0,
-            "smoothness": 9.1,
+            "foot_contact": 9.1,
+            "smoothness": 9.2,
             "balance": 10.0
           }
         }
@@ -1028,9 +1024,9 @@
           "violations": []
         },
         "score": {
-          "total": 85,
+          "total": 89,
           "accuracy": 42.3,
-          "naturalness": 43.1,
+          "naturalness": 46.5,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
@@ -1039,7 +1035,7 @@
             "bigru_sim": 0.848,
             "disc_prob": 0.92,
             "anatomy": 18.0,
-            "foot_contact": 6.3,
+            "foot_contact": 9.6,
             "smoothness": 8.8,
             "balance": 10.0
           }
@@ -1068,10 +1064,10 @@
           "violations": []
         },
         "score": {
-          "total": 82,
-          "accuracy": 35.2,
-          "naturalness": 47.1,
-          "prompt_rank": 2,
+          "total": 85,
+          "accuracy": 36.6,
+          "naturalness": 48.4,
+          "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "breakdown": {
@@ -1079,7 +1075,7 @@
             "bigru_sim": 0.885,
             "disc_prob": 0.704,
             "anatomy": 18.0,
-            "foot_contact": 9.4,
+            "foot_contact": 10.6,
             "smoothness": 9.7,
             "balance": 10.0
           }
@@ -1108,9 +1104,9 @@
           "violations": []
         },
         "score": {
-          "total": 92,
+          "total": 93,
           "accuracy": 45.9,
-          "naturalness": 46.1,
+          "naturalness": 46.8,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
@@ -1119,7 +1115,7 @@
             "bigru_sim": 0.969,
             "disc_prob": 0.955,
             "anatomy": 18.0,
-            "foot_contact": 9.5,
+            "foot_contact": 10.2,
             "smoothness": 9.1,
             "balance": 9.5
           }
@@ -1174,7 +1170,7 @@
             "bigru_sim": 0.869,
             "disc_prob": 0.862,
             "anatomy": 12.8,
-            "foot_contact": 7.4,
+            "foot_contact": 8.8,
             "smoothness": 5.0,
             "balance": 10.0
           }
@@ -1270,16 +1266,16 @@
       },
       "dance": {
         "file": "strict/mdm/dance.json",
-        "num_frames": 80,
+        "num_frames": 92,
         "fps": 20,
-        "gen_sec": 6.274,
+        "gen_sec": 0.16,
         "type": "humanml3d",
-        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W9) \u00b7 CFG 2.5 \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.2534,
-          "after_skate": 0.1295,
-          "before_jitter": 0.03653,
-          "after_jitter": 0.02688,
+          "before_skate": 0.149,
+          "after_skate": 0.0741,
+          "before_jitter": 0.0211,
+          "after_jitter": 0.01443,
           "raw_violations": 1,
           "raw_max_clip_cm": 0.0
         },
@@ -1291,37 +1287,37 @@
           "violations": []
         },
         "score": {
-          "total": 56,
-          "accuracy": 16.9,
-          "naturalness": 39.6,
-          "prompt_rank": 3,
-          "rank": 5,
+          "total": 90,
+          "accuracy": 45.7,
+          "naturalness": 44.4,
+          "prompt_rank": 1,
+          "rank": 4,
           "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.386,
-            "bigru_sim": 0.641,
-            "disc_prob": 0.038,
+            "clip_sim": 0.788,
+            "bigru_sim": 0.912,
+            "disc_prob": 0.886,
             "anatomy": 18.0,
-            "foot_contact": 6.4,
-            "smoothness": 5.3,
+            "foot_contact": 8.9,
+            "smoothness": 7.5,
             "balance": 10.0
           }
         }
       },
       "zombie": {
         "file": "strict/mdm/zombie.json",
-        "num_frames": 80,
+        "num_frames": 70,
         "fps": 20,
-        "gen_sec": 5.753,
+        "gen_sec": 0.163,
         "type": "humanml3d",
-        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W1) \u00b7 CFG 2.5 \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.4625,
-          "after_skate": 0.2581,
-          "before_jitter": 0.00689,
-          "after_jitter": 0.00783,
-          "raw_violations": 1,
-          "raw_max_clip_cm": 0.0
+          "before_skate": 0.1551,
+          "after_skate": 0.0305,
+          "before_jitter": 0.00303,
+          "after_jitter": 0.00354,
+          "raw_violations": 4,
+          "raw_max_clip_cm": 3.52
         },
         "audit": {
           "passed": true,
@@ -1331,19 +1327,19 @@
           "violations": []
         },
         "score": {
-          "total": 48,
-          "accuracy": 10.2,
-          "naturalness": 37.3,
+          "total": 73,
+          "accuracy": 23.4,
+          "naturalness": 49.5,
           "prompt_rank": 2,
-          "rank": 5,
+          "rank": 4,
           "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.218,
-            "bigru_sim": 0.385,
-            "disc_prob": 0.023,
+            "clip_sim": 0.519,
+            "bigru_sim": 0.044,
+            "disc_prob": 0.567,
             "anatomy": 18.0,
-            "foot_contact": 0.5,
-            "smoothness": 8.9,
+            "foot_contact": 11.7,
+            "smoothness": 9.9,
             "balance": 10.0
           }
         }
@@ -1352,14 +1348,14 @@
         "file": "strict/mdm/sneak.json",
         "num_frames": 80,
         "fps": 20,
-        "gen_sec": 3.873,
+        "gen_sec": 0.163,
         "type": "humanml3d",
-        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W9) \u00b7 CFG 5.5 \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.1641,
-          "after_skate": 0.0792,
-          "before_jitter": 0.00208,
-          "after_jitter": 0.00194,
+          "before_skate": 0.1795,
+          "after_skate": 0.0342,
+          "before_jitter": 0.00785,
+          "after_jitter": 0.00497,
           "raw_violations": 1,
           "raw_max_clip_cm": 0.0
         },
@@ -1371,20 +1367,20 @@
           "violations": []
         },
         "score": {
-          "total": 83,
-          "accuracy": 35.1,
-          "naturalness": 48.1,
+          "total": 94,
+          "accuracy": 45.4,
+          "naturalness": 48.3,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.683,
-            "bigru_sim": 0.575,
-            "disc_prob": 0.642,
+            "clip_sim": 0.792,
+            "bigru_sim": 0.955,
+            "disc_prob": 0.812,
             "anatomy": 18.0,
-            "foot_contact": 11.1,
-            "smoothness": 10.0,
-            "balance": 9.1
+            "foot_contact": 10.7,
+            "smoothness": 9.7,
+            "balance": 10.0
           }
         }
       }
@@ -1392,16 +1388,16 @@
     "motiongpt": {
       "walk": {
         "file": "strict/motiongpt/walk.json",
-        "num_frames": 196,
+        "num_frames": 104,
         "fps": 20,
-        "gen_sec": 9.575,
+        "gen_sec": 0.877,
         "type": "humanml3d",
-        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W1) \u00b7 Auto-Trim \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.5966,
-          "after_skate": 0.5558,
-          "before_jitter": 0.01333,
-          "after_jitter": 0.00923,
+          "before_skate": 0.0772,
+          "after_skate": 0.0806,
+          "before_jitter": 0.00536,
+          "after_jitter": 0.00443,
           "raw_violations": 0,
           "raw_max_clip_cm": 0.0
         },
@@ -1413,19 +1409,19 @@
           "violations": []
         },
         "score": {
-          "total": 80,
-          "accuracy": 43.5,
-          "naturalness": 36.5,
+          "total": 93,
+          "accuracy": 45.7,
+          "naturalness": 47.7,
           "prompt_rank": 1,
           "rank": 2,
           "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.713,
-            "bigru_sim": 0.894,
-            "disc_prob": 0.884,
+            "clip_sim": 0.724,
+            "bigru_sim": 0.971,
+            "disc_prob": 0.981,
             "anatomy": 18.0,
-            "foot_contact": 0.0,
-            "smoothness": 8.5,
+            "foot_contact": 9.9,
+            "smoothness": 9.7,
             "balance": 10.0
           }
         }
@@ -1573,9 +1569,9 @@
           "violations": []
         },
         "score": {
-          "total": 80,
+          "total": 81,
           "accuracy": 33.6,
-          "naturalness": 46.9,
+          "naturalness": 47.6,
           "prompt_rank": 1,
           "rank": 3,
           "is_winner": false,
@@ -1584,7 +1580,7 @@
             "bigru_sim": 0.604,
             "disc_prob": 0.633,
             "anatomy": 18.0,
-            "foot_contact": 11.2,
+            "foot_contact": 12.0,
             "smoothness": 9.2,
             "balance": 8.5
           }
@@ -1613,12 +1609,12 @@
           "violations": []
         },
         "score": {
-          "total": 87,
-          "accuracy": 36.8,
+          "total": 88,
+          "accuracy": 38.2,
           "naturalness": 50.0,
-          "prompt_rank": 2,
-          "rank": 1,
-          "is_winner": true,
+          "prompt_rank": 1,
+          "rank": 3,
+          "is_winner": false,
           "breakdown": {
             "clip_sim": 0.555,
             "bigru_sim": 0.966,
@@ -1672,17 +1668,17 @@
       },
       "dance": {
         "file": "strict/motiongpt/dance.json",
-        "num_frames": 44,
+        "num_frames": 196,
         "fps": 20,
-        "gen_sec": 9.045,
+        "gen_sec": 1.481,
         "type": "humanml3d",
-        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W2) \u00b7 Auto-Trim \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.1409,
-          "after_skate": 0.0805,
-          "before_jitter": 0.00965,
-          "after_jitter": 0.0045,
-          "raw_violations": 0,
+          "before_skate": 0.085,
+          "after_skate": 0.0154,
+          "before_jitter": 0.01251,
+          "after_jitter": 0.00474,
+          "raw_violations": 4,
           "raw_max_clip_cm": 0.0
         },
         "audit": {
@@ -1693,37 +1689,37 @@
           "violations": []
         },
         "score": {
-          "total": 58,
-          "accuracy": 10.1,
-          "naturalness": 47.6,
-          "prompt_rank": 2,
-          "rank": 4,
+          "total": 94,
+          "accuracy": 44.6,
+          "naturalness": 49.5,
+          "prompt_rank": 1,
+          "rank": 3,
           "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.256,
-            "bigru_sim": 0.152,
-            "disc_prob": 0.121,
+            "clip_sim": 0.725,
+            "bigru_sim": 0.901,
+            "disc_prob": 0.934,
             "anatomy": 18.0,
-            "foot_contact": 10.0,
-            "smoothness": 9.6,
+            "foot_contact": 12.0,
+            "smoothness": 9.5,
             "balance": 10.0
           }
         }
       },
       "zombie": {
         "file": "strict/motiongpt/zombie.json",
-        "num_frames": 196,
+        "num_frames": 192,
         "fps": 20,
-        "gen_sec": 8.519,
+        "gen_sec": 1.569,
         "type": "humanml3d",
-        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W2) \u00b7 Auto-Trim \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.1751,
-          "after_skate": 0.1548,
-          "before_jitter": 0.0114,
-          "after_jitter": 0.00516,
-          "raw_violations": 2,
-          "raw_max_clip_cm": 0.0
+          "before_skate": 0.113,
+          "after_skate": 0.0208,
+          "before_jitter": 0.01374,
+          "after_jitter": 0.0064,
+          "raw_violations": 9,
+          "raw_max_clip_cm": 5.12
         },
         "audit": {
           "passed": true,
@@ -1733,36 +1729,36 @@
           "violations": []
         },
         "score": {
-          "total": 53,
-          "accuracy": 10.5,
-          "naturalness": 42.8,
-          "prompt_rank": 2,
-          "rank": 3,
-          "is_winner": false,
+          "total": 95,
+          "accuracy": 46.7,
+          "naturalness": 48.2,
+          "prompt_rank": 1,
+          "rank": 1,
+          "is_winner": true,
           "breakdown": {
-            "clip_sim": 0.08,
-            "bigru_sim": 0.452,
-            "disc_prob": 0.118,
+            "clip_sim": 0.798,
+            "bigru_sim": 0.897,
+            "disc_prob": 0.972,
             "anatomy": 18.0,
-            "foot_contact": 5.3,
-            "smoothness": 9.5,
+            "foot_contact": 11.1,
+            "smoothness": 9.1,
             "balance": 10.0
           }
         }
       },
       "sneak": {
         "file": "strict/motiongpt/sneak.json",
-        "num_frames": 176,
+        "num_frames": 196,
         "fps": 20,
-        "gen_sec": 8.679,
+        "gen_sec": 1.491,
         "type": "humanml3d",
-        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "tuning_note": "95+ Search (W8) \u00b7 Auto-Trim \u00b7 Strict PASS",
         "metrics": {
-          "before_skate": 0.1657,
-          "after_skate": 0.1823,
-          "before_jitter": 0.01029,
-          "after_jitter": 0.00548,
-          "raw_violations": 1,
+          "before_skate": 0.0777,
+          "after_skate": 0.0563,
+          "before_jitter": 0.00938,
+          "after_jitter": 0.00362,
+          "raw_violations": 4,
           "raw_max_clip_cm": 0.0
         },
         "audit": {
@@ -1773,19 +1769,19 @@
           "violations": []
         },
         "score": {
-          "total": 85,
-          "accuracy": 41.5,
-          "naturalness": 43.1,
+          "total": 92,
+          "accuracy": 43.7,
+          "naturalness": 48.0,
           "prompt_rank": 1,
-          "rank": 1,
-          "is_winner": true,
+          "rank": 4,
+          "is_winner": false,
           "breakdown": {
-            "clip_sim": 0.812,
-            "bigru_sim": 0.79,
-            "disc_prob": 0.646,
+            "clip_sim": 0.821,
+            "bigru_sim": 0.837,
+            "disc_prob": 0.74,
             "anatomy": 18.0,
-            "foot_contact": 5.7,
-            "smoothness": 9.4,
+            "foot_contact": 10.0,
+            "smoothness": 9.9,
             "balance": 10.0
           }
         }
@@ -1895,18 +1891,18 @@
           "violations": []
         },
         "score": {
-          "total": 77,
-          "accuracy": 36.4,
-          "naturalness": 40.2,
-          "prompt_rank": 2,
-          "rank": 3,
+          "total": 78,
+          "accuracy": 37.8,
+          "naturalness": 40.3,
+          "prompt_rank": 1,
+          "rank": 4,
           "is_winner": false,
           "breakdown": {
             "clip_sim": 0.669,
             "bigru_sim": 0.751,
             "disc_prob": 0.696,
             "anatomy": 18.0,
-            "foot_contact": 7.2,
+            "foot_contact": 7.3,
             "smoothness": 5.0,
             "balance": 10.0
           }
@@ -1935,10 +1931,10 @@
           "violations": []
         },
         "score": {
-          "total": 50,
-          "accuracy": 20.9,
+          "total": 51,
+          "accuracy": 22.3,
           "naturalness": 29.0,
-          "prompt_rank": 3,
+          "prompt_rank": 2,
           "rank": 4,
           "is_winner": false,
           "breakdown": {
@@ -1975,10 +1971,10 @@
           "violations": []
         },
         "score": {
-          "total": 50,
-          "accuracy": 18.9,
+          "total": 51,
+          "accuracy": 20.3,
           "naturalness": 31.0,
-          "prompt_rank": 2,
+          "prompt_rank": 1,
           "rank": 5,
           "is_winner": false,
           "breakdown": {
@@ -2016,9 +2012,9 @@
         },
         "score": {
           "total": 61,
-          "accuracy": 18.1,
-          "naturalness": 42.9,
-          "prompt_rank": 3,
+          "accuracy": 19.5,
+          "naturalness": 41.4,
+          "prompt_rank": 2,
           "rank": 4,
           "is_winner": false,
           "breakdown": {
@@ -2026,7 +2022,7 @@
             "bigru_sim": 0.98,
             "disc_prob": 0.269,
             "anatomy": 18.0,
-            "foot_contact": 11.8,
+            "foot_contact": 10.3,
             "smoothness": 6.9,
             "balance": 6.2
           }
@@ -2056,9 +2052,9 @@
         },
         "score": {
           "total": 81,
-          "accuracy": 37.1,
-          "naturalness": 43.8,
-          "prompt_rank": 2,
+          "accuracy": 38.5,
+          "naturalness": 42.6,
+          "prompt_rank": 1,
           "rank": 5,
           "is_winner": false,
           "breakdown": {
@@ -2066,7 +2062,7 @@
             "bigru_sim": 0.648,
             "disc_prob": 0.891,
             "anatomy": 18.0,
-            "foot_contact": 9.2,
+            "foot_contact": 8.0,
             "smoothness": 6.6,
             "balance": 10.0
           }
@@ -2095,11 +2091,11 @@
           "violations": []
         },
         "score": {
-          "total": 69,
-          "accuracy": 19.9,
+          "total": 70,
+          "accuracy": 21.3,
           "naturalness": 48.7,
-          "prompt_rank": 2,
-          "rank": 3,
+          "prompt_rank": 1,
+          "rank": 5,
           "is_winner": false,
           "breakdown": {
             "clip_sim": 0.298,
@@ -2135,18 +2131,18 @@
           "violations": []
         },
         "score": {
-          "total": 49,
+          "total": 50,
           "accuracy": 18.1,
-          "naturalness": 31.0,
+          "naturalness": 31.7,
           "prompt_rank": 2,
-          "rank": 4,
+          "rank": 5,
           "is_winner": false,
           "breakdown": {
             "clip_sim": 0.426,
             "bigru_sim": 0.168,
             "disc_prob": 0.366,
             "anatomy": 18.0,
-            "foot_contact": 0.0,
+            "foot_contact": 0.7,
             "smoothness": 5.0,
             "balance": 8.0
           }
@@ -2175,10 +2171,10 @@
           "violations": []
         },
         "score": {
-          "total": 65,
-          "accuracy": 30.7,
-          "naturalness": 34.0,
-          "prompt_rank": 2,
+          "total": 76,
+          "accuracy": 32.1,
+          "naturalness": 44.1,
+          "prompt_rank": 1,
           "rank": 5,
           "is_winner": false,
           "breakdown": {
@@ -2186,7 +2182,7 @@
             "bigru_sim": 0.911,
             "disc_prob": 0.509,
             "anatomy": 18.0,
-            "foot_contact": 0.0,
+            "foot_contact": 10.1,
             "smoothness": 8.1,
             "balance": 7.9
           }
@@ -2242,18 +2238,18 @@
             ]
           },
           "score": {
-            "total": 66,
-            "accuracy": 41.0,
-            "naturalness": 24.8,
-            "prompt_rank": 2,
-            "rank": 4,
+            "total": 75,
+            "accuracy": 42.4,
+            "naturalness": 32.3,
+            "prompt_rank": 1,
+            "rank": 3,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.745,
               "bigru_sim": 0.784,
               "disc_prob": 0.847,
               "anatomy": 7.6,
-              "foot_contact": 0.0,
+              "foot_contact": 7.5,
               "smoothness": 7.2,
               "balance": 10.0
             }
@@ -2304,9 +2300,9 @@
             ]
           },
           "score": {
-            "total": 73,
+            "total": 75,
             "accuracy": 45.0,
-            "naturalness": 28.4,
+            "naturalness": 29.6,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
@@ -2315,7 +2311,7 @@
               "bigru_sim": 0.79,
               "disc_prob": 0.948,
               "anatomy": 7.6,
-              "foot_contact": 5.0,
+              "foot_contact": 6.3,
               "smoothness": 5.7,
               "balance": 10.0
             }
@@ -2359,18 +2355,18 @@
             ]
           },
           "score": {
-            "total": 67,
-            "accuracy": 38.2,
-            "naturalness": 29.2,
-            "prompt_rank": 2,
-            "rank": 4,
+            "total": 71,
+            "accuracy": 39.6,
+            "naturalness": 31.7,
+            "prompt_rank": 1,
+            "rank": 3,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.695,
               "bigru_sim": 0.888,
               "disc_prob": 0.643,
               "anatomy": 8.9,
-              "foot_contact": 4.1,
+              "foot_contact": 6.6,
               "smoothness": 6.2,
               "balance": 10.0
             }
@@ -2423,16 +2419,16 @@
           "score": {
             "total": 66,
             "accuracy": 45.9,
-            "naturalness": 19.9,
+            "naturalness": 20.1,
             "prompt_rank": 1,
-            "rank": 4,
+            "rank": 5,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.736,
               "bigru_sim": 0.966,
               "disc_prob": 0.951,
               "anatomy": 0.0,
-              "foot_contact": 3.9,
+              "foot_contact": 4.1,
               "smoothness": 6.0,
               "balance": 10.0
             }
@@ -2469,10 +2465,10 @@
             ]
           },
           "score": {
-            "total": 84,
-            "accuracy": 46.9,
-            "naturalness": 37.2,
-            "prompt_rank": 2,
+            "total": 86,
+            "accuracy": 48.3,
+            "naturalness": 38.1,
+            "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "breakdown": {
@@ -2480,7 +2476,7 @@
               "bigru_sim": 0.988,
               "disc_prob": 0.977,
               "anatomy": 12.8,
-              "foot_contact": 7.8,
+              "foot_contact": 8.7,
               "smoothness": 6.6,
               "balance": 10.0
             }
@@ -2532,9 +2528,9 @@
           },
           "score": {
             "total": 56,
-            "accuracy": 39.2,
-            "naturalness": 17.3,
-            "prompt_rank": 2,
+            "accuracy": 40.6,
+            "naturalness": 15.7,
+            "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "breakdown": {
@@ -2542,7 +2538,7 @@
               "bigru_sim": 0.955,
               "disc_prob": 0.711,
               "anatomy": 0.0,
-              "foot_contact": 2.3,
+              "foot_contact": 0.7,
               "smoothness": 5.0,
               "balance": 10.0
             }
@@ -2588,7 +2584,7 @@
           "score": {
             "total": 85,
             "accuracy": 46.0,
-            "naturalness": 38.9,
+            "naturalness": 39.4,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
@@ -2597,7 +2593,7 @@
               "bigru_sim": 0.994,
               "disc_prob": 0.996,
               "anatomy": 10.2,
-              "foot_contact": 10.7,
+              "foot_contact": 11.2,
               "smoothness": 7.9,
               "balance": 10.0
             }
@@ -2648,10 +2644,10 @@
             ]
           },
           "score": {
-            "total": 64,
-            "accuracy": 44.0,
-            "naturalness": 19.7,
-            "prompt_rank": 2,
+            "total": 67,
+            "accuracy": 45.4,
+            "naturalness": 21.8,
+            "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "breakdown": {
@@ -2659,7 +2655,7 @@
               "bigru_sim": 0.866,
               "disc_prob": 0.857,
               "anatomy": 0.0,
-              "foot_contact": 4.1,
+              "foot_contact": 6.2,
               "smoothness": 5.6,
               "balance": 10.0
             }
@@ -2698,7 +2694,7 @@
           "score": {
             "total": 47,
             "accuracy": 10.0,
-            "naturalness": 37.1,
+            "naturalness": 37.4,
             "prompt_rank": 4,
             "rank": 5,
             "is_winner": false,
@@ -2707,7 +2703,7 @@
               "bigru_sim": 0.276,
               "disc_prob": 0.223,
               "anatomy": 12.8,
-              "foot_contact": 6.1,
+              "foot_contact": 6.4,
               "smoothness": 8.2,
               "balance": 10.0
             }
@@ -2758,9 +2754,9 @@
             ]
           },
           "score": {
-            "total": 57,
+            "total": 63,
             "accuracy": 40.3,
-            "naturalness": 16.4,
+            "naturalness": 22.3,
             "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
@@ -2769,7 +2765,7 @@
               "bigru_sim": 0.944,
               "disc_prob": 0.738,
               "anatomy": 0.0,
-              "foot_contact": 0.1,
+              "foot_contact": 6.1,
               "smoothness": 6.3,
               "balance": 10.0
             }
@@ -2793,10 +2789,10 @@
             "violations": []
           },
           "score": {
-            "total": 80,
-            "accuracy": 44.6,
+            "total": 81,
+            "accuracy": 46.0,
             "naturalness": 35.1,
-            "prompt_rank": 2,
+            "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "breakdown": {
@@ -2826,10 +2822,10 @@
             "violations": []
           },
           "score": {
-            "total": 87,
-            "accuracy": 46.5,
-            "naturalness": 40.5,
-            "prompt_rank": 2,
+            "total": 93,
+            "accuracy": 47.9,
+            "naturalness": 44.7,
+            "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "breakdown": {
@@ -2837,7 +2833,7 @@
               "bigru_sim": 0.88,
               "disc_prob": 0.979,
               "anatomy": 18.0,
-              "foot_contact": 5.5,
+              "foot_contact": 9.7,
               "smoothness": 7.0,
               "balance": 10.0
             }
@@ -2874,18 +2870,18 @@
             ]
           },
           "score": {
-            "total": 74,
+            "total": 76,
             "accuracy": 35.0,
-            "naturalness": 39.1,
+            "naturalness": 40.6,
             "prompt_rank": 1,
-            "rank": 2,
-            "is_winner": false,
+            "rank": 1,
+            "is_winner": true,
             "breakdown": {
               "clip_sim": 0.588,
               "bigru_sim": 0.903,
               "disc_prob": 0.508,
               "anatomy": 12.8,
-              "foot_contact": 8.0,
+              "foot_contact": 9.5,
               "smoothness": 8.3,
               "balance": 10.0
             }
@@ -2936,18 +2932,18 @@
             ]
           },
           "score": {
-            "total": 66,
+            "total": 69,
             "accuracy": 43.9,
-            "naturalness": 22.1,
+            "naturalness": 25.2,
             "prompt_rank": 1,
-            "rank": 5,
+            "rank": 4,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.668,
               "bigru_sim": 0.97,
               "disc_prob": 0.93,
               "anatomy": 0.0,
-              "foot_contact": 5.6,
+              "foot_contact": 8.7,
               "smoothness": 6.5,
               "balance": 10.0
             }
@@ -2986,7 +2982,7 @@
           "score": {
             "total": 87,
             "accuracy": 48.0,
-            "naturalness": 39.1,
+            "naturalness": 39.2,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
@@ -3046,9 +3042,9 @@
             ]
           },
           "score": {
-            "total": 55,
+            "total": 56,
             "accuracy": 38.0,
-            "naturalness": 17.4,
+            "naturalness": 17.8,
             "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
@@ -3057,7 +3053,7 @@
               "bigru_sim": 0.977,
               "disc_prob": 0.712,
               "anatomy": 0.0,
-              "foot_contact": 1.7,
+              "foot_contact": 2.0,
               "smoothness": 5.8,
               "balance": 10.0
             }
@@ -3081,7 +3077,7 @@
           "score": {
             "total": 93,
             "accuracy": 45.8,
-            "naturalness": 46.9,
+            "naturalness": 47.1,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
@@ -3090,7 +3086,7 @@
               "bigru_sim": 0.994,
               "disc_prob": 0.996,
               "anatomy": 18.0,
-              "foot_contact": 11.9,
+              "foot_contact": 12.0,
               "smoothness": 7.1,
               "balance": 10.0
             }
@@ -3143,7 +3139,7 @@
           "score": {
             "total": 63,
             "accuracy": 38.8,
-            "naturalness": 24.3,
+            "naturalness": 24.6,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
@@ -3152,7 +3148,7 @@
               "bigru_sim": 0.79,
               "disc_prob": 0.648,
               "anatomy": 0.0,
-              "foot_contact": 7.8,
+              "foot_contact": 8.1,
               "smoothness": 6.5,
               "balance": 10.0
             }
@@ -3196,10 +3192,10 @@
             ]
           },
           "score": {
-            "total": 67,
-            "accuracy": 40.6,
-            "naturalness": 26.6,
-            "prompt_rank": 2,
+            "total": 73,
+            "accuracy": 42.0,
+            "naturalness": 31.0,
+            "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "breakdown": {
@@ -3207,7 +3203,7 @@
               "bigru_sim": 0.827,
               "disc_prob": 0.969,
               "anatomy": 10.2,
-              "foot_contact": 0.0,
+              "foot_contact": 4.4,
               "smoothness": 6.4,
               "balance": 10.0
             }
@@ -3258,9 +3254,9 @@
             ]
           },
           "score": {
-            "total": 59,
+            "total": 64,
             "accuracy": 40.5,
-            "naturalness": 18.6,
+            "naturalness": 24.0,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
@@ -3269,7 +3265,7 @@
               "bigru_sim": 0.884,
               "disc_prob": 0.749,
               "anatomy": 0.0,
-              "foot_contact": 1.6,
+              "foot_contact": 8.7,
               "smoothness": 7.0,
               "balance": 10.0
             }
@@ -3308,18 +3304,18 @@
             ]
           },
           "score": {
-            "total": 65,
+            "total": 68,
             "accuracy": 34.3,
-            "naturalness": 30.9,
+            "naturalness": 33.3,
             "prompt_rank": 1,
-            "rank": 5,
+            "rank": 4,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.723,
               "bigru_sim": 0.451,
               "disc_prob": 0.618,
               "anatomy": 12.8,
-              "foot_contact": 0.0,
+              "foot_contact": 2.4,
               "smoothness": 8.1,
               "balance": 10.0
             }
@@ -3349,9 +3345,9 @@
             ]
           },
           "score": {
-            "total": 78,
+            "total": 82,
             "accuracy": 43.1,
-            "naturalness": 34.8,
+            "naturalness": 38.9,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
@@ -3360,7 +3356,7 @@
               "bigru_sim": 0.856,
               "disc_prob": 0.955,
               "anatomy": 15.4,
-              "foot_contact": 1.4,
+              "foot_contact": 5.5,
               "smoothness": 8.0,
               "balance": 10.0
             }
@@ -3397,18 +3393,18 @@
             ]
           },
           "score": {
-            "total": 68,
+            "total": 70,
             "accuracy": 36.6,
-            "naturalness": 31.0,
+            "naturalness": 33.1,
             "prompt_rank": 1,
-            "rank": 3,
+            "rank": 4,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.589,
               "bigru_sim": 0.928,
               "disc_prob": 0.596,
               "anatomy": 12.8,
-              "foot_contact": 0.0,
+              "foot_contact": 2.0,
               "smoothness": 8.2,
               "balance": 10.0
             }
@@ -3452,9 +3448,9 @@
             ]
           },
           "score": {
-            "total": 79,
+            "total": 81,
             "accuracy": 45.9,
-            "naturalness": 32.7,
+            "naturalness": 35.0,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
@@ -3463,7 +3459,7 @@
               "bigru_sim": 0.987,
               "disc_prob": 0.966,
               "anatomy": 10.2,
-              "foot_contact": 3.7,
+              "foot_contact": 5.9,
               "smoothness": 8.9,
               "balance": 10.0
             }
@@ -3514,10 +3510,10 @@
             ]
           },
           "score": {
-            "total": 70,
-            "accuracy": 46.0,
+            "total": 71,
+            "accuracy": 47.4,
             "naturalness": 24.0,
-            "prompt_rank": 2,
+            "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "breakdown": {
@@ -3525,7 +3521,7 @@
               "bigru_sim": 0.91,
               "disc_prob": 0.972,
               "anatomy": 5.0,
-              "foot_contact": 6.6,
+              "foot_contact": 7.8,
               "smoothness": 8.0,
               "balance": 10.0
             }
@@ -3576,9 +3572,9 @@
             ]
           },
           "score": {
-            "total": 59,
+            "total": 61,
             "accuracy": 36.9,
-            "naturalness": 21.7,
+            "naturalness": 24.0,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
@@ -3587,7 +3583,7 @@
               "bigru_sim": 0.724,
               "disc_prob": 0.716,
               "anatomy": 0.0,
-              "foot_contact": 1.7,
+              "foot_contact": 4.0,
               "smoothness": 10.0,
               "balance": 10.0
             }
@@ -3611,7 +3607,7 @@
           "score": {
             "total": 91,
             "accuracy": 45.9,
-            "naturalness": 45.4,
+            "naturalness": 45.3,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
@@ -3620,7 +3616,7 @@
               "bigru_sim": 0.996,
               "disc_prob": 0.996,
               "anatomy": 18.0,
-              "foot_contact": 7.4,
+              "foot_contact": 7.3,
               "smoothness": 10.0,
               "balance": 10.0
             }
@@ -3664,10 +3660,10 @@
             ]
           },
           "score": {
-            "total": 46,
-            "accuracy": 24.3,
-            "naturalness": 21.3,
-            "prompt_rank": 2,
+            "total": 50,
+            "accuracy": 25.7,
+            "naturalness": 23.8,
+            "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
             "breakdown": {
@@ -3675,7 +3671,7 @@
               "bigru_sim": 0.574,
               "disc_prob": 0.176,
               "anatomy": 3.2,
-              "foot_contact": 1.1,
+              "foot_contact": 3.6,
               "smoothness": 7.0,
               "balance": 10.0
             }
@@ -3714,7 +3710,7 @@
           "score": {
             "total": 50,
             "accuracy": 16.9,
-            "naturalness": 32.6,
+            "naturalness": 33.3,
             "prompt_rank": 2,
             "rank": 4,
             "is_winner": false,
@@ -3723,7 +3719,7 @@
               "bigru_sim": 0.097,
               "disc_prob": 0.237,
               "anatomy": 12.8,
-              "foot_contact": 0.0,
+              "foot_contact": 0.7,
               "smoothness": 9.8,
               "balance": 10.0
             }
@@ -3767,10 +3763,10 @@
             ]
           },
           "score": {
-            "total": 64,
-            "accuracy": 39.6,
+            "total": 65,
+            "accuracy": 41.0,
             "naturalness": 24.0,
-            "prompt_rank": 2,
+            "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "breakdown": {
@@ -3802,10 +3798,10 @@
             "violations": []
           },
           "score": {
-            "total": 79,
-            "accuracy": 44.3,
+            "total": 81,
+            "accuracy": 45.7,
             "naturalness": 35.0,
-            "prompt_rank": 2,
+            "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "breakdown": {
@@ -3926,9 +3922,9 @@
             ]
           },
           "score": {
-            "total": 46,
+            "total": 49,
             "accuracy": 25.1,
-            "naturalness": 20.5,
+            "naturalness": 24.0,
             "prompt_rank": 2,
             "rank": 5,
             "is_winner": false,
@@ -3937,7 +3933,7 @@
               "bigru_sim": 0.87,
               "disc_prob": 0.193,
               "anatomy": 2.1,
-              "foot_contact": 2.8,
+              "foot_contact": 6.3,
               "smoothness": 5.6,
               "balance": 10.0
             }
@@ -3988,9 +3984,9 @@
             ]
           },
           "score": {
-            "total": 69,
+            "total": 72,
             "accuracy": 45.6,
-            "naturalness": 23.5,
+            "naturalness": 26.1,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
@@ -3999,7 +3995,7 @@
               "bigru_sim": 0.953,
               "disc_prob": 0.979,
               "anatomy": 0.0,
-              "foot_contact": 6.1,
+              "foot_contact": 8.7,
               "smoothness": 7.3,
               "balance": 10.0
             }
@@ -4021,9 +4017,9 @@
             "violations": []
           },
           "score": {
-            "total": 91,
+            "total": 92,
             "accuracy": 47.0,
-            "naturalness": 44.1,
+            "naturalness": 45.0,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
@@ -4032,7 +4028,7 @@
               "bigru_sim": 0.995,
               "disc_prob": 0.982,
               "anatomy": 18.0,
-              "foot_contact": 9.3,
+              "foot_contact": 10.2,
               "smoothness": 6.7,
               "balance": 10.0
             }
@@ -4083,9 +4079,9 @@
             ]
           },
           "score": {
-            "total": 68,
+            "total": 67,
             "accuracy": 41.6,
-            "naturalness": 26.1,
+            "naturalness": 25.6,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
@@ -4094,7 +4090,7 @@
               "bigru_sim": 0.971,
               "disc_prob": 0.797,
               "anatomy": 0.0,
-              "foot_contact": 8.3,
+              "foot_contact": 7.9,
               "smoothness": 7.8,
               "balance": 10.0
             }
@@ -4186,10 +4182,10 @@
             ]
           },
           "score": {
-            "total": 63,
-            "accuracy": 43.6,
-            "naturalness": 19.8,
-            "prompt_rank": 2,
+            "total": 67,
+            "accuracy": 45.0,
+            "naturalness": 22.1,
+            "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "breakdown": {
@@ -4197,7 +4193,7 @@
               "bigru_sim": 0.838,
               "disc_prob": 0.918,
               "anatomy": 0.0,
-              "foot_contact": 4.6,
+              "foot_contact": 7.0,
               "smoothness": 5.1,
               "balance": 10.0
             }
@@ -4248,9 +4244,9 @@
             ]
           },
           "score": {
-            "total": 63,
+            "total": 67,
             "accuracy": 39.7,
-            "naturalness": 23.2,
+            "naturalness": 27.3,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
@@ -4259,7 +4255,7 @@
               "bigru_sim": 0.753,
               "disc_prob": 0.965,
               "anatomy": 2.4,
-              "foot_contact": 3.5,
+              "foot_contact": 7.6,
               "smoothness": 7.3,
               "balance": 10.0
             }
@@ -4289,9 +4285,9 @@
             ]
           },
           "score": {
-            "total": 75,
+            "total": 78,
             "accuracy": 35.0,
-            "naturalness": 40.3,
+            "naturalness": 42.9,
             "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
@@ -4300,7 +4296,7 @@
               "bigru_sim": 0.718,
               "disc_prob": 0.548,
               "anatomy": 15.4,
-              "foot_contact": 6.5,
+              "foot_contact": 9.0,
               "smoothness": 8.4,
               "balance": 10.0
             }
@@ -4328,7 +4324,7 @@
             "accuracy": 32.8,
             "naturalness": 35.6,
             "prompt_rank": 1,
-            "rank": 3,
+            "rank": 5,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.739,
@@ -4365,9 +4361,9 @@
             ]
           },
           "score": {
-            "total": 70,
+            "total": 69,
             "accuracy": 46.8,
-            "naturalness": 22.8,
+            "naturalness": 22.1,
             "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
@@ -4376,7 +4372,7 @@
               "bigru_sim": 0.874,
               "disc_prob": 0.972,
               "anatomy": 12.0,
-              "foot_contact": 0.7,
+              "foot_contact": 0.0,
               "smoothness": 3.2,
               "balance": 6.9
             }
@@ -4398,18 +4394,18 @@
             "violations": []
           },
           "score": {
-            "total": 77,
+            "total": 74,
             "accuracy": 35.9,
-            "naturalness": 41.0,
+            "naturalness": 38.3,
             "prompt_rank": 1,
-            "rank": 1,
-            "is_winner": true,
+            "rank": 2,
+            "is_winner": false,
             "breakdown": {
               "clip_sim": 0.717,
               "bigru_sim": 0.596,
               "disc_prob": 0.611,
               "anatomy": 18.0,
-              "foot_contact": 8.0,
+              "foot_contact": 5.3,
               "smoothness": 5.0,
               "balance": 10.0
             }
@@ -4480,9 +4476,9 @@
             ]
           },
           "score": {
-            "total": 60,
+            "total": 65,
             "accuracy": 33.3,
-            "naturalness": 27.0,
+            "naturalness": 31.3,
             "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
@@ -4491,7 +4487,7 @@
               "bigru_sim": 0.904,
               "disc_prob": 0.866,
               "anatomy": 15.4,
-              "foot_contact": 0.0,
+              "foot_contact": 4.3,
               "smoothness": 3.6,
               "balance": 8.0
             }
@@ -4539,7 +4535,7 @@
               "bigru_sim": 0.951,
               "disc_prob": 0.879,
               "anatomy": 10.8,
-              "foot_contact": 10.2,
+              "foot_contact": 7.9,
               "smoothness": 7.6,
               "balance": 2.6
             }
@@ -4561,9 +4557,9 @@
             "violations": []
           },
           "score": {
-            "total": 75,
+            "total": 72,
             "accuracy": 30.8,
-            "naturalness": 43.8,
+            "naturalness": 41.4,
             "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
@@ -4572,7 +4568,7 @@
               "bigru_sim": 0.67,
               "disc_prob": 0.826,
               "anatomy": 18.0,
-              "foot_contact": 9.6,
+              "foot_contact": 7.3,
               "smoothness": 6.1,
               "balance": 10.0
             }
@@ -4624,9 +4620,9 @@
           },
           "score": {
             "total": 57,
-            "accuracy": 40.7,
-            "naturalness": 16.2,
-            "prompt_rank": 2,
+            "accuracy": 42.1,
+            "naturalness": 15.0,
+            "prompt_rank": 1,
             "rank": 4,
             "is_winner": false,
             "breakdown": {
@@ -4634,7 +4630,7 @@
               "bigru_sim": 0.763,
               "disc_prob": 0.75,
               "anatomy": 0.0,
-              "foot_contact": 1.2,
+              "foot_contact": 0.0,
               "smoothness": 5.0,
               "balance": 10.0
             }
@@ -4689,10 +4685,10 @@
             "violations": []
           },
           "score": {
-            "total": 73,
-            "accuracy": 41.7,
+            "total": 75,
+            "accuracy": 43.1,
             "naturalness": 31.7,
-            "prompt_rank": 2,
+            "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "breakdown": {
@@ -4721,17 +4717,16 @@
           "file": "strict/mardm/walk.json",
           "num_frames": 80,
           "fps": 20,
-          "gen_sec": 107.697,
+          "gen_sec": 5.058,
           "type": "humanml3d",
-          "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W2) \u00b7 CFG 6.5 \u00b7 MARDM.edit Evolved \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.3699,
-            "after_skate": 0.3653,
-            "before_jitter": 0.01209,
-            "after_jitter": 0.00939,
+            "before_skate": 0.1344,
+            "after_skate": 0.0677,
+            "before_jitter": 0.00806,
+            "after_jitter": 0.00728,
             "raw_violations": 1,
-            "raw_max_clip_cm": 0.0,
-            "inpainted": false
+            "raw_max_clip_cm": 0.0
           },
           "audit": {
             "passed": true,
@@ -4741,19 +4736,19 @@
             "violations": []
           },
           "score": {
-            "total": 75,
-            "accuracy": 37.6,
-            "naturalness": 37.3,
-            "prompt_rank": 2,
-            "rank": 4,
+            "total": 92,
+            "accuracy": 46.1,
+            "naturalness": 46.2,
+            "prompt_rank": 1,
+            "rank": 3,
             "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.736,
-              "bigru_sim": 0.67,
-              "disc_prob": 0.731,
+              "clip_sim": 0.737,
+              "bigru_sim": 0.974,
+              "disc_prob": 0.979,
               "anatomy": 18.0,
-              "foot_contact": 1.1,
-              "smoothness": 8.2,
+              "foot_contact": 9.3,
+              "smoothness": 8.9,
               "balance": 10.0
             }
           }
@@ -4782,9 +4777,9 @@
             "violations": []
           },
           "score": {
-            "total": 85,
+            "total": 90,
             "accuracy": 46.7,
-            "naturalness": 38.1,
+            "naturalness": 43.1,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
@@ -4793,7 +4788,7 @@
               "bigru_sim": 0.785,
               "disc_prob": 0.938,
               "anatomy": 18.0,
-              "foot_contact": 2.7,
+              "foot_contact": 7.7,
               "smoothness": 7.4,
               "balance": 10.0
             }
@@ -4823,18 +4818,18 @@
             "violations": []
           },
           "score": {
-            "total": 83,
+            "total": 84,
             "accuracy": 37.2,
-            "naturalness": 45.6,
+            "naturalness": 47.2,
             "prompt_rank": 1,
-            "rank": 1,
-            "is_winner": true,
+            "rank": 3,
+            "is_winner": false,
             "breakdown": {
               "clip_sim": 0.567,
               "bigru_sim": 0.925,
               "disc_prob": 0.684,
               "anatomy": 18.0,
-              "foot_contact": 8.8,
+              "foot_contact": 10.4,
               "smoothness": 8.8,
               "balance": 10.0
             }
@@ -4864,9 +4859,9 @@
             "violations": []
           },
           "score": {
-            "total": 90,
+            "total": 92,
             "accuracy": 44.4,
-            "naturalness": 45.9,
+            "naturalness": 47.1,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
@@ -4875,7 +4870,7 @@
               "bigru_sim": 0.949,
               "disc_prob": 0.932,
               "anatomy": 18.0,
-              "foot_contact": 9.8,
+              "foot_contact": 11.0,
               "smoothness": 8.1,
               "balance": 10.0
             }
@@ -4905,10 +4900,10 @@
             "violations": []
           },
           "score": {
-            "total": 95,
-            "accuracy": 47.6,
+            "total": 97,
+            "accuracy": 49.0,
             "naturalness": 47.6,
-            "prompt_rank": 2,
+            "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "breakdown": {
@@ -4946,10 +4941,10 @@
             "violations": []
           },
           "score": {
-            "total": 85,
-            "accuracy": 36.8,
-            "naturalness": 48.4,
-            "prompt_rank": 2,
+            "total": 88,
+            "accuracy": 38.2,
+            "naturalness": 49.3,
+            "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "breakdown": {
@@ -4957,7 +4952,7 @@
               "bigru_sim": 0.982,
               "disc_prob": 0.72,
               "anatomy": 18.0,
-              "foot_contact": 11.2,
+              "foot_contact": 12.0,
               "smoothness": 9.3,
               "balance": 10.0
             }
@@ -5008,17 +5003,16 @@
           "file": "strict/mardm/dance.json",
           "num_frames": 80,
           "fps": 20,
-          "gen_sec": 101.567,
+          "gen_sec": 4.053,
           "type": "humanml3d",
-          "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W9) \u00b7 CFG 5.5 \u00b7 MARDM.edit Evolved \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.2956,
-            "after_skate": 0.2162,
-            "before_jitter": 0.03049,
-            "after_jitter": 0.01808,
-            "raw_violations": 6,
-            "raw_max_clip_cm": 1.54,
-            "inpainted": false
+            "before_skate": 0.1308,
+            "after_skate": 0.0346,
+            "before_jitter": 0.01683,
+            "after_jitter": 0.00918,
+            "raw_violations": 3,
+            "raw_max_clip_cm": 0.39
           },
           "audit": {
             "passed": true,
@@ -5028,19 +5022,19 @@
             "violations": []
           },
           "score": {
-            "total": 80,
-            "accuracy": 41.5,
-            "naturalness": 38.8,
-            "prompt_rank": 2,
-            "rank": 2,
-            "is_winner": false,
+            "total": 95,
+            "accuracy": 47.4,
+            "naturalness": 47.7,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
             "breakdown": {
-              "clip_sim": 0.729,
-              "bigru_sim": 0.785,
-              "disc_prob": 0.918,
+              "clip_sim": 0.847,
+              "bigru_sim": 0.9,
+              "disc_prob": 0.904,
               "anatomy": 18.0,
-              "foot_contact": 4.9,
-              "smoothness": 5.9,
+              "foot_contact": 11.5,
+              "smoothness": 8.2,
               "balance": 10.0
             }
           }
@@ -5049,178 +5043,14 @@
           "file": "strict/mardm/zombie.json",
           "num_frames": 80,
           "fps": 20,
-          "gen_sec": 113.739,
+          "gen_sec": 4.501,
           "type": "humanml3d",
-          "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W1) \u00b7 CFG 5.5 \u00b7 MARDM.edit Evolved \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.1803,
-            "after_skate": 0.1503,
-            "before_jitter": 0.00902,
-            "after_jitter": 0.00504,
-            "raw_violations": 3,
-            "raw_max_clip_cm": 0.0,
-            "inpainted": false
-          },
-          "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
-          },
-          "score": {
-            "total": 65,
-            "accuracy": 23.0,
-            "naturalness": 41.9,
-            "prompt_rank": 2,
-            "rank": 2,
-            "is_winner": false,
-            "breakdown": {
-              "clip_sim": 0.423,
-              "bigru_sim": 0.852,
-              "disc_prob": 0.104,
-              "anatomy": 18.0,
-              "foot_contact": 4.4,
-              "smoothness": 9.5,
-              "balance": 10.0
-            }
-          }
-        },
-        "sneak": {
-          "file": "strict/mardm/sneak.json",
-          "num_frames": 80,
-          "fps": 20,
-          "gen_sec": 111.684,
-          "type": "humanml3d",
-          "tuning_note": "32 steps \u00b7 CFG 5.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
-          "metrics": {
-            "before_skate": 0.143,
-            "after_skate": 0.0784,
-            "before_jitter": 0.00888,
-            "after_jitter": 0.0044,
-            "raw_violations": 2,
-            "raw_max_clip_cm": 0.0,
-            "inpainted": false
-          },
-          "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
-          },
-          "score": {
-            "total": 82,
-            "accuracy": 35.5,
-            "naturalness": 46.2,
-            "prompt_rank": 2,
-            "rank": 3,
-            "is_winner": false,
-            "breakdown": {
-              "clip_sim": 0.533,
-              "bigru_sim": 0.945,
-              "disc_prob": 0.713,
-              "anatomy": 18.0,
-              "foot_contact": 8.6,
-              "smoothness": 9.6,
-              "balance": 10.0
-            }
-          }
-        }
-      },
-      "momask": {
-        "walk": {
-          "file": "strict/momask/walk.json",
-          "num_frames": 80,
-          "fps": 20,
-          "gen_sec": 4.233,
-          "type": "humanml3d",
-          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
-          "metrics": {
-            "before_skate": 0.5391,
-            "after_skate": 0.3931,
-            "before_jitter": 0.01314,
-            "after_jitter": 0.00917,
-            "raw_violations": 0,
-            "raw_max_clip_cm": 0.0
-          },
-          "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
-          },
-          "score": {
-            "total": 82,
-            "accuracy": 45.8,
-            "naturalness": 36.7,
-            "prompt_rank": 1,
-            "rank": 1,
-            "is_winner": true,
-            "breakdown": {
-              "clip_sim": 0.731,
-              "bigru_sim": 0.967,
-              "disc_prob": 0.965,
-              "anatomy": 18.0,
-              "foot_contact": 0.0,
-              "smoothness": 8.7,
-              "balance": 10.0
-            }
-          }
-        },
-        "run": {
-          "file": "strict/momask/run.json",
-          "num_frames": 72,
-          "fps": 20,
-          "gen_sec": 3.866,
-          "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
-          "metrics": {
-            "before_skate": 0.1578,
-            "after_skate": 0.1651,
-            "before_jitter": 0.01474,
-            "after_jitter": 0.01049,
-            "raw_violations": 0,
-            "raw_max_clip_cm": 0.0
-          },
-          "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
-          },
-          "score": {
-            "total": 87,
-            "accuracy": 46.1,
-            "naturalness": 41.3,
-            "prompt_rank": 2,
-            "rank": 1,
-            "is_winner": true,
-            "breakdown": {
-              "clip_sim": 0.856,
-              "bigru_sim": 0.837,
-              "disc_prob": 0.967,
-              "anatomy": 18.0,
-              "foot_contact": 5.3,
-              "smoothness": 8.0,
-              "balance": 10.0
-            }
-          }
-        },
-        "punch": {
-          "file": "strict/momask/punch.json",
-          "num_frames": 60,
-          "fps": 20,
-          "gen_sec": 4.134,
-          "type": "humanml3d",
-          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
-          "metrics": {
-            "before_skate": 0.1459,
-            "after_skate": 0.0696,
-            "before_jitter": 0.01403,
-            "after_jitter": 0.00602,
+            "before_skate": 0.142,
+            "after_skate": 0.0578,
+            "before_jitter": 0.01318,
+            "after_jitter": 0.0078,
             "raw_violations": 4,
             "raw_max_clip_cm": 0.0
           },
@@ -5232,36 +5062,36 @@
             "violations": []
           },
           "score": {
-            "total": 68,
-            "accuracy": 21.9,
-            "naturalness": 46.3,
-            "prompt_rank": 3,
-            "rank": 4,
+            "total": 88,
+            "accuracy": 40.3,
+            "naturalness": 47.2,
+            "prompt_rank": 1,
+            "rank": 3,
             "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.511,
-              "bigru_sim": 0.677,
-              "disc_prob": 0.123,
+              "clip_sim": 0.73,
+              "bigru_sim": 0.658,
+              "disc_prob": 0.849,
               "anatomy": 18.0,
-              "foot_contact": 9.3,
-              "smoothness": 9.0,
+              "foot_contact": 10.5,
+              "smoothness": 8.7,
               "balance": 10.0
             }
           }
         },
-        "kick": {
-          "file": "strict/momask/kick.json",
-          "num_frames": 60,
+        "sneak": {
+          "file": "strict/mardm/sneak.json",
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 3.091,
+          "gen_sec": 4.512,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W7) \u00b7 CFG 4.5 \u00b7 MARDM.edit Evolved \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.147,
-            "after_skate": 0.0402,
-            "before_jitter": 0.01399,
-            "after_jitter": 0.00571,
-            "raw_violations": 5,
+            "before_skate": 0.0659,
+            "after_skate": 0.0124,
+            "before_jitter": 0.00694,
+            "after_jitter": 0.0036,
+            "raw_violations": 1,
             "raw_max_clip_cm": 0.0
           },
           "audit": {
@@ -5272,19 +5102,181 @@
             "violations": []
           },
           "score": {
-            "total": 93,
-            "accuracy": 44.8,
-            "naturalness": 47.8,
-            "prompt_rank": 2,
+            "total": 94,
+            "accuracy": 44.7,
+            "naturalness": 49.8,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.738,
+              "bigru_sim": 0.957,
+              "disc_prob": 0.866,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 9.8,
+              "balance": 10.0
+            }
+          }
+        }
+      },
+      "momask": {
+        "walk": {
+          "file": "strict/momask/walk.json",
+          "num_frames": 92,
+          "fps": 20,
+          "gen_sec": 0.033,
+          "type": "humanml3d",
+          "tuning_note": "95+ Search (W4) \u00b7 CFG 7.5 \u00b7 T=0.9 \u00b7 28s \u00b7 Strict PASS",
+          "metrics": {
+            "before_skate": 0.0518,
+            "after_skate": 0.0235,
+            "before_jitter": 0.00688,
+            "after_jitter": 0.00486,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          },
+          "score": {
+            "total": 95,
+            "accuracy": 46.0,
+            "naturalness": 48.9,
+            "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "breakdown": {
               "clip_sim": 0.739,
-              "bigru_sim": 0.978,
-              "disc_prob": 0.973,
+              "bigru_sim": 0.966,
+              "disc_prob": 0.978,
               "anatomy": 18.0,
-              "foot_contact": 10.9,
-              "smoothness": 8.8,
+              "foot_contact": 11.4,
+              "smoothness": 9.5,
+              "balance": 10.0
+            }
+          }
+        },
+        "run": {
+          "file": "strict/momask/run.json",
+          "num_frames": 84,
+          "fps": 20,
+          "gen_sec": 0.03,
+          "type": "humanml3d",
+          "tuning_note": "95+ Search (W1) \u00b7 CFG 6.5 \u00b7 T=0.9 \u00b7 20s \u00b7 Strict PASS",
+          "metrics": {
+            "before_skate": 0.0666,
+            "after_skate": 0.0484,
+            "before_jitter": 0.00934,
+            "after_jitter": 0.00637,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          },
+          "score": {
+            "total": 96,
+            "accuracy": 48.7,
+            "naturalness": 46.8,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.881,
+              "bigru_sim": 0.897,
+              "disc_prob": 0.978,
+              "anatomy": 18.0,
+              "foot_contact": 10.4,
+              "smoothness": 8.4,
+              "balance": 10.0
+            }
+          }
+        },
+        "punch": {
+          "file": "strict/momask/punch.json",
+          "num_frames": 72,
+          "fps": 20,
+          "gen_sec": 0.026,
+          "type": "humanml3d",
+          "tuning_note": "95+ Search (W1) \u00b7 CFG 6.5 \u00b7 T=0.9 \u00b7 20s \u00b7 Strict PASS",
+          "metrics": {
+            "before_skate": 0.0835,
+            "after_skate": 0.0303,
+            "before_jitter": 0.00986,
+            "after_jitter": 0.00431,
+            "raw_violations": 2,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          },
+          "score": {
+            "total": 96,
+            "accuracy": 46.3,
+            "naturalness": 49.3,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.811,
+              "bigru_sim": 0.952,
+              "disc_prob": 0.843,
+              "anatomy": 18.0,
+              "foot_contact": 11.8,
+              "smoothness": 9.5,
+              "balance": 10.0
+            }
+          }
+        },
+        "kick": {
+          "file": "strict/momask/kick.json",
+          "num_frames": 48,
+          "fps": 20,
+          "gen_sec": 0.027,
+          "type": "humanml3d",
+          "tuning_note": "95+ Search (W1) \u00b7 CFG 4.5 \u00b7 T=1.2 \u00b7 20s \u00b7 Strict PASS",
+          "metrics": {
+            "before_skate": 0.095,
+            "after_skate": 0.0165,
+            "before_jitter": 0.01293,
+            "after_jitter": 0.00532,
+            "raw_violations": 4,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          },
+          "score": {
+            "total": 96,
+            "accuracy": 46.8,
+            "naturalness": 49.3,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
+            "breakdown": {
+              "clip_sim": 0.771,
+              "bigru_sim": 0.965,
+              "disc_prob": 0.99,
+              "anatomy": 18.0,
+              "foot_contact": 12.0,
+              "smoothness": 9.3,
               "balance": 10.0
             }
           }
@@ -5312,10 +5304,10 @@
             "violations": []
           },
           "score": {
-            "total": 96,
-            "accuracy": 48.3,
+            "total": 98,
+            "accuracy": 49.7,
             "naturalness": 48.0,
-            "prompt_rank": 2,
+            "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "breakdown": {
@@ -5331,16 +5323,16 @@
         },
         "sit": {
           "file": "strict/momask/sit.json",
-          "num_frames": 72,
+          "num_frames": 84,
           "fps": 20,
-          "gen_sec": 1.992,
+          "gen_sec": 0.034,
           "type": "humanml3d",
-          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W1) \u00b7 CFG 4.5 \u00b7 T=0.75 \u00b7 28s \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.0871,
-            "after_skate": 0.0335,
-            "before_jitter": 0.00671,
-            "after_jitter": 0.00244,
+            "before_skate": 0.0975,
+            "after_skate": 0.017,
+            "before_jitter": 0.00898,
+            "after_jitter": 0.00283,
             "raw_violations": 1,
             "raw_max_clip_cm": 0.0
           },
@@ -5352,19 +5344,19 @@
             "violations": []
           },
           "score": {
-            "total": 84,
-            "accuracy": 34.5,
-            "naturalness": 49.2,
+            "total": 95,
+            "accuracy": 45.1,
+            "naturalness": 50.0,
             "prompt_rank": 1,
-            "rank": 3,
-            "is_winner": false,
+            "rank": 1,
+            "is_winner": true,
             "breakdown": {
-              "clip_sim": 0.52,
-              "bigru_sim": 0.892,
-              "disc_prob": 0.616,
+              "clip_sim": 0.776,
+              "bigru_sim": 0.978,
+              "disc_prob": 0.799,
               "anatomy": 18.0,
-              "foot_contact": 11.4,
-              "smoothness": 9.8,
+              "foot_contact": 12.0,
+              "smoothness": 10.0,
               "balance": 10.0
             }
           }
@@ -5392,10 +5384,10 @@
             "violations": []
           },
           "score": {
-            "total": 93,
-            "accuracy": 45.5,
+            "total": 94,
+            "accuracy": 46.9,
             "naturalness": 47.3,
-            "prompt_rank": 2,
+            "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
             "breakdown": {
@@ -5411,17 +5403,57 @@
         },
         "dance": {
           "file": "strict/momask/dance.json",
-          "num_frames": 80,
+          "num_frames": 92,
           "fps": 20,
-          "gen_sec": 6.227,
+          "gen_sec": 0.037,
           "type": "humanml3d",
-          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W9) \u00b7 CFG 7.5 \u00b7 T=0.75 \u00b7 28s \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.1857,
-            "after_skate": 0.149,
-            "before_jitter": 0.019,
-            "after_jitter": 0.01107,
-            "raw_violations": 3,
+            "before_skate": 0.1308,
+            "after_skate": 0.0439,
+            "before_jitter": 0.0152,
+            "after_jitter": 0.00656,
+            "raw_violations": 6,
+            "raw_max_clip_cm": 3.12
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          },
+          "score": {
+            "total": 94,
+            "accuracy": 46.4,
+            "naturalness": 47.9,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
+            "breakdown": {
+              "clip_sim": 0.808,
+              "bigru_sim": 0.943,
+              "disc_prob": 0.863,
+              "anatomy": 18.0,
+              "foot_contact": 11.1,
+              "smoothness": 8.8,
+              "balance": 10.0
+            }
+          }
+        },
+        "zombie": {
+          "file": "strict/momask/zombie.json",
+          "num_frames": 92,
+          "fps": 20,
+          "gen_sec": 0.037,
+          "type": "humanml3d",
+          "tuning_note": "95+ Search (W2) \u00b7 CFG 5.5 \u00b7 T=1.2 \u00b7 28s \u00b7 Strict PASS",
+          "metrics": {
+            "before_skate": 0.0809,
+            "after_skate": 0.0596,
+            "before_jitter": 0.00863,
+            "after_jitter": 0.00431,
+            "raw_violations": 4,
             "raw_max_clip_cm": 0.0
           },
           "audit": {
@@ -5432,35 +5464,35 @@
             "violations": []
           },
           "score": {
-            "total": 82,
-            "accuracy": 38.5,
-            "naturalness": 43.2,
-            "prompt_rank": 2,
-            "rank": 1,
-            "is_winner": true,
+            "total": 94,
+            "accuracy": 46.8,
+            "naturalness": 47.2,
+            "prompt_rank": 1,
+            "rank": 2,
+            "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.607,
-              "bigru_sim": 0.843,
-              "disc_prob": 0.883,
+              "clip_sim": 0.792,
+              "bigru_sim": 0.919,
+              "disc_prob": 0.961,
               "anatomy": 18.0,
-              "foot_contact": 7.4,
-              "smoothness": 7.9,
+              "foot_contact": 9.4,
+              "smoothness": 9.8,
               "balance": 10.0
             }
           }
         },
-        "zombie": {
-          "file": "strict/momask/zombie.json",
-          "num_frames": 80,
+        "sneak": {
+          "file": "strict/momask/sneak.json",
+          "num_frames": 92,
           "fps": 20,
-          "gen_sec": 3.72,
+          "gen_sec": 0.038,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W9) \u00b7 CFG 7.5 \u00b7 T=0.75 \u00b7 28s \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.0677,
-            "after_skate": 0.0574,
-            "before_jitter": 0.00847,
-            "after_jitter": 0.00534,
+            "before_skate": 0.085,
+            "after_skate": 0.051,
+            "before_jitter": 0.00739,
+            "after_jitter": 0.00389,
             "raw_violations": 0,
             "raw_max_clip_cm": 0.0
           },
@@ -5472,59 +5504,19 @@
             "violations": []
           },
           "score": {
-            "total": 76,
-            "accuracy": 28.6,
-            "naturalness": 47.3,
-            "prompt_rank": 2,
+            "total": 94,
+            "accuracy": 45.6,
+            "naturalness": 48.2,
+            "prompt_rank": 1,
             "rank": 1,
             "is_winner": true,
             "breakdown": {
-              "clip_sim": 0.48,
+              "clip_sim": 0.785,
               "bigru_sim": 0.946,
-              "disc_prob": 0.314,
+              "disc_prob": 0.848,
               "anatomy": 18.0,
-              "foot_contact": 9.9,
-              "smoothness": 9.4,
-              "balance": 10.0
-            }
-          }
-        },
-        "sneak": {
-          "file": "strict/momask/sneak.json",
-          "num_frames": 80,
-          "fps": 20,
-          "gen_sec": 6.652,
-          "type": "humanml3d",
-          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
-          "metrics": {
-            "before_skate": 0.2324,
-            "after_skate": 0.2112,
-            "before_jitter": 0.01446,
-            "after_jitter": 0.00856,
-            "raw_violations": 3,
-            "raw_max_clip_cm": 7.97
-          },
-          "audit": {
-            "passed": true,
-            "num_violations": 0,
-            "max_clip_cm": 0.0,
-            "summary": "PASS (0 violations)",
-            "violations": []
-          },
-          "score": {
-            "total": 75,
-            "accuracy": 39.4,
-            "naturalness": 35.6,
-            "prompt_rank": 2,
-            "rank": 4,
-            "is_winner": false,
-            "breakdown": {
-              "clip_sim": 0.724,
-              "bigru_sim": 0.784,
-              "disc_prob": 0.771,
-              "anatomy": 18.0,
-              "foot_contact": 0.0,
-              "smoothness": 7.6,
+              "foot_contact": 10.4,
+              "smoothness": 9.8,
               "balance": 10.0
             }
           }
@@ -5535,14 +5527,14 @@
           "file": "strict/mdm/walk.json",
           "num_frames": 80,
           "fps": 20,
-          "gen_sec": 3.14,
+          "gen_sec": 0.158,
           "type": "humanml3d",
-          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W1) \u00b7 CFG 2.5 \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.4572,
-            "after_skate": 0.4132,
-            "before_jitter": 0.00928,
-            "after_jitter": 0.00678,
+            "before_skate": 0.2758,
+            "after_skate": 0.1381,
+            "before_jitter": 0.00541,
+            "after_jitter": 0.0069,
             "raw_violations": 1,
             "raw_max_clip_cm": 0.0
           },
@@ -5554,19 +5546,19 @@
             "violations": []
           },
           "score": {
-            "total": 79,
-            "accuracy": 41.9,
-            "naturalness": 37.1,
-            "prompt_rank": 2,
-            "rank": 3,
+            "total": 91,
+            "accuracy": 44.6,
+            "naturalness": 46.3,
+            "prompt_rank": 1,
+            "rank": 4,
             "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.741,
-              "bigru_sim": 0.827,
-              "disc_prob": 0.884,
+              "clip_sim": 0.715,
+              "bigru_sim": 0.907,
+              "disc_prob": 0.969,
               "anatomy": 18.0,
-              "foot_contact": 0.0,
-              "smoothness": 9.1,
+              "foot_contact": 9.1,
+              "smoothness": 9.2,
               "balance": 10.0
             }
           }
@@ -5594,9 +5586,9 @@
             "violations": []
           },
           "score": {
-            "total": 85,
+            "total": 89,
             "accuracy": 42.3,
-            "naturalness": 43.1,
+            "naturalness": 46.5,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
@@ -5605,7 +5597,7 @@
               "bigru_sim": 0.848,
               "disc_prob": 0.92,
               "anatomy": 18.0,
-              "foot_contact": 6.3,
+              "foot_contact": 9.6,
               "smoothness": 8.8,
               "balance": 10.0
             }
@@ -5634,10 +5626,10 @@
             "violations": []
           },
           "score": {
-            "total": 82,
-            "accuracy": 35.2,
-            "naturalness": 47.1,
-            "prompt_rank": 2,
+            "total": 85,
+            "accuracy": 36.6,
+            "naturalness": 48.4,
+            "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "breakdown": {
@@ -5645,7 +5637,7 @@
               "bigru_sim": 0.885,
               "disc_prob": 0.704,
               "anatomy": 18.0,
-              "foot_contact": 9.4,
+              "foot_contact": 10.6,
               "smoothness": 9.7,
               "balance": 10.0
             }
@@ -5674,9 +5666,9 @@
             "violations": []
           },
           "score": {
-            "total": 92,
+            "total": 93,
             "accuracy": 45.9,
-            "naturalness": 46.1,
+            "naturalness": 46.8,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
@@ -5685,7 +5677,7 @@
               "bigru_sim": 0.969,
               "disc_prob": 0.955,
               "anatomy": 18.0,
-              "foot_contact": 9.5,
+              "foot_contact": 10.2,
               "smoothness": 9.1,
               "balance": 9.5
             }
@@ -5740,7 +5732,7 @@
               "bigru_sim": 0.869,
               "disc_prob": 0.862,
               "anatomy": 12.8,
-              "foot_contact": 7.4,
+              "foot_contact": 8.8,
               "smoothness": 5.0,
               "balance": 10.0
             }
@@ -5836,16 +5828,16 @@
         },
         "dance": {
           "file": "strict/mdm/dance.json",
-          "num_frames": 80,
+          "num_frames": 92,
           "fps": 20,
-          "gen_sec": 6.274,
+          "gen_sec": 0.16,
           "type": "humanml3d",
-          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W9) \u00b7 CFG 2.5 \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.2534,
-            "after_skate": 0.1295,
-            "before_jitter": 0.03653,
-            "after_jitter": 0.02688,
+            "before_skate": 0.149,
+            "after_skate": 0.0741,
+            "before_jitter": 0.0211,
+            "after_jitter": 0.01443,
             "raw_violations": 1,
             "raw_max_clip_cm": 0.0
           },
@@ -5857,37 +5849,37 @@
             "violations": []
           },
           "score": {
-            "total": 56,
-            "accuracy": 16.9,
-            "naturalness": 39.6,
-            "prompt_rank": 3,
-            "rank": 5,
+            "total": 90,
+            "accuracy": 45.7,
+            "naturalness": 44.4,
+            "prompt_rank": 1,
+            "rank": 4,
             "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.386,
-              "bigru_sim": 0.641,
-              "disc_prob": 0.038,
+              "clip_sim": 0.788,
+              "bigru_sim": 0.912,
+              "disc_prob": 0.886,
               "anatomy": 18.0,
-              "foot_contact": 6.4,
-              "smoothness": 5.3,
+              "foot_contact": 8.9,
+              "smoothness": 7.5,
               "balance": 10.0
             }
           }
         },
         "zombie": {
           "file": "strict/mdm/zombie.json",
-          "num_frames": 80,
+          "num_frames": 70,
           "fps": 20,
-          "gen_sec": 5.753,
+          "gen_sec": 0.163,
           "type": "humanml3d",
-          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W1) \u00b7 CFG 2.5 \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.4625,
-            "after_skate": 0.2581,
-            "before_jitter": 0.00689,
-            "after_jitter": 0.00783,
-            "raw_violations": 1,
-            "raw_max_clip_cm": 0.0
+            "before_skate": 0.1551,
+            "after_skate": 0.0305,
+            "before_jitter": 0.00303,
+            "after_jitter": 0.00354,
+            "raw_violations": 4,
+            "raw_max_clip_cm": 3.52
           },
           "audit": {
             "passed": true,
@@ -5897,19 +5889,19 @@
             "violations": []
           },
           "score": {
-            "total": 48,
-            "accuracy": 10.2,
-            "naturalness": 37.3,
+            "total": 73,
+            "accuracy": 23.4,
+            "naturalness": 49.5,
             "prompt_rank": 2,
-            "rank": 5,
+            "rank": 4,
             "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.218,
-              "bigru_sim": 0.385,
-              "disc_prob": 0.023,
+              "clip_sim": 0.519,
+              "bigru_sim": 0.044,
+              "disc_prob": 0.567,
               "anatomy": 18.0,
-              "foot_contact": 0.5,
-              "smoothness": 8.9,
+              "foot_contact": 11.7,
+              "smoothness": 9.9,
               "balance": 10.0
             }
           }
@@ -5918,14 +5910,14 @@
           "file": "strict/mdm/sneak.json",
           "num_frames": 80,
           "fps": 20,
-          "gen_sec": 3.873,
+          "gen_sec": 0.163,
           "type": "humanml3d",
-          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W9) \u00b7 CFG 5.5 \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.1641,
-            "after_skate": 0.0792,
-            "before_jitter": 0.00208,
-            "after_jitter": 0.00194,
+            "before_skate": 0.1795,
+            "after_skate": 0.0342,
+            "before_jitter": 0.00785,
+            "after_jitter": 0.00497,
             "raw_violations": 1,
             "raw_max_clip_cm": 0.0
           },
@@ -5937,20 +5929,20 @@
             "violations": []
           },
           "score": {
-            "total": 83,
-            "accuracy": 35.1,
-            "naturalness": 48.1,
+            "total": 94,
+            "accuracy": 45.4,
+            "naturalness": 48.3,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.683,
-              "bigru_sim": 0.575,
-              "disc_prob": 0.642,
+              "clip_sim": 0.792,
+              "bigru_sim": 0.955,
+              "disc_prob": 0.812,
               "anatomy": 18.0,
-              "foot_contact": 11.1,
-              "smoothness": 10.0,
-              "balance": 9.1
+              "foot_contact": 10.7,
+              "smoothness": 9.7,
+              "balance": 10.0
             }
           }
         }
@@ -5958,16 +5950,16 @@
       "motiongpt": {
         "walk": {
           "file": "strict/motiongpt/walk.json",
-          "num_frames": 196,
+          "num_frames": 104,
           "fps": 20,
-          "gen_sec": 9.575,
+          "gen_sec": 0.877,
           "type": "humanml3d",
-          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W1) \u00b7 Auto-Trim \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.5966,
-            "after_skate": 0.5558,
-            "before_jitter": 0.01333,
-            "after_jitter": 0.00923,
+            "before_skate": 0.0772,
+            "after_skate": 0.0806,
+            "before_jitter": 0.00536,
+            "after_jitter": 0.00443,
             "raw_violations": 0,
             "raw_max_clip_cm": 0.0
           },
@@ -5979,19 +5971,19 @@
             "violations": []
           },
           "score": {
-            "total": 80,
-            "accuracy": 43.5,
-            "naturalness": 36.5,
+            "total": 93,
+            "accuracy": 45.7,
+            "naturalness": 47.7,
             "prompt_rank": 1,
             "rank": 2,
             "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.713,
-              "bigru_sim": 0.894,
-              "disc_prob": 0.884,
+              "clip_sim": 0.724,
+              "bigru_sim": 0.971,
+              "disc_prob": 0.981,
               "anatomy": 18.0,
-              "foot_contact": 0.0,
-              "smoothness": 8.5,
+              "foot_contact": 9.9,
+              "smoothness": 9.7,
               "balance": 10.0
             }
           }
@@ -6139,9 +6131,9 @@
             "violations": []
           },
           "score": {
-            "total": 80,
+            "total": 81,
             "accuracy": 33.6,
-            "naturalness": 46.9,
+            "naturalness": 47.6,
             "prompt_rank": 1,
             "rank": 3,
             "is_winner": false,
@@ -6150,7 +6142,7 @@
               "bigru_sim": 0.604,
               "disc_prob": 0.633,
               "anatomy": 18.0,
-              "foot_contact": 11.2,
+              "foot_contact": 12.0,
               "smoothness": 9.2,
               "balance": 8.5
             }
@@ -6179,12 +6171,12 @@
             "violations": []
           },
           "score": {
-            "total": 87,
-            "accuracy": 36.8,
+            "total": 88,
+            "accuracy": 38.2,
             "naturalness": 50.0,
-            "prompt_rank": 2,
-            "rank": 1,
-            "is_winner": true,
+            "prompt_rank": 1,
+            "rank": 3,
+            "is_winner": false,
             "breakdown": {
               "clip_sim": 0.555,
               "bigru_sim": 0.966,
@@ -6238,17 +6230,17 @@
         },
         "dance": {
           "file": "strict/motiongpt/dance.json",
-          "num_frames": 44,
+          "num_frames": 196,
           "fps": 20,
-          "gen_sec": 9.045,
+          "gen_sec": 1.481,
           "type": "humanml3d",
-          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W2) \u00b7 Auto-Trim \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.1409,
-            "after_skate": 0.0805,
-            "before_jitter": 0.00965,
-            "after_jitter": 0.0045,
-            "raw_violations": 0,
+            "before_skate": 0.085,
+            "after_skate": 0.0154,
+            "before_jitter": 0.01251,
+            "after_jitter": 0.00474,
+            "raw_violations": 4,
             "raw_max_clip_cm": 0.0
           },
           "audit": {
@@ -6259,37 +6251,37 @@
             "violations": []
           },
           "score": {
-            "total": 58,
-            "accuracy": 10.1,
-            "naturalness": 47.6,
-            "prompt_rank": 2,
-            "rank": 4,
+            "total": 94,
+            "accuracy": 44.6,
+            "naturalness": 49.5,
+            "prompt_rank": 1,
+            "rank": 3,
             "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.256,
-              "bigru_sim": 0.152,
-              "disc_prob": 0.121,
+              "clip_sim": 0.725,
+              "bigru_sim": 0.901,
+              "disc_prob": 0.934,
               "anatomy": 18.0,
-              "foot_contact": 10.0,
-              "smoothness": 9.6,
+              "foot_contact": 12.0,
+              "smoothness": 9.5,
               "balance": 10.0
             }
           }
         },
         "zombie": {
           "file": "strict/motiongpt/zombie.json",
-          "num_frames": 196,
+          "num_frames": 192,
           "fps": 20,
-          "gen_sec": 8.519,
+          "gen_sec": 1.569,
           "type": "humanml3d",
-          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W2) \u00b7 Auto-Trim \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.1751,
-            "after_skate": 0.1548,
-            "before_jitter": 0.0114,
-            "after_jitter": 0.00516,
-            "raw_violations": 2,
-            "raw_max_clip_cm": 0.0
+            "before_skate": 0.113,
+            "after_skate": 0.0208,
+            "before_jitter": 0.01374,
+            "after_jitter": 0.0064,
+            "raw_violations": 9,
+            "raw_max_clip_cm": 5.12
           },
           "audit": {
             "passed": true,
@@ -6299,36 +6291,36 @@
             "violations": []
           },
           "score": {
-            "total": 53,
-            "accuracy": 10.5,
-            "naturalness": 42.8,
-            "prompt_rank": 2,
-            "rank": 3,
-            "is_winner": false,
+            "total": 95,
+            "accuracy": 46.7,
+            "naturalness": 48.2,
+            "prompt_rank": 1,
+            "rank": 1,
+            "is_winner": true,
             "breakdown": {
-              "clip_sim": 0.08,
-              "bigru_sim": 0.452,
-              "disc_prob": 0.118,
+              "clip_sim": 0.798,
+              "bigru_sim": 0.897,
+              "disc_prob": 0.972,
               "anatomy": 18.0,
-              "foot_contact": 5.3,
-              "smoothness": 9.5,
+              "foot_contact": 11.1,
+              "smoothness": 9.1,
               "balance": 10.0
             }
           }
         },
         "sneak": {
           "file": "strict/motiongpt/sneak.json",
-          "num_frames": 176,
+          "num_frames": 196,
           "fps": 20,
-          "gen_sec": 8.679,
+          "gen_sec": 1.491,
           "type": "humanml3d",
-          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+          "tuning_note": "95+ Search (W8) \u00b7 Auto-Trim \u00b7 Strict PASS",
           "metrics": {
-            "before_skate": 0.1657,
-            "after_skate": 0.1823,
-            "before_jitter": 0.01029,
-            "after_jitter": 0.00548,
-            "raw_violations": 1,
+            "before_skate": 0.0777,
+            "after_skate": 0.0563,
+            "before_jitter": 0.00938,
+            "after_jitter": 0.00362,
+            "raw_violations": 4,
             "raw_max_clip_cm": 0.0
           },
           "audit": {
@@ -6339,19 +6331,19 @@
             "violations": []
           },
           "score": {
-            "total": 85,
-            "accuracy": 41.5,
-            "naturalness": 43.1,
+            "total": 92,
+            "accuracy": 43.7,
+            "naturalness": 48.0,
             "prompt_rank": 1,
-            "rank": 1,
-            "is_winner": true,
+            "rank": 4,
+            "is_winner": false,
             "breakdown": {
-              "clip_sim": 0.812,
-              "bigru_sim": 0.79,
-              "disc_prob": 0.646,
+              "clip_sim": 0.821,
+              "bigru_sim": 0.837,
+              "disc_prob": 0.74,
               "anatomy": 18.0,
-              "foot_contact": 5.7,
-              "smoothness": 9.4,
+              "foot_contact": 10.0,
+              "smoothness": 9.9,
               "balance": 10.0
             }
           }
@@ -6461,18 +6453,18 @@
             "violations": []
           },
           "score": {
-            "total": 77,
-            "accuracy": 36.4,
-            "naturalness": 40.2,
-            "prompt_rank": 2,
-            "rank": 3,
+            "total": 78,
+            "accuracy": 37.8,
+            "naturalness": 40.3,
+            "prompt_rank": 1,
+            "rank": 4,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.669,
               "bigru_sim": 0.751,
               "disc_prob": 0.696,
               "anatomy": 18.0,
-              "foot_contact": 7.2,
+              "foot_contact": 7.3,
               "smoothness": 5.0,
               "balance": 10.0
             }
@@ -6501,10 +6493,10 @@
             "violations": []
           },
           "score": {
-            "total": 50,
-            "accuracy": 20.9,
+            "total": 51,
+            "accuracy": 22.3,
             "naturalness": 29.0,
-            "prompt_rank": 3,
+            "prompt_rank": 2,
             "rank": 4,
             "is_winner": false,
             "breakdown": {
@@ -6541,10 +6533,10 @@
             "violations": []
           },
           "score": {
-            "total": 50,
-            "accuracy": 18.9,
+            "total": 51,
+            "accuracy": 20.3,
             "naturalness": 31.0,
-            "prompt_rank": 2,
+            "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
             "breakdown": {
@@ -6582,9 +6574,9 @@
           },
           "score": {
             "total": 61,
-            "accuracy": 18.1,
-            "naturalness": 42.9,
-            "prompt_rank": 3,
+            "accuracy": 19.5,
+            "naturalness": 41.4,
+            "prompt_rank": 2,
             "rank": 4,
             "is_winner": false,
             "breakdown": {
@@ -6592,7 +6584,7 @@
               "bigru_sim": 0.98,
               "disc_prob": 0.269,
               "anatomy": 18.0,
-              "foot_contact": 11.8,
+              "foot_contact": 10.3,
               "smoothness": 6.9,
               "balance": 6.2
             }
@@ -6622,9 +6614,9 @@
           },
           "score": {
             "total": 81,
-            "accuracy": 37.1,
-            "naturalness": 43.8,
-            "prompt_rank": 2,
+            "accuracy": 38.5,
+            "naturalness": 42.6,
+            "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
             "breakdown": {
@@ -6632,7 +6624,7 @@
               "bigru_sim": 0.648,
               "disc_prob": 0.891,
               "anatomy": 18.0,
-              "foot_contact": 9.2,
+              "foot_contact": 8.0,
               "smoothness": 6.6,
               "balance": 10.0
             }
@@ -6661,11 +6653,11 @@
             "violations": []
           },
           "score": {
-            "total": 69,
-            "accuracy": 19.9,
+            "total": 70,
+            "accuracy": 21.3,
             "naturalness": 48.7,
-            "prompt_rank": 2,
-            "rank": 3,
+            "prompt_rank": 1,
+            "rank": 5,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.298,
@@ -6701,18 +6693,18 @@
             "violations": []
           },
           "score": {
-            "total": 49,
+            "total": 50,
             "accuracy": 18.1,
-            "naturalness": 31.0,
+            "naturalness": 31.7,
             "prompt_rank": 2,
-            "rank": 4,
+            "rank": 5,
             "is_winner": false,
             "breakdown": {
               "clip_sim": 0.426,
               "bigru_sim": 0.168,
               "disc_prob": 0.366,
               "anatomy": 18.0,
-              "foot_contact": 0.0,
+              "foot_contact": 0.7,
               "smoothness": 5.0,
               "balance": 8.0
             }
@@ -6741,10 +6733,10 @@
             "violations": []
           },
           "score": {
-            "total": 65,
-            "accuracy": 30.7,
-            "naturalness": 34.0,
-            "prompt_rank": 2,
+            "total": 76,
+            "accuracy": 32.1,
+            "naturalness": 44.1,
+            "prompt_rank": 1,
             "rank": 5,
             "is_winner": false,
             "breakdown": {
@@ -6752,7 +6744,7 @@
               "bigru_sim": 0.911,
               "disc_prob": 0.509,
               "anatomy": 18.0,
-              "foot_contact": 0.0,
+              "foot_contact": 10.1,
               "smoothness": 8.1,
               "balance": 7.9
             }
@@ -6766,31 +6758,31 @@
       {
         "id": "momask",
         "name": "MoMask",
-        "avg_score": 83.6,
-        "wins": 6
+        "avg_score": 95.2,
+        "wins": 7
       },
       {
         "id": "mardm",
         "name": "MARDM",
-        "avg_score": 83.6,
+        "avg_score": 91.6,
         "wins": 1
       },
       {
         "id": "mdm",
         "name": "MDM",
-        "avg_score": 72.9,
+        "avg_score": 81.9,
         "wins": 1
       },
       {
         "id": "motiongpt",
         "name": "MotionGPT",
-        "avg_score": 69.3,
-        "wins": 2
+        "avg_score": 79.3,
+        "wins": 1
       },
       {
         "id": "unimate",
         "name": "UniMate",
-        "avg_score": 65.4,
+        "avg_score": 67.0,
         "wins": 0
       }
     ],
@@ -6798,32 +6790,32 @@
       {
         "id": "momask",
         "name": "MoMask",
-        "avg_score": 73.1,
-        "wins": 4
+        "avg_score": 75.5,
+        "wins": 5
       },
       {
         "id": "motiongpt",
         "name": "MotionGPT",
-        "avg_score": 70.7,
+        "avg_score": 72.6,
         "wins": 3
       },
       {
-        "id": "unimate",
-        "name": "UniMate",
-        "avg_score": 68.2,
+        "id": "mardm",
+        "name": "MARDM",
+        "avg_score": 69.1,
         "wins": 1
       },
       {
         "id": "mdm",
         "name": "MDM",
-        "avg_score": 67.0,
+        "avg_score": 68.9,
         "wins": 1
       },
       {
-        "id": "mardm",
-        "name": "MARDM",
-        "avg_score": 66.5,
-        "wins": 1
+        "id": "unimate",
+        "name": "UniMate",
+        "avg_score": 68.2,
+        "wins": 0
       }
     ]
   }
