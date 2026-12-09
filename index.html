@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Text-to-Motion 3D Showcase — CC0 Humanoid Benchmark</title>
-  <link rel="stylesheet" href="./style.css?v=4" />
+  <link rel="stylesheet" href="./style.css?v=6" />
   <script type="importmap">
   {
     "imports": {
@@ -33,8 +33,8 @@
       </div>
 
       <div class="mode-switch variant-switch">
-        <button id="btnTuned" class="seg-btn active" title="Biomechanical prompts, tuned CFG, Best-of-N, Foot-IK & native 52-bone UniMate">✦ Tuned</button>
-        <button id="btnRaw" class="seg-btn" title="Original default-settings baseline outputs">Raw</button>
+        <button id="btnStrict" class="seg-btn active" title="Zero self-clipping + strict anatomical ROM gate + MARDM Ultra 32-step search & edit inpainting">🛡️ Strict</button>
+        <button id="btnRaw" class="seg-btn" title="Unfiltered single-seed baseline outputs with live biomechanics audit">Raw</button>
       </div>
 
       <div class="quick-toggles">
@@ -118,6 +118,6 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=4"></script>
+  <script type="module" src="./app.js?v=6"></script>
 </body>
 </html>

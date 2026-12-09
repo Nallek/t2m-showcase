@@ -64,14 +64,12 @@ grid.position.y = 0.002;
 scene.add(grid);
 
 // ---- Helpers ----
-function makeLabelSprite(title, subtitle, accentHex) {
-  const canvas = document.createElement('canvas');
-  canvas.width = 512;
-  canvas.height = 140;
+function drawLabelCanvas(canvas, title, subtitle, accentHex, audit) {
   const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
 
   // Pill background
-  ctx.fillStyle = 'rgba(13, 18, 28, 0.88)';
+  ctx.fillStyle = 'rgba(13, 18, 28, 0.90)';
   ctx.strokeStyle = accentHex;
   ctx.lineWidth = 4;
   ctx.beginPath();
@@ -87,20 +85,52 @@ function makeLabelSprite(title, subtitle, accentHex) {
 
   // Title
   ctx.fillStyle = '#f1f5f9';
-  ctx.font = 'bold 38px Inter, Segoe UI, sans-serif';
-  ctx.fillText(title, 82, 70);
+  ctx.font = 'bold 36px Inter, Segoe UI, sans-serif';
+  ctx.fillText(title, 80, 68);
+
+  // Audit badge (top-right inside nameplate)
+  if (audit) {
+    const pass = !!audit.passed;
+    const badgeText = pass ? '✓ PASS' : `✗ FAIL (${audit.num_violations})`;
+    ctx.font = 'bold 21px Inter, Segoe UI, sans-serif';
+    const tw = ctx.measureText(badgeText).width;
+    const bw = tw + 26;
+    const bx = 482 - bw;
+    ctx.fillStyle = pass ? 'rgba(16, 185, 129, 0.24)' : 'rgba(244, 63, 94, 0.26)';
+    ctx.strokeStyle = pass ? '#34d399' : '#fb7185';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.roundRect(bx, 32, bw, 36, 18);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = pass ? '#6ee7b7' : '#fda4af';
+    ctx.fillText(badgeText, bx + 13, 57);
+  }
 
   // Subtitle
   ctx.fillStyle = '#94a3b8';
-  ctx.font = '24px Inter, Segoe UI, sans-serif';
-  ctx.fillText(subtitle, 82, 104);
+  ctx.font = '23px Inter, Segoe UI, sans-serif';
+  ctx.fillText(subtitle, 80, 104);
+}
 
+function makeLabelSprite(title, subtitle, accentHex) {
+  const canvas = document.createElement('canvas');
+  canvas.width = 512;
+  canvas.height = 140;
+  drawLabelCanvas(canvas, title, subtitle, accentHex, null);
   const tex = new THREE.CanvasTexture(canvas);
   tex.colorSpace = THREE.SRGBColorSpace;
   const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false });
   const sprite = new THREE.Sprite(mat);
   sprite.scale.set(1.55, 0.42, 1);
+  sprite.userData = { canvas, tex, title, subtitle, accentHex };
   return sprite;
+}
+
+function updateLabelAudit(sprite, audit) {
+  const { canvas, tex, title, subtitle, accentHex } = sprite.userData;
+  drawLabelCanvas(canvas, title, subtitle, accentHex, audit);
+  tex.needsUpdate = true;
 }
 
 function createSkeletonVisual(colorHex) {
@@ -149,7 +179,7 @@ const state = {
   manifest: null,
   baseGltf: null,
   mode: 'compare', // 'compare' | 'spotlight'
-  variant: 'tuned', // 'tuned' | 'raw'
+  variant: 'strict', // 'strict' | 'tuned' | 'raw'
   activePromptId: null,
   spotlightModelId: null,
   playing: true,
@@ -294,9 +324,11 @@ async function selectPrompt(promptId, { keepTime = false } = {}) {
   const p = state.manifest.prompts.find((x) => x.id === promptId);
   if (!p) return;
 
+  const isStrict = state.variant === 'strict';
   const isTuned = state.variant === 'tuned';
-  document.getElementById('promptCategory').textContent = isTuned ? `✦ Tuned · ${p.category}` : `Raw · ${p.category}`;
-  const displayPrompt = isTuned && p.tuned_prompt ? p.tuned_prompt : p.prompt;
+  const vPrefix = isStrict ? '🛡️ Strict' : isTuned ? '✦ Tuned' : 'Raw';
+  document.getElementById('promptCategory').textContent = `${vPrefix} · ${p.category}`;
+  const displayPrompt = (isStrict || isTuned) && p.tuned_prompt ? p.tuned_prompt : p.prompt;
   document.getElementById('promptText').textContent = `"${displayPrompt}"`;
 
   // Highlight sidebar item
@@ -322,9 +354,24 @@ async function selectPrompt(promptId, { keepTime = false } = {}) {
   if (!keepTime) state.currentTime = 0;
   else state.currentTime = state.currentTime % state.maxDuration;
 
+  updateAuditBadges();
   updateSpotlightCard();
   updateActorFrames(state.currentTime);
   overlay.classList.add('hidden');
+}
+
+function updateAuditBadges() {
+  const map = getClipMap(state.variant);
+  for (const [mid, actor] of state.actors.entries()) {
+    const entry = map?.[mid]?.[state.activePromptId];
+    const audit = entry?.audit || null;
+    updateLabelAudit(actor.label, audit);
+    const pill = document.querySelector(`.model-item[data-model-id="${mid}"] .audit-pill`);
+    if (pill && audit) {
+      pill.textContent = audit.passed ? '✓ PASS' : `✗ ${audit.num_violations}`;
+      pill.className = 'audit-pill ' + (audit.passed ? 'pass' : 'fail');
+    }
+  }
 }
 
 function updateLayout() {
@@ -376,11 +423,22 @@ function updateSpotlightCard() {
   const modeStr =
     clip?.type === 'native_world_deltas' ? 'Native 52-Bone' :
     clip?.type === 'native_bones' ? 'Native Rig' : 'Retargeted 22J';
+  const audit = clip?._meta?.audit || clip?.audit;
+  let auditHtml = '';
+  if (audit) {
+    if (audit.passed) {
+      auditHtml = `<div class="card-audit pass" style="grid-column: 1 / -1"><strong>✓ STRICT CHECK PASSED</strong><br/>0 violations · ${audit.max_clip_cm.toFixed(1)}cm max clip</div>`;
+    } else {
+      const items = (audit.violations || []).slice(0, 3).map((v) => `<li>${v.detail}</li>`).join('');
+      auditHtml = `<div class="card-audit fail" style="grid-column: 1 / -1"><strong>✗ FAILED (${audit.num_violations} violations)</strong><ul>${items}</ul></div>`;
+    }
+  }
   const noteHtml = clip?.tuning_note
     ? `<div class="card-tuning" style="grid-column: 1 / -1">✦ ${clip.tuning_note}</div>`
     : '';
 
   statsEl.innerHTML = `
+    ${auditHtml}
     ${noteHtml}
     <div class="stat-box"><div class="stat-k">Frames / FPS</div><div class="stat-v">${frames} @ ${fps}</div></div>
     <div class="stat-box"><div class="stat-k">Gen Time</div><div class="stat-v">${genTime}</div></div>
@@ -510,7 +568,7 @@ function buildSidebar() {
     btn.innerHTML = `
       <span class="model-swatch" style="background:${m.color}"></span>
       <div class="model-meta">
-        <div class="model-name">${m.name} <span class="model-tag">${m.year}</span></div>
+        <div class="model-name">${m.name} <span class="audit-pill pass">...</span></div>
         <div class="model-sub">${m.short_arch}</div>
       </div>
     `;
@@ -573,14 +631,22 @@ document.getElementById('btnSpotlight').onclick = () => {
 function setVariant(v) {
   if (state.variant === v) return;
   state.variant = v;
-  document.getElementById('btnTuned').classList.toggle('active', v === 'tuned');
-  document.getElementById('btnRaw').classList.toggle('active', v === 'raw');
+  const bStrict = document.getElementById('btnStrict');
+  const bTuned = document.getElementById('btnTuned');
+  const bRaw = document.getElementById('btnRaw');
+  if (bStrict) bStrict.classList.toggle('active', v === 'strict');
+  if (bTuned) bTuned.classList.toggle('active', v === 'tuned');
+  if (bRaw) bRaw.classList.toggle('active', v === 'raw');
   if (state.activePromptId) {
     selectPrompt(state.activePromptId, { keepTime: true });
   }
 }
-document.getElementById('btnTuned').onclick = () => setVariant('tuned');
-document.getElementById('btnRaw').onclick = () => setVariant('raw');
+const _bS = document.getElementById('btnStrict');
+const _bT = document.getElementById('btnTuned');
+const _bR = document.getElementById('btnRaw');
+if (_bS) _bS.onclick = () => setVariant('strict');
+if (_bT) _bT.onclick = () => setVariant('tuned');
+if (_bR) _bR.onclick = () => setVariant('raw');
 
 const btnInPlace = document.getElementById('btnInPlace');
 btnInPlace.onclick = () => {

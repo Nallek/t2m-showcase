@@ -7,6 +7,16 @@
   },
   "models": [
     {
+      "id": "mardm",
+      "name": "MARDM",
+      "year": "CVPR 2025",
+      "color": "#f59e0b",
+      "short_arch": "Masked Autoregressive SiT",
+      "architecture": "Continuous AE + Masked Autoregressive Diffusion (SiT-XL)",
+      "text_encoder": "CLIP ViT-B/32",
+      "description": "Drops redundant HumanML3D features (263 -> 67 dims) and combines masked autoregression with continuous Flow/SiT diffusion heads and MARDM.edit inpainting."
+    },
+    {
       "id": "momask",
       "name": "MoMask",
       "year": "CVPR 2024",
@@ -25,16 +35,6 @@
       "architecture": "Transformer Diffusion Model (50 steps, x0-prediction)",
       "text_encoder": "DistilBERT",
       "description": "Classic lightweight human motion diffusion baseline predicting clean motion directly at each denoising step with classifier-free guidance."
-    },
-    {
-      "id": "mardm",
-      "name": "MARDM",
-      "year": "CVPR 2025",
-      "color": "#f59e0b",
-      "short_arch": "Masked Autoregressive SiT",
-      "architecture": "Continuous AE + Masked Autoregressive Diffusion (SiT-XL)",
-      "text_encoder": "CLIP ViT-B/32",
-      "description": "Drops redundant HumanML3D features (263 -> 67 dims) and combines masked autoregression with continuous Flow/SiT diffusion heads."
     },
     {
       "id": "motiongpt",
@@ -60,777 +60,2721 @@
   "prompts": [
     {
       "id": "walk",
-      "title": "Casual Walk & Look Around",
+      "title": "Casual Walk",
       "category": "Basic",
-      "prompt": "a person walks forward casually, then stops and looks around.",
-      "tuned_prompt": "a person walks forward steadily for several steps, stops with both feet planted, and turns their head and shoulders to look left and right.",
-      "unimate_prompt": "An object walks forward casually, then stops and looks around.",
-      "unimate_segments": [
-        "An object walks forward casually.",
-        "An object stops in place and looks left and right."
-      ],
-      "frames_20fps": 100
-    },
-    {
-      "id": "punch",
-      "title": "Boxing Punch Combo",
-      "category": "Combat",
-      "prompt": "a person stands in a fighting stance and throws a left and right boxing punch.",
-      "tuned_prompt": "a person stands in a fighting stance with both fists raised near their face, throws a fast left jab punch forward, then a powerful right cross punch.",
-      "unimate_prompt": "An object stands in a fighting stance and punches forward with its left and right arms.",
-      "unimate_segments": [
-        "An object stands in a fighting stance and punches forward with its left arm.",
-        "An object punches forward forcefully with its right arm."
-      ],
+      "prompt": "a person walks forward casually at a steady pace.",
+      "tuned_prompt": "a person walks forward steadily with relaxed swinging arms and even strides.",
+      "unimate_prompt": "An object walks forward casually at a steady pace.",
       "frames_20fps": 80
     },
     {
+      "id": "run",
+      "title": "Forward Jog",
+      "category": "Basic",
+      "prompt": "a person jogs forward steadily.",
+      "tuned_prompt": "a person jogs forward at a steady pace with bent elbows pumping naturally.",
+      "unimate_prompt": "An object jogs forward steadily.",
+      "frames_20fps": 72
+    },
+    {
+      "id": "punch",
+      "title": "Right Cross Punch",
+      "category": "Combat",
+      "prompt": "a person throws a right-hand boxing punch forward.",
+      "tuned_prompt": "a person stands in a balanced boxing stance with fists up and throws a fast, forceful straight punch forward with their right arm.",
+      "unimate_prompt": "An object punches forward forcefully with its right arm.",
+      "frames_20fps": 60
+    },
+    {
+      "id": "kick",
+      "title": "Front Martial Kick",
+      "category": "Combat",
+      "prompt": "a person throws a high front kick with their right leg.",
+      "tuned_prompt": "a person balances on their left leg and snaps a high front martial arts kick straight forward with their right leg.",
+      "unimate_prompt": "An object kicks forward with its right leg.",
+      "frames_20fps": 60
+    },
+    {
       "id": "jump",
-      "title": "Running Jump & Crouch",
+      "title": "Vertical Jump",
       "category": "Athletic",
-      "prompt": "a person runs forward, jumps high into the air, and lands in a crouch.",
-      "tuned_prompt": "a person runs forward quickly, leaps high into the air off both feet, and lands with bent knees in a low squat crouch.",
-      "unimate_prompt": "An object runs forward, jumps high into the air, and lands in a crouch.",
-      "unimate_segments": [
-        "An object runs forward and leaps high into the air.",
-        "An object lands on both feet into a low crouch."
-      ],
-      "frames_20fps": 96
+      "prompt": "a person jumps straight up into the air.",
+      "tuned_prompt": "a person bends their knees, swings their arms upward, and jumps straight up into the air off both feet before landing.",
+      "unimate_prompt": "An object jumps straight up into the air in place.",
+      "frames_20fps": 60
     },
     {
       "id": "sit",
-      "title": "Sit Down & Stand Up",
+      "title": "Sit Down",
       "category": "Everyday",
-      "prompt": "a person walks forward, sits down on a chair, and then stands back up.",
-      "tuned_prompt": "a person walks forward two steps, bends their knees to sit down on a chair, stays seated briefly, then pushes up to stand straight back up.",
-      "unimate_prompt": "An object walks forward, sits down, and then stands back up.",
-      "unimate_segments": [
-        "An object walks forward and sits down.",
-        "An object stands back up from sitting."
-      ],
-      "frames_20fps": 120
+      "prompt": "a person sits down onto a chair.",
+      "tuned_prompt": "a person bends both knees, lowers their hips backward, and sits down smoothly onto a chair.",
+      "unimate_prompt": "An object bends its knees and sits down.",
+      "frames_20fps": 72
+    },
+    {
+      "id": "wave",
+      "title": "Friendly Wave",
+      "category": "Everyday",
+      "prompt": "a person waves hello enthusiastically with their right hand.",
+      "tuned_prompt": "a person stands upright and raises their right arm high, waving their right hand side to side to greet someone.",
+      "unimate_prompt": "An object raises its right arm and waves side to side.",
+      "frames_20fps": 64
     },
     {
       "id": "dance",
-      "title": "Energetic Dance",
+      "title": "Rhythmic Dance",
       "category": "Expressive",
-      "prompt": "a person dances energetically with swinging arms and bouncing steps.",
-      "tuned_prompt": "a person dances energetically in place, stepping side to side with bouncing knees while swinging and raising both arms rhythmically.",
-      "unimate_prompt": "An object dances energetically with swinging arms and bouncing steps.",
-      "unimate_segments": [
-        "An object dances energetically with bouncing steps and swinging arms.",
-        "An object raises its arms and dances rhythmically in place."
-      ],
-      "frames_20fps": 100
+      "prompt": "a person dances rhythmically in place.",
+      "tuned_prompt": "a person dances energetically in place, bouncing to a beat with rhythmic stepping and swinging arms.",
+      "unimate_prompt": "An object dances rhythmically in place.",
+      "frames_20fps": 80
     },
     {
       "id": "zombie",
-      "title": "Zombie Stumble",
+      "title": "Zombie Shamble",
       "category": "Strange",
-      "prompt": "a person stumbles forward like a zombie with arms stretched out in front and a heavy limp.",
-      "tuned_prompt": "a person walks forward slowly and awkwardly with a hunched upper back, both arms held straight out in front at shoulder height, dragging one leg in a heavy limp.",
-      "unimate_prompt": "An object stumbles forward like a zombie with arms outstretched and a limp.",
-      "unimate_segments": [
-        "An object limps forward slowly with both arms stretched straight out in front.",
-        "An object stumbles forward awkwardly with a heavy limp and outstretched arms."
-      ],
-      "frames_20fps": 100
+      "prompt": "a person shambles forward slowly with arms outstretched like a zombie.",
+      "tuned_prompt": "a person walks forward slowly and awkwardly with a hunched upper back, dragging one leg in a heavy limp while holding both arms stretched straight out in front.",
+      "unimate_prompt": "An object limps forward slowly with both arms stretched straight out in front.",
+      "frames_20fps": 80
     },
     {
       "id": "sneak",
-      "title": "Crouched Tiptoe Sneak",
+      "title": "Crouched Sneak",
       "category": "Strange",
-      "prompt": "a person crouches low and sneaks forward cautiously on tiptoes while looking side to side.",
-      "tuned_prompt": "a person bends their knees deeply into a low crouch and takes slow, careful, quiet steps forward while keeping their torso low and looking left and right.",
-      "unimate_prompt": "An object crouches low and sneaks forward cautiously while looking side to side.",
-      "unimate_segments": [
-        "An object bends down low into a crouch and creeps forward cautiously.",
-        "An object sneaks forward slowly in a low crouch while looking side to side."
-      ],
-      "frames_20fps": 100
-    },
-    {
-      "id": "ritual",
-      "title": "Frantic Spin & Collapse",
-      "category": "Strange",
-      "prompt": "a person waves both arms wildly overhead, spins in a full circle, and drops to their knees.",
-      "tuned_prompt": "a person raises both arms high above their head waving them rapidly, turns around in a full 360 degree circle, then bends both legs and drops down onto their knees.",
-      "unimate_prompt": "An object waves both arms wildly overhead, spins in a circle, and drops to its knees.",
-      "unimate_segments": [
-        "An object waves both arms wildly overhead and spins around in a full circle.",
-        "An object drops down onto both knees."
-      ],
-      "frames_20fps": 100
+      "prompt": "a person creeps forward slowly in a low crouch.",
+      "tuned_prompt": "a person bends their knees deeply into a low crouch and takes slow, quiet, careful steps forward while staying low.",
+      "unimate_prompt": "An object crouches low and creeps forward cautiously.",
+      "frames_20fps": 80
     }
   ],
   "clips": {
-    "momask": {
+    "mardm": {
       "walk": {
-        "file": "momask/walk.json",
-        "num_frames": 100,
-        "fps": 20,
-        "gen_sec": 2.542,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "punch": {
-        "file": "momask/punch.json",
+        "file": "strict/mardm/walk.json",
         "num_frames": 80,
         "fps": 20,
-        "gen_sec": 0.426,
+        "gen_sec": 107.697,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.3699,
+          "after_skate": 0.3653,
+          "before_jitter": 0.01209,
+          "after_jitter": 0.00939,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "run": {
+        "file": "strict/mardm/run.json",
+        "num_frames": 72,
+        "fps": 20,
+        "gen_sec": 102.068,
+        "type": "humanml3d",
+        "tuning_note": "32 steps \u00b7 CFG 6.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.2725,
+          "after_skate": 0.2539,
+          "before_jitter": 0.01724,
+          "after_jitter": 0.01256,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 1.19,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "punch": {
+        "file": "strict/mardm/punch.json",
+        "num_frames": 60,
+        "fps": 20,
+        "gen_sec": 88.817,
+        "type": "humanml3d",
+        "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.2137,
+          "after_skate": 0.0944,
+          "before_jitter": 0.02034,
+          "after_jitter": 0.0085,
+          "raw_violations": 4,
+          "raw_max_clip_cm": 0.46,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "kick": {
+        "file": "strict/mardm/kick.json",
+        "num_frames": 60,
+        "fps": 20,
+        "gen_sec": 97.29,
+        "type": "humanml3d",
+        "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1947,
+          "after_skate": 0.0598,
+          "before_jitter": 0.02064,
+          "after_jitter": 0.00914,
+          "raw_violations": 8,
+          "raw_max_clip_cm": 0.0,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "jump": {
-        "file": "momask/jump.json",
-        "num_frames": 96,
+        "file": "strict/mardm/jump.json",
+        "num_frames": 60,
         "fps": 20,
-        "gen_sec": 0.486,
+        "gen_sec": 96.704,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "32 steps \u00b7 CFG 5.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0826,
+          "after_skate": 0.0126,
+          "before_jitter": 0.01945,
+          "after_jitter": 0.01111,
+          "raw_violations": 5,
+          "raw_max_clip_cm": 0.0,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "sit": {
-        "file": "momask/sit.json",
-        "num_frames": 120,
+        "file": "strict/mardm/sit.json",
+        "num_frames": 72,
         "fps": 20,
-        "gen_sec": 0.43,
+        "gen_sec": 103.759,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "32 steps \u00b7 CFG 5.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1474,
+          "after_skate": 0.0313,
+          "before_jitter": 0.01814,
+          "after_jitter": 0.00536,
+          "raw_violations": 6,
+          "raw_max_clip_cm": 0.42,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "wave": {
+        "file": "strict/mardm/wave.json",
+        "num_frames": 64,
+        "fps": 20,
+        "gen_sec": 118.45,
+        "type": "humanml3d",
+        "tuning_note": "32 steps \u00b7 CFG 6.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0568,
+          "after_skate": 0.0058,
+          "before_jitter": 0.00597,
+          "after_jitter": 0.00291,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "dance": {
-        "file": "momask/dance.json",
-        "num_frames": 100,
+        "file": "strict/mardm/dance.json",
+        "num_frames": 80,
         "fps": 20,
-        "gen_sec": 0.413,
+        "gen_sec": 101.567,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.2956,
+          "after_skate": 0.2162,
+          "before_jitter": 0.03049,
+          "after_jitter": 0.01808,
+          "raw_violations": 6,
+          "raw_max_clip_cm": 1.54,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "zombie": {
-        "file": "momask/zombie.json",
-        "num_frames": 100,
+        "file": "strict/mardm/zombie.json",
+        "num_frames": 80,
         "fps": 20,
-        "gen_sec": 0.386,
+        "gen_sec": 113.739,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1803,
+          "after_skate": 0.1503,
+          "before_jitter": 0.00902,
+          "after_jitter": 0.00504,
+          "raw_violations": 3,
+          "raw_max_clip_cm": 0.0,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "sneak": {
-        "file": "momask/sneak.json",
-        "num_frames": 100,
+        "file": "strict/mardm/sneak.json",
+        "num_frames": 80,
         "fps": 20,
-        "gen_sec": 0.414,
+        "gen_sec": 111.684,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "32 steps \u00b7 CFG 5.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.143,
+          "after_skate": 0.0784,
+          "before_jitter": 0.00888,
+          "after_jitter": 0.0044,
+          "raw_violations": 2,
+          "raw_max_clip_cm": 0.0,
+          "inpainted": false
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      }
+    },
+    "momask": {
+      "walk": {
+        "file": "strict/momask/walk.json",
+        "num_frames": 80,
+        "fps": 20,
+        "gen_sec": 4.233,
+        "type": "humanml3d",
+        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.5391,
+          "after_skate": 0.3931,
+          "before_jitter": 0.01314,
+          "after_jitter": 0.00917,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
-      "ritual": {
-        "file": "momask/ritual.json",
-        "num_frames": 100,
+      "run": {
+        "file": "strict/momask/run.json",
+        "num_frames": 72,
         "fps": 20,
-        "gen_sec": 0.381,
+        "gen_sec": 3.866,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1578,
+          "after_skate": 0.1651,
+          "before_jitter": 0.01474,
+          "after_jitter": 0.01049,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "punch": {
+        "file": "strict/momask/punch.json",
+        "num_frames": 60,
+        "fps": 20,
+        "gen_sec": 4.134,
+        "type": "humanml3d",
+        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1459,
+          "after_skate": 0.0696,
+          "before_jitter": 0.01403,
+          "after_jitter": 0.00602,
+          "raw_violations": 4,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "kick": {
+        "file": "strict/momask/kick.json",
+        "num_frames": 60,
+        "fps": 20,
+        "gen_sec": 3.091,
+        "type": "humanml3d",
+        "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.147,
+          "after_skate": 0.0402,
+          "before_jitter": 0.01399,
+          "after_jitter": 0.00571,
+          "raw_violations": 5,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "jump": {
+        "file": "strict/momask/jump.json",
+        "num_frames": 60,
+        "fps": 20,
+        "gen_sec": 4.335,
+        "type": "humanml3d",
+        "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0792,
+          "after_skate": 0.0138,
+          "before_jitter": 0.01649,
+          "after_jitter": 0.00945,
+          "raw_violations": 3,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "sit": {
+        "file": "strict/momask/sit.json",
+        "num_frames": 72,
+        "fps": 20,
+        "gen_sec": 1.992,
+        "type": "humanml3d",
+        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0871,
+          "after_skate": 0.0335,
+          "before_jitter": 0.00671,
+          "after_jitter": 0.00244,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "wave": {
+        "file": "strict/momask/wave.json",
+        "num_frames": 64,
+        "fps": 20,
+        "gen_sec": 1.601,
+        "type": "humanml3d",
+        "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0244,
+          "after_skate": 0.0022,
+          "before_jitter": 0.00305,
+          "after_jitter": 0.00108,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "dance": {
+        "file": "strict/momask/dance.json",
+        "num_frames": 80,
+        "fps": 20,
+        "gen_sec": 6.227,
+        "type": "humanml3d",
+        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1857,
+          "after_skate": 0.149,
+          "before_jitter": 0.019,
+          "after_jitter": 0.01107,
+          "raw_violations": 3,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "zombie": {
+        "file": "strict/momask/zombie.json",
+        "num_frames": 80,
+        "fps": 20,
+        "gen_sec": 3.72,
+        "type": "humanml3d",
+        "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0677,
+          "after_skate": 0.0574,
+          "before_jitter": 0.00847,
+          "after_jitter": 0.00534,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "sneak": {
+        "file": "strict/momask/sneak.json",
+        "num_frames": 80,
+        "fps": 20,
+        "gen_sec": 6.652,
+        "type": "humanml3d",
+        "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.2324,
+          "after_skate": 0.2112,
+          "before_jitter": 0.01446,
+          "after_jitter": 0.00856,
+          "raw_violations": 3,
+          "raw_max_clip_cm": 7.97
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       }
     },
     "mdm": {
       "walk": {
-        "file": "mdm/walk.json",
-        "num_frames": 100,
-        "fps": 20,
-        "gen_sec": 1.389,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "punch": {
-        "file": "mdm/punch.json",
+        "file": "strict/mdm/walk.json",
         "num_frames": 80,
         "fps": 20,
-        "gen_sec": 1.133,
+        "gen_sec": 3.14,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.4572,
+          "after_skate": 0.4132,
+          "before_jitter": 0.00928,
+          "after_jitter": 0.00678,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
-      "jump": {
-        "file": "mdm/jump.json",
-        "num_frames": 96,
+      "run": {
+        "file": "strict/mdm/run.json",
+        "num_frames": 72,
         "fps": 20,
-        "gen_sec": 1.116,
+        "gen_sec": 5.937,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "sit": {
-        "file": "mdm/sit.json",
-        "num_frames": 120,
-        "fps": 20,
-        "gen_sec": 1.125,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "dance": {
-        "file": "mdm/dance.json",
-        "num_frames": 100,
-        "fps": 20,
-        "gen_sec": 1.171,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "zombie": {
-        "file": "mdm/zombie.json",
-        "num_frames": 100,
-        "fps": 20,
-        "gen_sec": 1.172,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "sneak": {
-        "file": "mdm/sneak.json",
-        "num_frames": 100,
-        "fps": 20,
-        "gen_sec": 1.178,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "ritual": {
-        "file": "mdm/ritual.json",
-        "num_frames": 100,
-        "fps": 20,
-        "gen_sec": 1.192,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      }
-    },
-    "mardm": {
-      "walk": {
-        "file": "mardm/walk.json",
-        "num_frames": 100,
-        "fps": 20,
-        "gen_sec": 21.675,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 3.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.2894,
+          "after_skate": 0.2302,
+          "before_jitter": 0.00821,
+          "after_jitter": 0.00853,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "punch": {
-        "file": "mardm/punch.json",
-        "num_frames": 80,
+        "file": "strict/mdm/punch.json",
+        "num_frames": 60,
         "fps": 20,
-        "gen_sec": 15.86,
+        "gen_sec": 3.193,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.2508,
+          "after_skate": 0.0864,
+          "before_jitter": 0.00625,
+          "after_jitter": 0.00364,
+          "raw_violations": 2,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "kick": {
+        "file": "strict/mdm/kick.json",
+        "num_frames": 60,
+        "fps": 20,
+        "gen_sec": 3.986,
+        "type": "humanml3d",
+        "tuning_note": "CFG 3.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.2156,
+          "after_skate": 0.0424,
+          "before_jitter": 0.00833,
+          "after_jitter": 0.00515,
+          "raw_violations": 4,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "jump": {
-        "file": "mardm/jump.json",
-        "num_frames": 96,
+        "file": "strict/mdm/jump.json",
+        "num_frames": 60,
         "fps": 20,
-        "gen_sec": 17.683,
+        "gen_sec": 5.586,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1364,
+          "after_skate": 0.0228,
+          "before_jitter": 0.01261,
+          "after_jitter": 0.01547,
+          "raw_violations": 5,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": false,
+          "num_violations": 2,
+          "max_clip_cm": 0.0,
+          "summary": "FAIL (2 issues \u00b7 worst: waist axial twist 172\u00b0 > 90\u00b0 (13f))",
+          "violations": [
+            {
+              "rule": "NO_BROKEN_SPINE_OR_NECK",
+              "detail": "waist axial twist 172\u00b0 > 90\u00b0 (13f)",
+              "frame": 41,
+              "severity": 82.4,
+              "count": 13
+            },
+            {
+              "rule": "NO_BONE_STRETCHING",
+              "detail": "neck length changed 28% (3f)",
+              "frame": 20,
+              "severity": 28.2,
+              "count": 3
+            }
+          ]
+        }
       },
       "sit": {
-        "file": "mardm/sit.json",
-        "num_frames": 120,
+        "file": "strict/mdm/sit.json",
+        "num_frames": 72,
         "fps": 20,
-        "gen_sec": 19.691,
+        "gen_sec": 4.28,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 3.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.186,
+          "after_skate": 0.0216,
+          "before_jitter": 0.00124,
+          "after_jitter": 0.00189,
+          "raw_violations": 4,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": false,
+          "num_violations": 1,
+          "max_clip_cm": 0.0,
+          "summary": "FAIL (1 issues \u00b7 worst: waist axial twist 178\u00b0 > 90\u00b0 (48f))",
+          "violations": [
+            {
+              "rule": "NO_BROKEN_SPINE_OR_NECK",
+              "detail": "waist axial twist 178\u00b0 > 90\u00b0 (48f)",
+              "frame": 38,
+              "severity": 87.7,
+              "count": 48
+            }
+          ]
+        }
+      },
+      "wave": {
+        "file": "strict/mdm/wave.json",
+        "num_frames": 64,
+        "fps": 20,
+        "gen_sec": 2.899,
+        "type": "humanml3d",
+        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1052,
+          "after_skate": 0.0106,
+          "before_jitter": 0.00174,
+          "after_jitter": 0.00104,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "dance": {
-        "file": "mardm/dance.json",
-        "num_frames": 100,
+        "file": "strict/mdm/dance.json",
+        "num_frames": 80,
         "fps": 20,
-        "gen_sec": 18.36,
+        "gen_sec": 6.274,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.2534,
+          "after_skate": 0.1295,
+          "before_jitter": 0.03653,
+          "after_jitter": 0.02688,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "zombie": {
-        "file": "mardm/zombie.json",
-        "num_frames": 100,
+        "file": "strict/mdm/zombie.json",
+        "num_frames": 80,
         "fps": 20,
-        "gen_sec": 15.967,
+        "gen_sec": 5.753,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.4625,
+          "after_skate": 0.2581,
+          "before_jitter": 0.00689,
+          "after_jitter": 0.00783,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "sneak": {
-        "file": "mardm/sneak.json",
-        "num_frames": 100,
+        "file": "strict/mdm/sneak.json",
+        "num_frames": 80,
         "fps": 20,
-        "gen_sec": 19.421,
+        "gen_sec": 3.873,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "ritual": {
-        "file": "mardm/ritual.json",
-        "num_frames": 100,
-        "fps": 20,
-        "gen_sec": 17.16,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1641,
+          "after_skate": 0.0792,
+          "before_jitter": 0.00208,
+          "after_jitter": 0.00194,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       }
     },
     "motiongpt": {
       "walk": {
-        "file": "motiongpt/walk.json",
+        "file": "strict/motiongpt/walk.json",
         "num_frames": 196,
         "fps": 20,
-        "gen_sec": 1.82,
+        "gen_sec": 9.575,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.5966,
+          "after_skate": 0.5558,
+          "before_jitter": 0.01333,
+          "after_jitter": 0.00923,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "run": {
+        "file": "strict/motiongpt/run.json",
+        "num_frames": 40,
+        "fps": 20,
+        "gen_sec": 3.303,
+        "type": "humanml3d",
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.9521,
+          "after_skate": 0.9265,
+          "before_jitter": 0.03043,
+          "after_jitter": 0.01777,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "punch": {
-        "file": "motiongpt/punch.json",
-        "num_frames": 196,
-        "fps": 20,
-        "gen_sec": 1.323,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "jump": {
-        "file": "motiongpt/jump.json",
-        "num_frames": 80,
-        "fps": 20,
-        "gen_sec": 0.595,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "sit": {
-        "file": "motiongpt/sit.json",
-        "num_frames": 196,
-        "fps": 20,
-        "gen_sec": 1.285,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "dance": {
-        "file": "motiongpt/dance.json",
+        "file": "strict/motiongpt/punch.json",
         "num_frames": 192,
         "fps": 20,
-        "gen_sec": 1.302,
+        "gen_sec": 12.767,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.5102,
+          "after_skate": 0.4587,
+          "before_jitter": 0.01383,
+          "after_jitter": 0.00938,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "kick": {
+        "file": "strict/motiongpt/kick.json",
+        "num_frames": 156,
+        "fps": 20,
+        "gen_sec": 12.118,
+        "type": "humanml3d",
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0446,
+          "after_skate": 0.0039,
+          "before_jitter": 0.00432,
+          "after_jitter": 0.00098,
+          "raw_violations": 5,
+          "raw_max_clip_cm": 1.48
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "jump": {
+        "file": "strict/motiongpt/jump.json",
+        "num_frames": 65,
+        "fps": 20,
+        "gen_sec": 6.045,
+        "type": "humanml3d",
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0961,
+          "after_skate": 0.0378,
+          "before_jitter": 0.01302,
+          "after_jitter": 0.006,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.23
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "sit": {
+        "file": "strict/motiongpt/sit.json",
+        "num_frames": 64,
+        "fps": 20,
+        "gen_sec": 5.407,
+        "type": "humanml3d",
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0899,
+          "after_skate": 0.0091,
+          "before_jitter": 0.01108,
+          "after_jitter": 0.00193,
+          "raw_violations": 3,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "wave": {
+        "file": "strict/motiongpt/wave.json",
+        "num_frames": 56,
+        "fps": 20,
+        "gen_sec": 5.444,
+        "type": "humanml3d",
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0301,
+          "after_skate": 0.0029,
+          "before_jitter": 0.00393,
+          "after_jitter": 0.00184,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "dance": {
+        "file": "strict/motiongpt/dance.json",
+        "num_frames": 44,
+        "fps": 20,
+        "gen_sec": 9.045,
+        "type": "humanml3d",
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1409,
+          "after_skate": 0.0805,
+          "before_jitter": 0.00965,
+          "after_jitter": 0.0045,
+          "raw_violations": 0,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "zombie": {
-        "file": "motiongpt/zombie.json",
+        "file": "strict/motiongpt/zombie.json",
         "num_frames": 196,
         "fps": 20,
-        "gen_sec": 1.306,
+        "gen_sec": 8.519,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1751,
+          "after_skate": 0.1548,
+          "before_jitter": 0.0114,
+          "after_jitter": 0.00516,
+          "raw_violations": 2,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "sneak": {
-        "file": "motiongpt/sneak.json",
-        "num_frames": 196,
+        "file": "strict/motiongpt/sneak.json",
+        "num_frames": 176,
         "fps": 20,
-        "gen_sec": 1.281,
+        "gen_sec": 8.679,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "ritual": {
-        "file": "motiongpt/ritual.json",
-        "num_frames": 196,
-        "fps": 20,
-        "gen_sec": 1.286,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1657,
+          "after_skate": 0.1823,
+          "before_jitter": 0.01029,
+          "after_jitter": 0.00548,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.0
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       }
     },
     "unimate": {
       "walk": {
-        "file": "unimate/walk.json",
+        "file": "strict/unimate/walk.json",
         "num_frames": 60,
         "fps": 30,
-        "gen_sec": 20.22,
+        "gen_sec": 44.335,
+        "type": "native_world_deltas",
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
+        "metrics": {
+          "score": -1.5732,
+          "foot_skate": 0.403,
+          "jitter": 0.01244,
+          "bone_var": 0.0,
+          "active_ratio": 1.0,
+          "mean_speed": 0.0401
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "run": {
+        "file": "strict/unimate/run.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 44.335,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.7376,
+          "after_skate": 0.8115,
+          "before_jitter": 0.02313,
+          "after_jitter": 0.00973,
+          "raw_violations": 2,
+          "raw_max_clip_cm": 3.03
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "punch": {
-        "file": "unimate/punch.json",
+        "file": "strict/unimate/punch.json",
         "num_frames": 60,
         "fps": 30,
-        "gen_sec": 20.22,
+        "gen_sec": 44.335,
+        "type": "native_world_deltas",
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
+        "metrics": {
+          "score": -0.8638,
+          "foot_skate": 0.114,
+          "jitter": 0.02905,
+          "bone_var": 0.0,
+          "active_ratio": 1.0,
+          "mean_speed": 0.0179
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "kick": {
+        "file": "strict/unimate/kick.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 44.335,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 1.0854,
+          "after_skate": 1.0905,
+          "before_jitter": 0.04382,
+          "after_jitter": 0.01705,
+          "raw_violations": 8,
+          "raw_max_clip_cm": 2.55
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "jump": {
-        "file": "unimate/jump.json",
+        "file": "strict/unimate/jump.json",
         "num_frames": 60,
         "fps": 30,
-        "gen_sec": 20.22,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "gen_sec": 44.335,
+        "type": "native_world_deltas",
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
+        "metrics": {
+          "score": -4.8347,
+          "foot_skate": 1.2889,
+          "jitter": 0.0213,
+          "bone_var": 0.0,
+          "active_ratio": 1.0,
+          "mean_speed": 0.0293
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "sit": {
-        "file": "unimate/sit.json",
+        "file": "strict/unimate/sit.json",
         "num_frames": 60,
         "fps": 30,
-        "gen_sec": 20.22,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "gen_sec": 44.335,
+        "type": "native_world_deltas",
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
+        "metrics": {
+          "score": -0.284,
+          "foot_skate": 0.0291,
+          "jitter": 0.01109,
+          "bone_var": 0.0,
+          "active_ratio": 0.61,
+          "mean_speed": 0.0089
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
+      },
+      "wave": {
+        "file": "strict/unimate/wave.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 44.335,
+        "type": "native_world_deltas",
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
+        "metrics": {
+          "score": -2.4963,
+          "foot_skate": 0.0763,
+          "jitter": 0.01494,
+          "bone_var": 0.0,
+          "active_ratio": 0.763,
+          "mean_speed": 0.0069
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.7,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "dance": {
-        "file": "unimate/dance.json",
+        "file": "strict/unimate/dance.json",
         "num_frames": 60,
         "fps": 30,
-        "gen_sec": 20.22,
+        "gen_sec": 44.335,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.1954,
+          "after_skate": 0.0206,
+          "before_jitter": 0.02382,
+          "after_jitter": 0.00674,
+          "raw_violations": 2,
+          "raw_max_clip_cm": 4.28
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "zombie": {
-        "file": "unimate/zombie.json",
+        "file": "strict/unimate/zombie.json",
         "num_frames": 60,
         "fps": 30,
-        "gen_sec": 20.22,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "gen_sec": 44.335,
+        "type": "native_world_deltas",
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
+        "metrics": {
+          "score": -1.4216,
+          "foot_skate": 0.2817,
+          "jitter": 0.02513,
+          "bone_var": 0.0,
+          "active_ratio": 0.949,
+          "mean_speed": 0.0107
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       },
       "sneak": {
-        "file": "unimate/sneak.json",
+        "file": "strict/unimate/sneak.json",
         "num_frames": 60,
         "fps": 30,
-        "gen_sec": 20.22,
+        "gen_sec": 44.335,
         "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
-      },
-      "ritual": {
-        "file": "unimate/ritual.json",
-        "num_frames": 60,
-        "fps": 30,
-        "gen_sec": 20.22,
-        "type": "humanml3d",
-        "tuning_note": null,
-        "metrics": null
+        "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Strict Collision + ROM Gate",
+        "metrics": {
+          "before_skate": 0.0635,
+          "after_skate": 0.011,
+          "before_jitter": 0.01332,
+          "after_jitter": 0.00309,
+          "raw_violations": 1,
+          "raw_max_clip_cm": 0.67
+        },
+        "audit": {
+          "passed": true,
+          "num_violations": 0,
+          "max_clip_cm": 0.0,
+          "summary": "PASS (0 violations)",
+          "violations": []
+        }
       }
     }
   },
   "variants": {
     "raw": {
+      "mardm": {
+        "walk": {
+          "file": "mardm/walk.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 19.348,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 4,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (4 issues \u00b7 worst: head length changed 21% (2f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "head length changed 21% (2f)",
+                "frame": 79,
+                "severity": 20.9,
+                "count": 2
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 19% (2f)",
+                "frame": 78,
+                "severity": 19.1,
+                "count": 2
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_upper_arm length changed 14% (2f)",
+                "frame": 77,
+                "severity": 14.0,
+                "count": 2
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 14% (2f)",
+                "frame": 79,
+                "severity": 13.8,
+                "count": 2
+              }
+            ]
+          }
+        },
+        "run": {
+          "file": "mardm/run.json",
+          "num_frames": 72,
+          "fps": 20,
+          "gen_sec": 18.378,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 4,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (4 issues \u00b7 worst: R_forearm length changed 21% (1f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 21% (1f)",
+                "frame": 71,
+                "severity": 20.6,
+                "count": 1
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "head length changed 20% (2f)",
+                "frame": 71,
+                "severity": 19.9,
+                "count": 2
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 14% (5f)",
+                "frame": 4,
+                "severity": 13.7,
+                "count": 5
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "upper_spine bent 59\u00b0 > 55\u00b0 (4f)",
+                "frame": 71,
+                "severity": 4.3,
+                "count": 4
+              }
+            ]
+          }
+        },
+        "punch": {
+          "file": "mardm/punch.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 17.392,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 3,
+            "max_clip_cm": 0.93,
+            "summary": "FAIL (3 issues \u00b7 worst: R_forearm length changed 23% (8f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 23% (8f)",
+                "frame": 0,
+                "severity": 23.3,
+                "count": 8
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 21% (4f)",
+                "frame": 59,
+                "severity": 21.1,
+                "count": 4
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_upper_arm length changed 17% (2f)",
+                "frame": 7,
+                "severity": 17.5,
+                "count": 2
+              }
+            ]
+          }
+        },
+        "kick": {
+          "file": "mardm/kick.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 16.717,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 5,
+            "max_clip_cm": 4.53,
+            "summary": "FAIL (5 issues \u00b7 worst: R_shin length changed 31% (13f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_shin length changed 31% (13f)",
+                "frame": 33,
+                "severity": 31.4,
+                "count": 13
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "head length changed 22% (2f)",
+                "frame": 59,
+                "severity": 21.9,
+                "count": 2
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 18% (4f)",
+                "frame": 59,
+                "severity": 18.4,
+                "count": 4
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 13% (1f)",
+                "frame": 59,
+                "severity": 13.1,
+                "count": 1
+              }
+            ]
+          }
+        },
+        "jump": {
+          "file": "mardm/jump.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 17.399,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (2 issues \u00b7 worst: head length changed 19% (2f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "head length changed 19% (2f)",
+                "frame": 59,
+                "severity": 19.4,
+                "count": 2
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 13% (1f)",
+                "frame": 12,
+                "severity": 12.9,
+                "count": 1
+              }
+            ]
+          }
+        },
+        "sit": {
+          "file": "mardm/sit.json",
+          "num_frames": 72,
+          "fps": 20,
+          "gen_sec": 14.448,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 14,
+            "max_clip_cm": 6.7,
+            "summary": "FAIL (14 issues \u00b7 worst: head length changed 57% (42f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "head length changed 57% (42f)",
+                "frame": 42,
+                "severity": 57.2,
+                "count": 42
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 25% (5f)",
+                "frame": 40,
+                "severity": 24.8,
+                "count": 5
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "neck length changed 25% (4f)",
+                "frame": 44,
+                "severity": 24.6,
+                "count": 4
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_upper_arm length changed 23% (6f)",
+                "frame": 38,
+                "severity": 23.5,
+                "count": 6
+              }
+            ]
+          }
+        },
+        "wave": {
+          "file": "mardm/wave.json",
+          "num_frames": 64,
+          "fps": 20,
+          "gen_sec": 19.148,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 3,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (3 issues \u00b7 worst: head length changed 20% (2f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "head length changed 20% (2f)",
+                "frame": 63,
+                "severity": 20.3,
+                "count": 2
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 18% (4f)",
+                "frame": 22,
+                "severity": 17.9,
+                "count": 4
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 13% (2f)",
+                "frame": 61,
+                "severity": 12.6,
+                "count": 2
+              }
+            ]
+          }
+        },
+        "dance": {
+          "file": "mardm/dance.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 18.977,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 7,
+            "max_clip_cm": 5.31,
+            "summary": "FAIL (7 issues \u00b7 worst: L_forearm length changed 24% (7f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 24% (7f)",
+                "frame": 42,
+                "severity": 24.5,
+                "count": 7
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 20% (4f)",
+                "frame": 45,
+                "severity": 20.4,
+                "count": 4
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "head length changed 19% (4f)",
+                "frame": 59,
+                "severity": 19.0,
+                "count": 4
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_upper_arm length changed 13% (2f)",
+                "frame": 78,
+                "severity": 13.2,
+                "count": 2
+              }
+            ]
+          }
+        },
+        "zombie": {
+          "file": "mardm/zombie.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 17.432,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (2 issues \u00b7 worst: R_forearm length changed 26% (4f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 26% (4f)",
+                "frame": 79,
+                "severity": 26.4,
+                "count": 4
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 23% (1f)",
+                "frame": 79,
+                "severity": 23.0,
+                "count": 1
+              }
+            ]
+          }
+        },
+        "sneak": {
+          "file": "mardm/sneak.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 17.155,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 10,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (10 issues \u00b7 worst: L_shin length changed 34% (3f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_shin length changed 34% (3f)",
+                "frame": 79,
+                "severity": 33.6,
+                "count": 3
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine2 length changed 31% (2f)",
+                "frame": 79,
+                "severity": 30.5,
+                "count": 2
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_thigh length changed 22% (5f)",
+                "frame": 77,
+                "severity": 22.0,
+                "count": 5
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "neck length changed 20% (1f)",
+                "frame": 79,
+                "severity": 19.5,
+                "count": 1
+              }
+            ]
+          }
+        }
+      },
       "momask": {
         "walk": {
           "file": "momask/walk.json",
-          "num_frames": 100,
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 2.542,
+          "gen_sec": 2.326,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "run": {
+          "file": "momask/run.json",
+          "num_frames": 72,
+          "fps": 20,
+          "gen_sec": 0.507,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
         },
         "punch": {
           "file": "momask/punch.json",
-          "num_frames": 80,
+          "num_frames": 60,
           "fps": 20,
-          "gen_sec": 0.426,
+          "gen_sec": 1.019,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (2 issues \u00b7 worst: R_forearm length changed 23% (4f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 23% (4f)",
+                "frame": 11,
+                "severity": 23.1,
+                "count": 4
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_upper_arm length changed 12% (1f)",
+                "frame": 18,
+                "severity": 12.3,
+                "count": 1
+              }
+            ]
+          }
+        },
+        "kick": {
+          "file": "momask/kick.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 0.901,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 7,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (7 issues \u00b7 worst: R_shin length changed 35% (3f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_shin length changed 35% (3f)",
+                "frame": 15,
+                "severity": 34.5,
+                "count": 3
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 31% (6f)",
+                "frame": 10,
+                "severity": 31.0,
+                "count": 6
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_thigh length changed 24% (8f)",
+                "frame": 13,
+                "severity": 24.4,
+                "count": 8
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine3 length changed 18% (2f)",
+                "frame": 20,
+                "severity": 18.0,
+                "count": 2
+              }
+            ]
+          }
         },
         "jump": {
           "file": "momask/jump.json",
-          "num_frames": 96,
+          "num_frames": 60,
           "fps": 20,
-          "gen_sec": 0.486,
+          "gen_sec": 0.553,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (2 issues \u00b7 worst: R_forearm length changed 14% (1f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 14% (1f)",
+                "frame": 28,
+                "severity": 14.4,
+                "count": 1
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 12% (1f)",
+                "frame": 21,
+                "severity": 12.0,
+                "count": 1
+              }
+            ]
+          }
         },
         "sit": {
           "file": "momask/sit.json",
-          "num_frames": 120,
+          "num_frames": 72,
           "fps": 20,
-          "gen_sec": 0.43,
+          "gen_sec": 0.353,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 14,
+            "max_clip_cm": 11.94,
+            "summary": "FAIL (14 issues \u00b7 worst: L_thigh length changed 63% (24f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_thigh length changed 63% (24f)",
+                "frame": 39,
+                "severity": 63.0,
+                "count": 24
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_thigh length changed 61% (24f)",
+                "frame": 39,
+                "severity": 61.0,
+                "count": 24
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 50% (33f)",
+                "frame": 31,
+                "severity": 49.8,
+                "count": 33
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 45% (14f)",
+                "frame": 34,
+                "severity": 44.7,
+                "count": 14
+              }
+            ]
+          }
+        },
+        "wave": {
+          "file": "momask/wave.json",
+          "num_frames": 64,
+          "fps": 20,
+          "gen_sec": 0.342,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
         },
         "dance": {
           "file": "momask/dance.json",
-          "num_frames": 100,
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 0.413,
+          "gen_sec": 0.326,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 11,
+            "max_clip_cm": 5.54,
+            "summary": "FAIL (11 issues \u00b7 worst: R_forearm length changed 37% (22f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 37% (22f)",
+                "frame": 16,
+                "severity": 36.7,
+                "count": 22
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 33% (46f)",
+                "frame": 51,
+                "severity": 33.1,
+                "count": 46
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_shin length changed 24% (12f)",
+                "frame": 29,
+                "severity": 24.2,
+                "count": 12
+              },
+              {
+                "rule": "NO_HYPEREXTENDED_KNEE",
+                "detail": "L knee hyperextended backward 21\u00b0 (2f)",
+                "frame": 49,
+                "severity": 21.2,
+                "count": 2
+              }
+            ]
+          }
         },
         "zombie": {
           "file": "momask/zombie.json",
-          "num_frames": 100,
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 0.386,
+          "gen_sec": 0.339,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 3,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (3 issues \u00b7 worst: L_upper_arm length changed 21% (16f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_upper_arm length changed 21% (16f)",
+                "frame": 20,
+                "severity": 21.4,
+                "count": 16
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 20% (6f)",
+                "frame": 27,
+                "severity": 19.7,
+                "count": 6
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 16% (10f)",
+                "frame": 41,
+                "severity": 16.4,
+                "count": 10
+              }
+            ]
+          }
         },
         "sneak": {
           "file": "momask/sneak.json",
-          "num_frames": 100,
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 0.414,
+          "gen_sec": 0.334,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
-        },
-        "ritual": {
-          "file": "momask/ritual.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 0.381,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 5,
+            "max_clip_cm": 6.35,
+            "summary": "FAIL (5 issues \u00b7 worst: L_forearm clips L_thigh by 6.4cm (3f))",
+            "violations": [
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_forearm clips L_thigh by 6.4cm (3f)",
+                "frame": 17,
+                "severity": 6.35,
+                "count": 3
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_forearm clips L_shin by 4.2cm (1f)",
+                "frame": 18,
+                "severity": 4.21,
+                "count": 1
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_forearm clips R_thigh by 4.0cm (4f)",
+                "frame": 0,
+                "severity": 4.03,
+                "count": 4
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_upper_arm clips R_thigh by 4.0cm (4f)",
+                "frame": 0,
+                "severity": 3.96,
+                "count": 4
+              }
+            ]
+          }
         }
       },
       "mdm": {
         "walk": {
           "file": "mdm/walk.json",
-          "num_frames": 100,
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 1.389,
+          "gen_sec": 1.606,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (2 issues \u00b7 worst: spine1 length changed 31% (20f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine1 length changed 31% (20f)",
+                "frame": 27,
+                "severity": 31.0,
+                "count": 20
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "upper_spine bent 58\u00b0 > 55\u00b0 (62f)",
+                "frame": 44,
+                "severity": 2.9,
+                "count": 62
+              }
+            ]
+          }
+        },
+        "run": {
+          "file": "mdm/run.json",
+          "num_frames": 72,
+          "fps": 20,
+          "gen_sec": 1.392,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (1 issues \u00b7 worst: spine1 length changed 38% (22f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine1 length changed 38% (22f)",
+                "frame": 26,
+                "severity": 37.7,
+                "count": 22
+              }
+            ]
+          }
         },
         "punch": {
           "file": "mdm/punch.json",
-          "num_frames": 80,
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 1.265,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (2 issues \u00b7 worst: spine1 length changed 33% (39f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine1 length changed 33% (39f)",
+                "frame": 20,
+                "severity": 32.6,
+                "count": 39
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_upper_arm length changed 17% (1f)",
+                "frame": 17,
+                "severity": 16.8,
+                "count": 1
+              }
+            ]
+          }
+        },
+        "kick": {
+          "file": "mdm/kick.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 1.166,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 3,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (3 issues \u00b7 worst: spine1 length changed 43% (38f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine1 length changed 43% (38f)",
+                "frame": 17,
+                "severity": 42.5,
+                "count": 38
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_thigh length changed 19% (5f)",
+                "frame": 20,
+                "severity": 18.9,
+                "count": 5
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_upper_arm length changed 17% (6f)",
+                "frame": 24,
+                "severity": 16.8,
+                "count": 6
+              }
+            ]
+          }
+        },
+        "jump": {
+          "file": "mdm/jump.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 1.176,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 5,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (5 issues \u00b7 worst: spine1 length changed 182% (34f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine1 length changed 182% (34f)",
+                "frame": 31,
+                "severity": 182.3,
+                "count": 34
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "waist axial twist 160\u00b0 > 90\u00b0 (5f)",
+                "frame": 21,
+                "severity": 69.8,
+                "count": 5
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "pelvis_flex bent 171\u00b0 > 130\u00b0 (3f)",
+                "frame": 22,
+                "severity": 40.9,
+                "count": 3
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_upper_arm length changed 21% (11f)",
+                "frame": 27,
+                "severity": 20.6,
+                "count": 11
+              }
+            ]
+          }
+        },
+        "sit": {
+          "file": "mdm/sit.json",
+          "num_frames": 72,
+          "fps": 20,
+          "gen_sec": 1.128,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 7,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (7 issues \u00b7 worst: spine1 length changed 97% (41f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine1 length changed 97% (41f)",
+                "frame": 16,
+                "severity": 97.2,
+                "count": 41
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "waist axial twist 177\u00b0 > 90\u00b0 (56f)",
+                "frame": 29,
+                "severity": 87.4,
+                "count": 56
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "pelvis_flex bent 176\u00b0 > 130\u00b0 (51f)",
+                "frame": 33,
+                "severity": 45.6,
+                "count": 51
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine3 length changed 22% (13f)",
+                "frame": 17,
+                "severity": 22.4,
+                "count": 13
+              }
+            ]
+          }
+        },
+        "wave": {
+          "file": "mdm/wave.json",
+          "num_frames": 64,
           "fps": 20,
           "gen_sec": 1.133,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
-        },
-        "jump": {
-          "file": "mdm/jump.json",
-          "num_frames": 96,
-          "fps": 20,
-          "gen_sec": 1.116,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
-        },
-        "sit": {
-          "file": "mdm/sit.json",
-          "num_frames": 120,
-          "fps": 20,
-          "gen_sec": 1.125,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
         },
         "dance": {
           "file": "mdm/dance.json",
-          "num_frames": 100,
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 1.171,
+          "gen_sec": 1.142,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 3,
+            "max_clip_cm": 5.02,
+            "summary": "FAIL (3 issues \u00b7 worst: spine1 length changed 26% (9f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine1 length changed 26% (9f)",
+                "frame": 17,
+                "severity": 25.7,
+                "count": 9
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_forearm clips R_forearm by 5.0cm (7f)",
+                "frame": 16,
+                "severity": 5.02,
+                "count": 7
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_forearm clips torso_lower by 2.0cm (1f)",
+                "frame": 72,
+                "severity": 2.04,
+                "count": 1
+              }
+            ]
+          }
         },
         "zombie": {
           "file": "mdm/zombie.json",
-          "num_frames": 100,
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 1.172,
+          "gen_sec": 1.147,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (2 issues \u00b7 worst: spine1 length changed 14% (2f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine1 length changed 14% (2f)",
+                "frame": 6,
+                "severity": 13.7,
+                "count": 2
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "upper_spine bent 58\u00b0 > 55\u00b0 (80f)",
+                "frame": 3,
+                "severity": 3.3,
+                "count": 80
+              }
+            ]
+          }
         },
         "sneak": {
           "file": "mdm/sneak.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 1.178,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
-        },
-        "ritual": {
-          "file": "mdm/ritual.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 1.192,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
-        }
-      },
-      "mardm": {
-        "walk": {
-          "file": "mardm/walk.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 21.675,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
-        },
-        "punch": {
-          "file": "mardm/punch.json",
           "num_frames": 80,
           "fps": 20,
-          "gen_sec": 15.86,
+          "gen_sec": 1.127,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
-        },
-        "jump": {
-          "file": "mardm/jump.json",
-          "num_frames": 96,
-          "fps": 20,
-          "gen_sec": 17.683,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
-        },
-        "sit": {
-          "file": "mardm/sit.json",
-          "num_frames": 120,
-          "fps": 20,
-          "gen_sec": 19.691,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
-        },
-        "dance": {
-          "file": "mardm/dance.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 18.36,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
-        },
-        "zombie": {
-          "file": "mardm/zombie.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 15.967,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
-        },
-        "sneak": {
-          "file": "mardm/sneak.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 19.421,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
-        },
-        "ritual": {
-          "file": "mardm/ritual.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 17.16,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 3,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (3 issues \u00b7 worst: spine1 length changed 143% (41f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine1 length changed 143% (41f)",
+                "frame": 78,
+                "severity": 142.7,
+                "count": 41
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "waist axial twist 128\u00b0 > 90\u00b0 (23f)",
+                "frame": 31,
+                "severity": 37.8,
+                "count": 23
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "pelvis_flex bent 145\u00b0 > 130\u00b0 (5f)",
+                "frame": 31,
+                "severity": 14.5,
+                "count": 5
+              }
+            ]
+          }
         }
       },
       "motiongpt": {
         "walk": {
           "file": "motiongpt/walk.json",
-          "num_frames": 196,
+          "num_frames": 60,
           "fps": 20,
-          "gen_sec": 1.82,
+          "gen_sec": 1.025,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "run": {
+          "file": "motiongpt/run.json",
+          "num_frames": 196,
+          "fps": 20,
+          "gen_sec": 1.322,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 4,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (4 issues \u00b7 worst: R_forearm length changed 18% (12f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 18% (12f)",
+                "frame": 56,
+                "severity": 18.3,
+                "count": 12
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_shin length changed 18% (10f)",
+                "frame": 82,
+                "severity": 18.0,
+                "count": 10
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 16% (7f)",
+                "frame": 57,
+                "severity": 16.1,
+                "count": 7
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_shin length changed 12% (1f)",
+                "frame": 183,
+                "severity": 12.2,
+                "count": 1
+              }
+            ]
+          }
         },
         "punch": {
           "file": "motiongpt/punch.json",
           "num_frames": 196,
           "fps": 20,
-          "gen_sec": 1.323,
+          "gen_sec": 1.33,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 6,
+            "max_clip_cm": 0.22,
+            "summary": "FAIL (6 issues \u00b7 worst: L_upper_arm length changed 64% (36f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_upper_arm length changed 64% (36f)",
+                "frame": 146,
+                "severity": 64.5,
+                "count": 36
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 46% (68f)",
+                "frame": 83,
+                "severity": 45.8,
+                "count": 68
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_upper_arm length changed 34% (42f)",
+                "frame": 151,
+                "severity": 34.0,
+                "count": 42
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 28% (40f)",
+                "frame": 18,
+                "severity": 28.2,
+                "count": 40
+              }
+            ]
+          }
+        },
+        "kick": {
+          "file": "motiongpt/kick.json",
+          "num_frames": 88,
+          "fps": 20,
+          "gen_sec": 0.643,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 8,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (8 issues \u00b7 worst: R_shin length changed 36% (12f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_shin length changed 36% (12f)",
+                "frame": 36,
+                "severity": 35.8,
+                "count": 12
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_thigh length changed 29% (11f)",
+                "frame": 43,
+                "severity": 29.2,
+                "count": 11
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 21% (17f)",
+                "frame": 37,
+                "severity": 21.0,
+                "count": 17
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_upper_arm length changed 16% (7f)",
+                "frame": 46,
+                "severity": 15.9,
+                "count": 7
+              }
+            ]
+          }
         },
         "jump": {
           "file": "motiongpt/jump.json",
-          "num_frames": 80,
+          "num_frames": 52,
           "fps": 20,
-          "gen_sec": 0.595,
+          "gen_sec": 0.435,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
         },
         "sit": {
           "file": "motiongpt/sit.json",
-          "num_frames": 196,
+          "num_frames": 68,
           "fps": 20,
-          "gen_sec": 1.285,
+          "gen_sec": 0.607,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 7,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (7 issues \u00b7 worst: head length changed 21% (7f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "head length changed 21% (7f)",
+                "frame": 24,
+                "severity": 20.7,
+                "count": 7
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 20% (18f)",
+                "frame": 1,
+                "severity": 19.6,
+                "count": 18
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 18% (2f)",
+                "frame": 67,
+                "severity": 17.5,
+                "count": 2
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine3 length changed 16% (15f)",
+                "frame": 65,
+                "severity": 15.8,
+                "count": 15
+              }
+            ]
+          }
+        },
+        "wave": {
+          "file": "motiongpt/wave.json",
+          "num_frames": 76,
+          "fps": 20,
+          "gen_sec": 0.949,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (1 issues \u00b7 worst: R_forearm length changed 30% (14f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 30% (14f)",
+                "frame": 64,
+                "severity": 29.9,
+                "count": 14
+              }
+            ]
+          }
         },
         "dance": {
           "file": "motiongpt/dance.json",
           "num_frames": 192,
           "fps": 20,
-          "gen_sec": 1.302,
+          "gen_sec": 1.638,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 22,
+            "max_clip_cm": 10.9,
+            "summary": "FAIL (22 issues \u00b7 worst: R_forearm length changed 63% (78f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 63% (78f)",
+                "frame": 7,
+                "severity": 63.3,
+                "count": 78
+              },
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "waist axial twist 153\u00b0 > 90\u00b0 (1f)",
+                "frame": 8,
+                "severity": 63.0,
+                "count": 1
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 53% (72f)",
+                "frame": 6,
+                "severity": 53.4,
+                "count": 72
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_upper_arm length changed 52% (19f)",
+                "frame": 9,
+                "severity": 51.6,
+                "count": 19
+              }
+            ]
+          }
         },
         "zombie": {
           "file": "motiongpt/zombie.json",
-          "num_frames": 196,
+          "num_frames": 192,
           "fps": 20,
-          "gen_sec": 1.306,
+          "gen_sec": 2.009,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 6,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (6 issues \u00b7 worst: L_forearm length changed 28% (15f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_forearm length changed 28% (15f)",
+                "frame": 191,
+                "severity": 28.2,
+                "count": 15
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_upper_arm length changed 23% (26f)",
+                "frame": 1,
+                "severity": 22.5,
+                "count": 26
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "R_forearm length changed 20% (21f)",
+                "frame": 191,
+                "severity": 20.1,
+                "count": 21
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "L_upper_arm length changed 19% (50f)",
+                "frame": 55,
+                "severity": 18.6,
+                "count": 50
+              }
+            ]
+          }
         },
         "sneak": {
           "file": "motiongpt/sneak.json",
-          "num_frames": 196,
+          "num_frames": 140,
           "fps": 20,
-          "gen_sec": 1.281,
+          "gen_sec": 1.159,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
-        },
-        "ritual": {
-          "file": "motiongpt/ritual.json",
-          "num_frames": 196,
-          "fps": 20,
-          "gen_sec": 1.286,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (1 issues \u00b7 worst: spine3 length changed 15% (5f))",
+            "violations": [
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "spine3 length changed 15% (5f)",
+                "frame": 70,
+                "severity": 15.1,
+                "count": 5
+              }
+            ]
+          }
         }
       },
       "unimate": {
@@ -838,756 +2782,1430 @@
           "file": "unimate/walk.json",
           "num_frames": 60,
           "fps": 30,
-          "gen_sec": 20.22,
+          "gen_sec": 21.615,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "run": {
+          "file": "unimate/run.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 21.615,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 2.46,
+            "summary": "FAIL (1 issues \u00b7 worst: L_shin clips R_foot by 2.5cm (1f))",
+            "violations": [
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_shin clips R_foot by 2.5cm (1f)",
+                "frame": 11,
+                "severity": 2.46,
+                "count": 1
+              }
+            ]
+          }
         },
         "punch": {
           "file": "unimate/punch.json",
           "num_frames": 60,
           "fps": 30,
-          "gen_sec": 20.22,
+          "gen_sec": 21.615,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "kick": {
+          "file": "unimate/kick.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 21.615,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (1 issues \u00b7 worst: R shoulder hyperextended backward (3f))",
+            "violations": [
+              {
+                "rule": "NO_DISLOCATED_LIMB",
+                "detail": "R shoulder hyperextended backward (3f)",
+                "frame": 23,
+                "severity": 73.9,
+                "count": 3
+              }
+            ]
+          }
         },
         "jump": {
           "file": "unimate/jump.json",
           "num_frames": 60,
           "fps": 30,
-          "gen_sec": 20.22,
+          "gen_sec": 21.615,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (1 issues \u00b7 worst: body clips floor by 7.6cm (3f))",
+            "violations": [
+              {
+                "rule": "NO_FLOOR_CLIP_OR_TELEPORT",
+                "detail": "body clips floor by 7.6cm (3f)",
+                "frame": 53,
+                "severity": 7.6,
+                "count": 3
+              }
+            ]
+          }
         },
         "sit": {
           "file": "unimate/sit.json",
           "num_frames": 60,
           "fps": 30,
-          "gen_sec": 20.22,
+          "gen_sec": 21.615,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 1.46,
+            "summary": "FAIL (2 issues \u00b7 worst: R knee hyperextended backward 124\u00b0 (9f))",
+            "violations": [
+              {
+                "rule": "NO_HYPEREXTENDED_KNEE",
+                "detail": "R knee hyperextended backward 124\u00b0 (9f)",
+                "frame": 48,
+                "severity": 124.3,
+                "count": 9
+              },
+              {
+                "rule": "NO_HYPEREXTENDED_KNEE",
+                "detail": "L knee hyperextended backward 118\u00b0 (22f)",
+                "frame": 59,
+                "severity": 117.5,
+                "count": 22
+              }
+            ]
+          }
+        },
+        "wave": {
+          "file": "unimate/wave.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 21.615,
+          "type": "humanml3d",
+          "tuning_note": null,
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
         },
         "dance": {
           "file": "unimate/dance.json",
           "num_frames": 60,
           "fps": 30,
-          "gen_sec": 20.22,
+          "gen_sec": 21.615,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": false,
+            "num_violations": 4,
+            "max_clip_cm": 7.75,
+            "summary": "FAIL (4 issues \u00b7 worst: L_shin clips R_shin by 7.8cm (5f))",
+            "violations": [
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_shin clips R_shin by 7.8cm (5f)",
+                "frame": 37,
+                "severity": 7.75,
+                "count": 5
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_foot clips R_foot by 3.7cm (1f)",
+                "frame": 38,
+                "severity": 3.72,
+                "count": 1
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "L_shin clips R_foot by 3.1cm (1f)",
+                "frame": 38,
+                "severity": 3.1,
+                "count": 1
+              },
+              {
+                "rule": "NO_SELF_CLIPPING",
+                "detail": "R_forearm clips torso_upper by 1.5cm (1f)",
+                "frame": 56,
+                "severity": 1.53,
+                "count": 1
+              }
+            ]
+          }
         },
         "zombie": {
           "file": "unimate/zombie.json",
           "num_frames": 60,
           "fps": 30,
-          "gen_sec": 20.22,
+          "gen_sec": 21.615,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
         },
         "sneak": {
           "file": "unimate/sneak.json",
           "num_frames": 60,
           "fps": 30,
-          "gen_sec": 20.22,
+          "gen_sec": 21.615,
           "type": "humanml3d",
           "tuning_note": null,
-          "metrics": null
-        },
-        "ritual": {
-          "file": "unimate/ritual.json",
-          "num_frames": 60,
-          "fps": 30,
-          "gen_sec": 20.22,
-          "type": "humanml3d",
-          "tuning_note": null,
-          "metrics": null
+          "metrics": null,
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
         }
       }
     },
     "tuned": {
-      "momask": {
+      "mardm": {},
+      "momask": {},
+      "mdm": {},
+      "motiongpt": {},
+      "unimate": {}
+    },
+    "strict": {
+      "mardm": {
         "walk": {
-          "file": "tuned/momask/walk.json",
-          "num_frames": 100,
+          "file": "strict/mardm/walk.json",
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 2.616,
+          "gen_sec": 107.697,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1564,
-            "after_skate": 0.1408,
-            "before_jitter": 0.00899,
-            "after_jitter": 0.00481,
-            "score": -0.6208,
-            "best_seed_idx": 3,
-            "num_candidates": 6
+            "before_skate": 0.3699,
+            "after_skate": 0.3653,
+            "before_jitter": 0.01209,
+            "after_jitter": 0.00939,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "run": {
+          "file": "strict/mardm/run.json",
+          "num_frames": 72,
+          "fps": 20,
+          "gen_sec": 102.068,
+          "type": "humanml3d",
+          "tuning_note": "32 steps \u00b7 CFG 6.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.2725,
+            "after_skate": 0.2539,
+            "before_jitter": 0.01724,
+            "after_jitter": 0.01256,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 1.19,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "punch": {
-          "file": "tuned/momask/punch.json",
-          "num_frames": 80,
+          "file": "strict/mardm/punch.json",
+          "num_frames": 60,
           "fps": 20,
-          "gen_sec": 0.643,
+          "gen_sec": 88.817,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.0874,
-            "after_skate": 0.0124,
-            "before_jitter": 0.00846,
-            "after_jitter": 0.00219,
-            "score": -0.2943,
-            "best_seed_idx": 2,
-            "num_candidates": 6
+            "before_skate": 0.2137,
+            "after_skate": 0.0944,
+            "before_jitter": 0.02034,
+            "after_jitter": 0.0085,
+            "raw_violations": 4,
+            "raw_max_clip_cm": 0.46,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "kick": {
+          "file": "strict/mardm/kick.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 97.29,
+          "type": "humanml3d",
+          "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.1947,
+            "after_skate": 0.0598,
+            "before_jitter": 0.02064,
+            "after_jitter": 0.00914,
+            "raw_violations": 8,
+            "raw_max_clip_cm": 0.0,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "jump": {
-          "file": "tuned/momask/jump.json",
-          "num_frames": 96,
+          "file": "strict/mardm/jump.json",
+          "num_frames": 60,
           "fps": 20,
-          "gen_sec": 0.605,
+          "gen_sec": 96.704,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "tuning_note": "32 steps \u00b7 CFG 5.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.0945,
-            "after_skate": 0.0671,
-            "before_jitter": 0.0083,
-            "after_jitter": 0.00419,
-            "score": -0.4012,
-            "best_seed_idx": 5,
-            "num_candidates": 6
+            "before_skate": 0.0826,
+            "after_skate": 0.0126,
+            "before_jitter": 0.01945,
+            "after_jitter": 0.01111,
+            "raw_violations": 5,
+            "raw_max_clip_cm": 0.0,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "sit": {
-          "file": "tuned/momask/sit.json",
-          "num_frames": 120,
+          "file": "strict/mardm/sit.json",
+          "num_frames": 72,
           "fps": 20,
-          "gen_sec": 0.659,
+          "gen_sec": 103.759,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "tuning_note": "32 steps \u00b7 CFG 5.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.0782,
-            "after_skate": 0.0336,
-            "before_jitter": 0.00544,
-            "after_jitter": 0.00191,
-            "score": -0.2187,
-            "best_seed_idx": 2,
-            "num_candidates": 6
+            "before_skate": 0.1474,
+            "after_skate": 0.0313,
+            "before_jitter": 0.01814,
+            "after_jitter": 0.00536,
+            "raw_violations": 6,
+            "raw_max_clip_cm": 0.42,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "wave": {
+          "file": "strict/mardm/wave.json",
+          "num_frames": 64,
+          "fps": 20,
+          "gen_sec": 118.45,
+          "type": "humanml3d",
+          "tuning_note": "32 steps \u00b7 CFG 6.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.0568,
+            "after_skate": 0.0058,
+            "before_jitter": 0.00597,
+            "after_jitter": 0.00291,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "dance": {
-          "file": "tuned/momask/dance.json",
-          "num_frames": 100,
+          "file": "strict/mardm/dance.json",
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 0.513,
+          "gen_sec": 101.567,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1983,
-            "after_skate": 0.1118,
-            "before_jitter": 0.01697,
-            "after_jitter": 0.00757,
-            "score": -0.7571,
-            "best_seed_idx": 5,
-            "num_candidates": 6
+            "before_skate": 0.2956,
+            "after_skate": 0.2162,
+            "before_jitter": 0.03049,
+            "after_jitter": 0.01808,
+            "raw_violations": 6,
+            "raw_max_clip_cm": 1.54,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "zombie": {
-          "file": "tuned/momask/zombie.json",
-          "num_frames": 100,
+          "file": "strict/mardm/zombie.json",
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 0.537,
+          "gen_sec": 113.739,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "tuning_note": "32 steps \u00b7 CFG 4.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.0664,
-            "after_skate": 0.0825,
-            "before_jitter": 0.01033,
-            "after_jitter": 0.0065,
-            "score": -0.4987,
-            "best_seed_idx": 2,
-            "num_candidates": 6
+            "before_skate": 0.1803,
+            "after_skate": 0.1503,
+            "before_jitter": 0.00902,
+            "after_jitter": 0.00504,
+            "raw_violations": 3,
+            "raw_max_clip_cm": 0.0,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "sneak": {
-          "file": "tuned/momask/sneak.json",
-          "num_frames": 100,
+          "file": "strict/mardm/sneak.json",
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 0.573,
+          "gen_sec": 111.684,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "tuning_note": "32 steps \u00b7 CFG 5.5 \u00b7 Best-of-6 \u00b7 Reorder \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1113,
-            "after_skate": 0.0895,
-            "before_jitter": 0.01366,
-            "after_jitter": 0.0066,
-            "score": -0.6931,
-            "best_seed_idx": 2,
-            "num_candidates": 6
+            "before_skate": 0.143,
+            "after_skate": 0.0784,
+            "before_jitter": 0.00888,
+            "after_jitter": 0.0044,
+            "raw_violations": 2,
+            "raw_max_clip_cm": 0.0,
+            "inpainted": false
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        }
+      },
+      "momask": {
+        "walk": {
+          "file": "strict/momask/walk.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 4.233,
+          "type": "humanml3d",
+          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.5391,
+            "after_skate": 0.3931,
+            "before_jitter": 0.01314,
+            "after_jitter": 0.00917,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
-        "ritual": {
-          "file": "tuned/momask/ritual.json",
-          "num_frames": 100,
+        "run": {
+          "file": "strict/momask/run.json",
+          "num_frames": 72,
           "fps": 20,
-          "gen_sec": 0.555,
+          "gen_sec": 3.866,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-6 + Foot-IK",
+          "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1111,
-            "after_skate": 0.0361,
-            "before_jitter": 0.01471,
-            "after_jitter": 0.00708,
-            "score": -0.8994,
-            "best_seed_idx": 0,
-            "num_candidates": 6
+            "before_skate": 0.1578,
+            "after_skate": 0.1651,
+            "before_jitter": 0.01474,
+            "after_jitter": 0.01049,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "punch": {
+          "file": "strict/momask/punch.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 4.134,
+          "type": "humanml3d",
+          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.1459,
+            "after_skate": 0.0696,
+            "before_jitter": 0.01403,
+            "after_jitter": 0.00602,
+            "raw_violations": 4,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "kick": {
+          "file": "strict/momask/kick.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 3.091,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.147,
+            "after_skate": 0.0402,
+            "before_jitter": 0.01399,
+            "after_jitter": 0.00571,
+            "raw_violations": 5,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "jump": {
+          "file": "strict/momask/jump.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 4.335,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.0792,
+            "after_skate": 0.0138,
+            "before_jitter": 0.01649,
+            "after_jitter": 0.00945,
+            "raw_violations": 3,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "sit": {
+          "file": "strict/momask/sit.json",
+          "num_frames": 72,
+          "fps": 20,
+          "gen_sec": 1.992,
+          "type": "humanml3d",
+          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.0871,
+            "after_skate": 0.0335,
+            "before_jitter": 0.00671,
+            "after_jitter": 0.00244,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "wave": {
+          "file": "strict/momask/wave.json",
+          "num_frames": 64,
+          "fps": 20,
+          "gen_sec": 1.601,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.0244,
+            "after_skate": 0.0022,
+            "before_jitter": 0.00305,
+            "after_jitter": 0.00108,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "dance": {
+          "file": "strict/momask/dance.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 6.227,
+          "type": "humanml3d",
+          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.1857,
+            "after_skate": 0.149,
+            "before_jitter": 0.019,
+            "after_jitter": 0.01107,
+            "raw_violations": 3,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "zombie": {
+          "file": "strict/momask/zombie.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 3.72,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.0677,
+            "after_skate": 0.0574,
+            "before_jitter": 0.00847,
+            "after_jitter": 0.00534,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "sneak": {
+          "file": "strict/momask/sneak.json",
+          "num_frames": 80,
+          "fps": 20,
+          "gen_sec": 6.652,
+          "type": "humanml3d",
+          "tuning_note": "CFG 4.5 \u00b7 Best-of-12 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.2324,
+            "after_skate": 0.2112,
+            "before_jitter": 0.01446,
+            "after_jitter": 0.00856,
+            "raw_violations": 3,
+            "raw_max_clip_cm": 7.97
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         }
       },
       "mdm": {
         "walk": {
-          "file": "tuned/mdm/walk.json",
-          "num_frames": 100,
+          "file": "strict/mdm/walk.json",
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 2.474,
+          "gen_sec": 3.14,
           "type": "humanml3d",
-          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.2343,
-            "after_skate": 0.1311,
-            "before_jitter": 0.00314,
-            "after_jitter": 0.00414,
-            "score": -0.5475,
-            "best_seed_idx": 2,
-            "num_candidates": 4
+            "before_skate": 0.4572,
+            "after_skate": 0.4132,
+            "before_jitter": 0.00928,
+            "after_jitter": 0.00678,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "run": {
+          "file": "strict/mdm/run.json",
+          "num_frames": 72,
+          "fps": 20,
+          "gen_sec": 5.937,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.2894,
+            "after_skate": 0.2302,
+            "before_jitter": 0.00821,
+            "after_jitter": 0.00853,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "punch": {
-          "file": "tuned/mdm/punch.json",
-          "num_frames": 80,
+          "file": "strict/mdm/punch.json",
+          "num_frames": 60,
           "fps": 20,
-          "gen_sec": 1.641,
+          "gen_sec": 3.193,
           "type": "humanml3d",
-          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.0849,
-            "after_skate": 0.0277,
-            "before_jitter": 0.00358,
-            "after_jitter": 0.00234,
-            "score": -0.4577,
-            "best_seed_idx": 1,
-            "num_candidates": 4
+            "before_skate": 0.2508,
+            "after_skate": 0.0864,
+            "before_jitter": 0.00625,
+            "after_jitter": 0.00364,
+            "raw_violations": 2,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "kick": {
+          "file": "strict/mdm/kick.json",
+          "num_frames": 60,
+          "fps": 20,
+          "gen_sec": 3.986,
+          "type": "humanml3d",
+          "tuning_note": "CFG 3.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.2156,
+            "after_skate": 0.0424,
+            "before_jitter": 0.00833,
+            "after_jitter": 0.00515,
+            "raw_violations": 4,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "jump": {
-          "file": "tuned/mdm/jump.json",
-          "num_frames": 96,
+          "file": "strict/mdm/jump.json",
+          "num_frames": 60,
           "fps": 20,
-          "gen_sec": 1.738,
+          "gen_sec": 5.586,
           "type": "humanml3d",
-          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.2456,
-            "after_skate": 0.1857,
-            "before_jitter": 0.01761,
-            "after_jitter": 0.0113,
-            "score": -0.9959,
-            "best_seed_idx": 0,
-            "num_candidates": 4
+            "before_skate": 0.1364,
+            "after_skate": 0.0228,
+            "before_jitter": 0.01261,
+            "after_jitter": 0.01547,
+            "raw_violations": 5,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": false,
+            "num_violations": 2,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (2 issues \u00b7 worst: waist axial twist 172\u00b0 > 90\u00b0 (13f))",
+            "violations": [
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "waist axial twist 172\u00b0 > 90\u00b0 (13f)",
+                "frame": 41,
+                "severity": 82.4,
+                "count": 13
+              },
+              {
+                "rule": "NO_BONE_STRETCHING",
+                "detail": "neck length changed 28% (3f)",
+                "frame": 20,
+                "severity": 28.2,
+                "count": 3
+              }
+            ]
           }
         },
         "sit": {
-          "file": "tuned/mdm/sit.json",
-          "num_frames": 120,
+          "file": "strict/mdm/sit.json",
+          "num_frames": 72,
           "fps": 20,
-          "gen_sec": 1.613,
+          "gen_sec": 4.28,
           "type": "humanml3d",
-          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
+          "tuning_note": "CFG 3.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.195,
-            "after_skate": 0.0825,
-            "before_jitter": 0.002,
-            "after_jitter": 0.00234,
-            "score": -0.3627,
-            "best_seed_idx": 3,
-            "num_candidates": 4
+            "before_skate": 0.186,
+            "after_skate": 0.0216,
+            "before_jitter": 0.00124,
+            "after_jitter": 0.00189,
+            "raw_violations": 4,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": false,
+            "num_violations": 1,
+            "max_clip_cm": 0.0,
+            "summary": "FAIL (1 issues \u00b7 worst: waist axial twist 178\u00b0 > 90\u00b0 (48f))",
+            "violations": [
+              {
+                "rule": "NO_BROKEN_SPINE_OR_NECK",
+                "detail": "waist axial twist 178\u00b0 > 90\u00b0 (48f)",
+                "frame": 38,
+                "severity": 87.7,
+                "count": 48
+              }
+            ]
+          }
+        },
+        "wave": {
+          "file": "strict/mdm/wave.json",
+          "num_frames": 64,
+          "fps": 20,
+          "gen_sec": 2.899,
+          "type": "humanml3d",
+          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.1052,
+            "after_skate": 0.0106,
+            "before_jitter": 0.00174,
+            "after_jitter": 0.00104,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "dance": {
-          "file": "tuned/mdm/dance.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 1.624,
-          "type": "humanml3d",
-          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
-          "metrics": {
-            "before_skate": 0.1811,
-            "after_skate": 0.1201,
-            "before_jitter": 0.02615,
-            "after_jitter": 0.01903,
-            "score": -0.8758,
-            "best_seed_idx": 0,
-            "num_candidates": 4
-          }
-        },
-        "zombie": {
-          "file": "tuned/mdm/zombie.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 1.55,
-          "type": "humanml3d",
-          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
-          "metrics": {
-            "before_skate": 0.1719,
-            "after_skate": 0.0999,
-            "before_jitter": 0.00304,
-            "after_jitter": 0.00325,
-            "score": -0.4646,
-            "best_seed_idx": 0,
-            "num_candidates": 4
-          }
-        },
-        "sneak": {
-          "file": "tuned/mdm/sneak.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 1.56,
-          "type": "humanml3d",
-          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
-          "metrics": {
-            "before_skate": 0.2126,
-            "after_skate": 0.1243,
-            "before_jitter": 0.0028,
-            "after_jitter": 0.00271,
-            "score": -0.522,
-            "best_seed_idx": 2,
-            "num_candidates": 4
-          }
-        },
-        "ritual": {
-          "file": "tuned/mdm/ritual.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 1.633,
-          "type": "humanml3d",
-          "tuning_note": "CFG 3.5 \u00b7 Best-of-4 + Foot-IK",
-          "metrics": {
-            "before_skate": 0.1112,
-            "after_skate": 0.0107,
-            "before_jitter": 0.00381,
-            "after_jitter": 0.00242,
-            "score": -0.1731,
-            "best_seed_idx": 0,
-            "num_candidates": 4
-          }
-        }
-      },
-      "mardm": {
-        "walk": {
-          "file": "tuned/mardm/walk.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 32.157,
-          "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
-          "metrics": {
-            "before_skate": 0.1309,
-            "after_skate": 0.112,
-            "before_jitter": 0.00433,
-            "after_jitter": 0.00397,
-            "score": -0.4875,
-            "best_seed_idx": 0,
-            "num_candidates": 2
-          }
-        },
-        "punch": {
-          "file": "tuned/mardm/punch.json",
+          "file": "strict/mdm/dance.json",
           "num_frames": 80,
           "fps": 20,
-          "gen_sec": 25.554,
+          "gen_sec": 6.274,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.2204,
-            "after_skate": 0.069,
-            "before_jitter": 0.02116,
-            "after_jitter": 0.00807,
-            "score": -0.5264,
-            "best_seed_idx": 1,
-            "num_candidates": 2
-          }
-        },
-        "jump": {
-          "file": "tuned/mardm/jump.json",
-          "num_frames": 96,
-          "fps": 20,
-          "gen_sec": 26.324,
-          "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
-          "metrics": {
-            "before_skate": 0.1188,
-            "after_skate": 0.0258,
-            "before_jitter": 0.01661,
-            "after_jitter": 0.00865,
-            "score": -0.3822,
-            "best_seed_idx": 0,
-            "num_candidates": 2
-          }
-        },
-        "sit": {
-          "file": "tuned/mardm/sit.json",
-          "num_frames": 120,
-          "fps": 20,
-          "gen_sec": 31.826,
-          "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
-          "metrics": {
-            "before_skate": 0.1396,
-            "after_skate": 0.0678,
-            "before_jitter": 0.0104,
-            "after_jitter": 0.00347,
-            "score": -0.4292,
-            "best_seed_idx": 0,
-            "num_candidates": 2
-          }
-        },
-        "dance": {
-          "file": "tuned/mardm/dance.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 22.203,
-          "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
-          "metrics": {
-            "before_skate": 0.3336,
-            "after_skate": 0.2413,
-            "before_jitter": 0.03095,
-            "after_jitter": 0.01863,
-            "score": -1.483,
-            "best_seed_idx": 0,
-            "num_candidates": 2
+            "before_skate": 0.2534,
+            "after_skate": 0.1295,
+            "before_jitter": 0.03653,
+            "after_jitter": 0.02688,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "zombie": {
-          "file": "tuned/mardm/zombie.json",
-          "num_frames": 100,
+          "file": "strict/mdm/zombie.json",
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 27.213,
+          "gen_sec": 5.753,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1839,
-            "after_skate": 0.1864,
-            "before_jitter": 0.00904,
-            "after_jitter": 0.00653,
-            "score": -0.8261,
-            "best_seed_idx": 1,
-            "num_candidates": 2
+            "before_skate": 0.4625,
+            "after_skate": 0.2581,
+            "before_jitter": 0.00689,
+            "after_jitter": 0.00783,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "sneak": {
-          "file": "tuned/mardm/sneak.json",
-          "num_frames": 100,
+          "file": "strict/mdm/sneak.json",
+          "num_frames": 80,
           "fps": 20,
-          "gen_sec": 27.303,
+          "gen_sec": 3.873,
           "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
+          "tuning_note": "CFG 4.0 \u00b7 Best-of-8 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1058,
-            "after_skate": 0.0219,
-            "before_jitter": 0.00996,
-            "after_jitter": 0.00292,
-            "score": -0.1843,
-            "best_seed_idx": 1,
-            "num_candidates": 2
-          }
-        },
-        "ritual": {
-          "file": "tuned/mardm/ritual.json",
-          "num_frames": 100,
-          "fps": 20,
-          "gen_sec": 25.491,
-          "type": "humanml3d",
-          "tuning_note": "CFG 5.5 \u00b7 24 steps \u00b7 Best-of-2 + Foot-IK",
-          "metrics": {
-            "before_skate": 0.1689,
-            "after_skate": 0.0373,
-            "before_jitter": 0.02518,
-            "after_jitter": 0.01164,
-            "score": -0.5874,
-            "best_seed_idx": 0,
-            "num_candidates": 2
+            "before_skate": 0.1641,
+            "after_skate": 0.0792,
+            "before_jitter": 0.00208,
+            "after_jitter": 0.00194,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         }
       },
       "motiongpt": {
         "walk": {
-          "file": "tuned/motiongpt/walk.json",
+          "file": "strict/motiongpt/walk.json",
           "num_frames": 196,
           "fps": 20,
-          "gen_sec": 8.701,
+          "gen_sec": 9.575,
           "type": "humanml3d",
-          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1044,
-            "after_skate": 0.0654,
-            "before_jitter": 0.00586,
-            "after_jitter": 0.00235,
-            "score": -0.7501,
-            "best_seed_idx": 1,
-            "num_candidates": 4
+            "before_skate": 0.5966,
+            "after_skate": 0.5558,
+            "before_jitter": 0.01333,
+            "after_jitter": 0.00923,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "run": {
+          "file": "strict/motiongpt/run.json",
+          "num_frames": 40,
+          "fps": 20,
+          "gen_sec": 3.303,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.9521,
+            "after_skate": 0.9265,
+            "before_jitter": 0.03043,
+            "after_jitter": 0.01777,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "punch": {
-          "file": "tuned/motiongpt/punch.json",
-          "num_frames": 108,
+          "file": "strict/motiongpt/punch.json",
+          "num_frames": 192,
           "fps": 20,
-          "gen_sec": 3.038,
+          "gen_sec": 12.767,
           "type": "humanml3d",
-          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.0509,
-            "after_skate": 0.0045,
-            "before_jitter": 0.00876,
-            "after_jitter": 0.00295,
-            "score": -0.2519,
-            "best_seed_idx": 0,
-            "num_candidates": 4
+            "before_skate": 0.5102,
+            "after_skate": 0.4587,
+            "before_jitter": 0.01383,
+            "after_jitter": 0.00938,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "kick": {
+          "file": "strict/motiongpt/kick.json",
+          "num_frames": 156,
+          "fps": 20,
+          "gen_sec": 12.118,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.0446,
+            "after_skate": 0.0039,
+            "before_jitter": 0.00432,
+            "after_jitter": 0.00098,
+            "raw_violations": 5,
+            "raw_max_clip_cm": 1.48
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "jump": {
-          "file": "tuned/motiongpt/jump.json",
-          "num_frames": 44,
+          "file": "strict/motiongpt/jump.json",
+          "num_frames": 65,
           "fps": 20,
-          "gen_sec": 1.902,
+          "gen_sec": 6.045,
           "type": "humanml3d",
-          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.2955,
-            "after_skate": 0.3284,
-            "before_jitter": 0.00947,
-            "after_jitter": 0.0064,
-            "score": -1.2851,
-            "best_seed_idx": 3,
-            "num_candidates": 4
+            "before_skate": 0.0961,
+            "after_skate": 0.0378,
+            "before_jitter": 0.01302,
+            "after_jitter": 0.006,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.23
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "sit": {
-          "file": "tuned/motiongpt/sit.json",
-          "num_frames": 196,
+          "file": "strict/motiongpt/sit.json",
+          "num_frames": 64,
           "fps": 20,
-          "gen_sec": 6.133,
+          "gen_sec": 5.407,
           "type": "humanml3d",
-          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1466,
-            "after_skate": 0.1119,
-            "before_jitter": 0.01034,
-            "after_jitter": 0.00473,
-            "score": -0.6238,
-            "best_seed_idx": 2,
-            "num_candidates": 4
+            "before_skate": 0.0899,
+            "after_skate": 0.0091,
+            "before_jitter": 0.01108,
+            "after_jitter": 0.00193,
+            "raw_violations": 3,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "wave": {
+          "file": "strict/motiongpt/wave.json",
+          "num_frames": 56,
+          "fps": 20,
+          "gen_sec": 5.444,
+          "type": "humanml3d",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.0301,
+            "after_skate": 0.0029,
+            "before_jitter": 0.00393,
+            "after_jitter": 0.00184,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "dance": {
-          "file": "tuned/motiongpt/dance.json",
-          "num_frames": 192,
+          "file": "strict/motiongpt/dance.json",
+          "num_frames": 44,
           "fps": 20,
-          "gen_sec": 5.073,
+          "gen_sec": 9.045,
           "type": "humanml3d",
-          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1028,
-            "after_skate": 0.0278,
-            "before_jitter": 0.02078,
-            "after_jitter": 0.01396,
-            "score": -0.5645,
-            "best_seed_idx": 2,
-            "num_candidates": 4
+            "before_skate": 0.1409,
+            "after_skate": 0.0805,
+            "before_jitter": 0.00965,
+            "after_jitter": 0.0045,
+            "raw_violations": 0,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "zombie": {
-          "file": "tuned/motiongpt/zombie.json",
-          "num_frames": 192,
+          "file": "strict/motiongpt/zombie.json",
+          "num_frames": 196,
           "fps": 20,
-          "gen_sec": 5.995,
+          "gen_sec": 8.519,
           "type": "humanml3d",
-          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1629,
-            "after_skate": 0.0928,
-            "before_jitter": 0.0099,
-            "after_jitter": 0.00311,
-            "score": -0.5295,
-            "best_seed_idx": 0,
-            "num_candidates": 4
+            "before_skate": 0.1751,
+            "after_skate": 0.1548,
+            "before_jitter": 0.0114,
+            "after_jitter": 0.00516,
+            "raw_violations": 2,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "sneak": {
-          "file": "tuned/motiongpt/sneak.json",
-          "num_frames": 196,
+          "file": "strict/motiongpt/sneak.json",
+          "num_frames": 176,
           "fps": 20,
-          "gen_sec": 6.288,
+          "gen_sec": 8.679,
           "type": "humanml3d",
-          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
+          "tuning_note": "Best-of-6 \u00b7 Auto-Trim \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "before_skate": 0.1484,
-            "after_skate": 0.1327,
-            "before_jitter": 0.00932,
-            "after_jitter": 0.00373,
-            "score": -0.6607,
-            "best_seed_idx": 1,
-            "num_candidates": 4
-          }
-        },
-        "ritual": {
-          "file": "tuned/motiongpt/ritual.json",
-          "num_frames": 196,
-          "fps": 20,
-          "gen_sec": 6.113,
-          "type": "humanml3d",
-          "tuning_note": "Best-of-4 \u00b7 Auto-Trim + Foot-IK",
-          "metrics": {
-            "before_skate": 0.0907,
-            "after_skate": 0.0086,
-            "before_jitter": 0.01444,
-            "after_jitter": 0.00531,
-            "score": -0.2852,
-            "best_seed_idx": 3,
-            "num_candidates": 4
+            "before_skate": 0.1657,
+            "after_skate": 0.1823,
+            "before_jitter": 0.01029,
+            "after_jitter": 0.00548,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.0
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         }
       },
       "unimate": {
         "walk": {
-          "file": "tuned/unimate/walk.json",
-          "num_frames": 110,
+          "file": "strict/unimate/walk.json",
+          "num_frames": 60,
           "fps": 30,
-          "gen_sec": 34.521,
+          "gen_sec": 44.335,
           "type": "native_world_deltas",
-          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
           "metrics": {
-            "score": -1.0781,
-            "foot_skate": 0.2403,
-            "jitter": 0.01542,
+            "score": -1.5732,
+            "foot_skate": 0.403,
+            "jitter": 0.01244,
             "bone_var": 0.0,
-            "active_ratio": 0.661,
-            "mean_speed": 0.0252
+            "active_ratio": 1.0,
+            "mean_speed": 0.0401
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "run": {
+          "file": "strict/unimate/run.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 44.335,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 0.7376,
+            "after_skate": 0.8115,
+            "before_jitter": 0.02313,
+            "after_jitter": 0.00973,
+            "raw_violations": 2,
+            "raw_max_clip_cm": 3.03
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "punch": {
-          "file": "tuned/unimate/punch.json",
-          "num_frames": 110,
+          "file": "strict/unimate/punch.json",
+          "num_frames": 60,
           "fps": 30,
-          "gen_sec": 34.521,
+          "gen_sec": 44.335,
           "type": "native_world_deltas",
-          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
           "metrics": {
-            "score": -0.8703,
-            "foot_skate": 0.1256,
-            "jitter": 0.02916,
+            "score": -0.8638,
+            "foot_skate": 0.114,
+            "jitter": 0.02905,
             "bone_var": 0.0,
             "active_ratio": 1.0,
-            "mean_speed": 0.027
+            "mean_speed": 0.0179
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "kick": {
+          "file": "strict/unimate/kick.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 44.335,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Strict Collision + ROM Gate",
+          "metrics": {
+            "before_skate": 1.0854,
+            "after_skate": 1.0905,
+            "before_jitter": 0.04382,
+            "after_jitter": 0.01705,
+            "raw_violations": 8,
+            "raw_max_clip_cm": 2.55
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "jump": {
-          "file": "tuned/unimate/jump.json",
-          "num_frames": 110,
+          "file": "strict/unimate/jump.json",
+          "num_frames": 60,
           "fps": 30,
-          "gen_sec": 34.521,
+          "gen_sec": 44.335,
           "type": "native_world_deltas",
-          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
           "metrics": {
-            "score": -2.3636,
-            "foot_skate": 0.2956,
-            "jitter": 0.08049,
+            "score": -4.8347,
+            "foot_skate": 1.2889,
+            "jitter": 0.0213,
             "bone_var": 0.0,
             "active_ratio": 1.0,
-            "mean_speed": 0.1483
+            "mean_speed": 0.0293
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "sit": {
-          "file": "tuned/unimate/sit.json",
-          "num_frames": 110,
+          "file": "strict/unimate/sit.json",
+          "num_frames": 60,
           "fps": 30,
-          "gen_sec": 34.521,
+          "gen_sec": 44.335,
           "type": "native_world_deltas",
-          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
           "metrics": {
-            "score": -1.2665,
-            "foot_skate": 0.2599,
-            "jitter": 0.02263,
+            "score": -0.284,
+            "foot_skate": 0.0291,
+            "jitter": 0.01109,
             "bone_var": 0.0,
-            "active_ratio": 0.963,
-            "mean_speed": 0.0279
+            "active_ratio": 0.61,
+            "mean_speed": 0.0089
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
+          }
+        },
+        "wave": {
+          "file": "strict/unimate/wave.json",
+          "num_frames": 60,
+          "fps": 30,
+          "gen_sec": 44.335,
+          "type": "native_world_deltas",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
+          "metrics": {
+            "score": -2.4963,
+            "foot_skate": 0.0763,
+            "jitter": 0.01494,
+            "bone_var": 0.0,
+            "active_ratio": 0.763,
+            "mean_speed": 0.0069
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.7,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "dance": {
-          "file": "tuned/unimate/dance.json",
-          "num_frames": 110,
+          "file": "strict/unimate/dance.json",
+          "num_frames": 60,
           "fps": 30,
-          "gen_sec": 34.521,
-          "type": "native_world_deltas",
-          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "gen_sec": 44.335,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "score": -1.512,
-            "foot_skate": 0.2638,
-            "jitter": 0.03937,
-            "bone_var": 0.0,
-            "active_ratio": 1.0,
-            "mean_speed": 0.04
+            "before_skate": 0.1954,
+            "after_skate": 0.0206,
+            "before_jitter": 0.02382,
+            "after_jitter": 0.00674,
+            "raw_violations": 2,
+            "raw_max_clip_cm": 4.28
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "zombie": {
-          "file": "tuned/unimate/zombie.json",
-          "num_frames": 110,
+          "file": "strict/unimate/zombie.json",
+          "num_frames": 60,
           "fps": 30,
-          "gen_sec": 34.521,
+          "gen_sec": 44.335,
           "type": "native_world_deltas",
-          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Native 52-Bone PASS",
           "metrics": {
-            "score": -1.2769,
-            "foot_skate": 0.2766,
-            "jitter": 0.02012,
+            "score": -1.4216,
+            "foot_skate": 0.2817,
+            "jitter": 0.02513,
             "bone_var": 0.0,
-            "active_ratio": 1.0,
-            "mean_speed": 0.0259
+            "active_ratio": 0.949,
+            "mean_speed": 0.0107
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         },
         "sneak": {
-          "file": "tuned/unimate/sneak.json",
-          "num_frames": 110,
+          "file": "strict/unimate/sneak.json",
+          "num_frames": 60,
           "fps": 30,
-          "gen_sec": 34.521,
-          "type": "native_world_deltas",
-          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
+          "gen_sec": 44.335,
+          "type": "humanml3d",
+          "tuning_note": "CFG 5.0 \u00b7 Best-of-2 \u00b7 Strict Collision + ROM Gate",
           "metrics": {
-            "score": -2.0545,
-            "foot_skate": 0.5086,
-            "jitter": 0.01733,
-            "bone_var": 0.0,
-            "active_ratio": 1.0,
-            "mean_speed": 0.0182
-          }
-        },
-        "ritual": {
-          "file": "tuned/unimate/ritual.json",
-          "num_frames": 110,
-          "fps": 30,
-          "gen_sec": 34.521,
-          "type": "native_world_deltas",
-          "tuning_note": "CFG 5.5 \u00b7 2-Seg Expand (110f) \u00b7 Native 52-Bone Rig",
-          "metrics": {
-            "score": -6.2338,
-            "foot_skate": 1.3487,
-            "jitter": 0.09075,
-            "bone_var": 0.0,
-            "active_ratio": 1.0,
-            "mean_speed": 0.0998
+            "before_skate": 0.0635,
+            "after_skate": 0.011,
+            "before_jitter": 0.01332,
+            "after_jitter": 0.00309,
+            "raw_violations": 1,
+            "raw_max_clip_cm": 0.67
+          },
+          "audit": {
+            "passed": true,
+            "num_violations": 0,
+            "max_clip_cm": 0.0,
+            "summary": "PASS (0 violations)",
+            "violations": []
           }
         }
       }
