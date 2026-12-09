@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Text-to-Motion 3D Showcase — CC0 Humanoid Benchmark</title>
+  <link rel="stylesheet" href="./style.css?v=3" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three.module.min.js",
+      "three/addons/OrbitControls.js": "./vendor/OrbitControls.js",
+      "three/addons/GLTFLoader.js": "./vendor/GLTFLoader.js",
+      "three/addons/SkeletonUtils.js": "./vendor/SkeletonUtils.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="dot"></span>
+        <div>
+          <h1>Text-to-Motion 3D Showcase</h1>
+          <p class="subtitle">CC0 Quaternius Mannequin · Local RTX 3060 Ti Benchmark</p>
+        </div>
+      </div>
+
+      <div class="mode-switch">
+        <button id="btnCompare" class="seg-btn active" title="View all models side-by-side">Side-by-Side</button>
+        <button id="btnSpotlight" class="seg-btn" title="Focus on a single model">Spotlight</button>
+      </div>
+
+      <div class="quick-toggles">
+        <button id="btnInPlace" class="pill-btn active" title="Lock root XZ position to pedestal center">In-Place</button>
+        <button id="btnSkeleton" class="pill-btn" title="Show raw 3D joint skeleton overlay">Skeleton</button>
+        <button id="btnMesh" class="pill-btn active" title="Show CC0 rigged mannequin mesh">Mesh</button>
+        <button id="btnMenu" class="pill-btn mobile-only" title="Toggle prompts panel">Prompts</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside id="sidebar" class="sidebar">
+        <div class="panel-section">
+          <div class="section-label">Prompts</div>
+          <div id="promptList" class="prompt-list"></div>
+        </div>
+
+        <div class="panel-section">
+          <div class="section-label">Models <span class="hint">(click to spotlight)</span></div>
+          <div id="modelList" class="model-list"></div>
+        </div>
+
+        <div class="panel-section">
+          <div class="section-label">Camera Presets</div>
+          <div class="cam-grid">
+            <button class="cam-btn" data-cam="front">Front</button>
+            <button class="cam-btn" data-cam="threeQuarter">3/4 View</button>
+            <button class="cam-btn" data-cam="side">Side</button>
+            <button class="cam-btn" data-cam="top">Top</button>
+          </div>
+        </div>
+
+        <div class="panel-section attribution">
+          <div class="section-label">Rig Asset</div>
+          <p><strong>Quaternius Mannequin</strong> (CC0 1.0 Public Domain, 53 bones). HumanML3D models (22 joints @ 20 FPS) retargeted via bind-pose orthonormal frames; UniMate animates the rig natively.</p>
+        </div>
+      </aside>
+
+      <main class="stage-wrap">
+        <div id="viewport" class="viewport"></div>
+
+        <div id="promptBanner" class="prompt-banner">
+          <span id="promptCategory" class="badge">Basic</span>
+          <span id="promptText" class="prompt-text">Loading showcase...</span>
+        </div>
+
+        <div id="spotlightCard" class="spotlight-card hidden">
+          <div class="card-head">
+            <span id="cardDot" class="model-swatch"></span>
+            <div>
+              <h2 id="cardName">Model</h2>
+              <div id="cardArch" class="card-arch">Architecture</div>
+            </div>
+          </div>
+          <p id="cardDesc" class="card-desc"></p>
+          <div id="cardStats" class="card-stats"></div>
+        </div>
+
+        <div id="loadingOverlay" class="loading-overlay">
+          <div class="spinner"></div>
+          <div id="loadingText">Loading CC0 rigged mannequin & motion clips...</div>
+        </div>
+
+        <div class="transport">
+          <button id="btnPlay" class="play-btn" title="Play / Pause (Space)">❚❚</button>
+          <div class="scrubber-wrap">
+            <input id="scrubber" type="range" min="0" max="100" step="0.1" value="0" />
+            <div class="time-row">
+              <span id="timeLabel">0.00s / 0.00s</span>
+              <span id="frameLabel">Frame 0</span>
+            </div>
+          </div>
+          <div class="speed-group">
+            <button class="speed-btn" data-speed="0.25">0.25×</button>
+            <button class="speed-btn" data-speed="0.5">0.5×</button>
+            <button class="speed-btn active" data-speed="1">1×</button>
+            <button class="speed-btn" data-speed="1.5">1.5×</button>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js?v=3"></script>
+</body>
+</html>

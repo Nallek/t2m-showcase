@@ -1,0 +1,418 @@
+{
+  "rig": {
+    "name": "Quaternius Universal Animation Library Mannequin",
+    "license": "CC0 1.0 Public Domain",
+    "file": "assets/mannequin_cc0.glb",
+    "bones": 53
+  },
+  "models": [
+    {
+      "id": "momask",
+      "name": "MoMask",
+      "year": "CVPR 2024",
+      "color": "#38bdf8",
+      "short_arch": "RVQ-VAE + Masked Transformer",
+      "architecture": "Residual VQ-VAE + Masked & Residual Transformers",
+      "text_encoder": "CLIP ViT-B/32",
+      "description": "Tokenizes 3D motion hierarchically via Residual VQ-VAE and iteratively unmasks base tokens before predicting residual detail layers."
+    },
+    {
+      "id": "mdm",
+      "name": "MDM",
+      "year": "ICLR 2023",
+      "color": "#a78bfa",
+      "short_arch": "50-Step Motion Diffusion",
+      "architecture": "Transformer Diffusion Model (50 steps, x0-prediction)",
+      "text_encoder": "DistilBERT / CLIP",
+      "description": "Classic lightweight human motion diffusion baseline predicting clean motion directly at each denoising step with classifier-free guidance."
+    },
+    {
+      "id": "mardm",
+      "name": "MARDM",
+      "year": "CVPR 2025",
+      "color": "#f59e0b",
+      "short_arch": "Masked Autoregressive SiT",
+      "architecture": "Continuous AE + Masked Autoregressive Diffusion (SiT-XL)",
+      "text_encoder": "CLIP ViT-B/32",
+      "description": "Drops redundant HumanML3D features (263 -> 67 dims) and combines masked autoregression with continuous Flow/SiT diffusion heads."
+    },
+    {
+      "id": "motiongpt",
+      "name": "MotionGPT",
+      "year": "NeurIPS 2023",
+      "color": "#10b981",
+      "short_arch": "VQ-VAE + Flan-T5 LLM",
+      "architecture": "Unified Motion-Language Model (Flan-T5-Base + VQ-VAE)",
+      "text_encoder": "Flan-T5-Base",
+      "description": "Treats discrete motion tokens as a foreign language inside a pretrained seq2seq LLM for unified generation, captioning, and editing."
+    },
+    {
+      "id": "unimate",
+      "name": "UniMate",
+      "year": "SIGGRAPH Asia 2026",
+      "color": "#f43f5e",
+      "short_arch": "Graph-Attn Flow Matching (Native Rig)",
+      "architecture": "Topology-Aware Graph-Attention Flow Matching (UniML3D)",
+      "text_encoder": "Flan-T5-Base",
+      "description": "Animates arbitrary rigged skeletons directly in their own bone space without retargeting, trained across bipeds, quadrupeds, and creatures."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "walk",
+      "title": "Casual Walk & Look Around",
+      "category": "Basic",
+      "prompt": "a person walks forward casually, then stops and looks around.",
+      "unimate_prompt": "An object walks forward casually, then stops and looks around.",
+      "frames_20fps": 100
+    },
+    {
+      "id": "punch",
+      "title": "Boxing Punch Combo",
+      "category": "Combat",
+      "prompt": "a person stands in a fighting stance and throws a left and right boxing punch.",
+      "unimate_prompt": "An object stands in a fighting stance and punches forward with its left and right arms.",
+      "frames_20fps": 80
+    },
+    {
+      "id": "jump",
+      "title": "Running Jump & Crouch",
+      "category": "Athletic",
+      "prompt": "a person runs forward, jumps high into the air, and lands in a crouch.",
+      "unimate_prompt": "An object runs forward, jumps high into the air, and lands in a crouch.",
+      "frames_20fps": 96
+    },
+    {
+      "id": "sit",
+      "title": "Sit Down & Stand Up",
+      "category": "Everyday",
+      "prompt": "a person walks forward, sits down on a chair, and then stands back up.",
+      "unimate_prompt": "An object walks forward, sits down, and then stands back up.",
+      "frames_20fps": 120
+    },
+    {
+      "id": "dance",
+      "title": "Energetic Dance",
+      "category": "Expressive",
+      "prompt": "a person dances energetically with swinging arms and bouncing steps.",
+      "unimate_prompt": "An object dances energetically with swinging arms and bouncing steps.",
+      "frames_20fps": 100
+    },
+    {
+      "id": "zombie",
+      "title": "Zombie Stumble",
+      "category": "Strange",
+      "prompt": "a person stumbles forward like a zombie with arms stretched out in front and a heavy limp.",
+      "unimate_prompt": "An object stumbles forward like a zombie with arms outstretched and a limp.",
+      "frames_20fps": 100
+    },
+    {
+      "id": "sneak",
+      "title": "Crouched Tiptoe Sneak",
+      "category": "Strange",
+      "prompt": "a person crouches low and sneaks forward cautiously on tiptoes while looking side to side.",
+      "unimate_prompt": "An object crouches low and sneaks forward cautiously while looking side to side.",
+      "frames_20fps": 100
+    },
+    {
+      "id": "ritual",
+      "title": "Frantic Spin & Collapse",
+      "category": "Strange",
+      "prompt": "a person waves both arms wildly overhead, spins in a full circle, and drops to their knees.",
+      "unimate_prompt": "An object waves both arms wildly overhead, spins in a circle, and drops to its knees.",
+      "frames_20fps": 100
+    }
+  ],
+  "clips": {
+    "momask": {
+      "walk": {
+        "file": "momask/walk.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 2.542,
+        "type": "humanml3d"
+      },
+      "punch": {
+        "file": "momask/punch.json",
+        "num_frames": 80,
+        "fps": 20,
+        "gen_sec": 0.426,
+        "type": "humanml3d"
+      },
+      "jump": {
+        "file": "momask/jump.json",
+        "num_frames": 96,
+        "fps": 20,
+        "gen_sec": 0.486,
+        "type": "humanml3d"
+      },
+      "sit": {
+        "file": "momask/sit.json",
+        "num_frames": 120,
+        "fps": 20,
+        "gen_sec": 0.43,
+        "type": "humanml3d"
+      },
+      "dance": {
+        "file": "momask/dance.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 0.413,
+        "type": "humanml3d"
+      },
+      "zombie": {
+        "file": "momask/zombie.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 0.386,
+        "type": "humanml3d"
+      },
+      "sneak": {
+        "file": "momask/sneak.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 0.414,
+        "type": "humanml3d"
+      },
+      "ritual": {
+        "file": "momask/ritual.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 0.381,
+        "type": "humanml3d"
+      }
+    },
+    "mdm": {
+      "walk": {
+        "file": "mdm/walk.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 1.389,
+        "type": "humanml3d"
+      },
+      "punch": {
+        "file": "mdm/punch.json",
+        "num_frames": 80,
+        "fps": 20,
+        "gen_sec": 1.133,
+        "type": "humanml3d"
+      },
+      "jump": {
+        "file": "mdm/jump.json",
+        "num_frames": 96,
+        "fps": 20,
+        "gen_sec": 1.116,
+        "type": "humanml3d"
+      },
+      "sit": {
+        "file": "mdm/sit.json",
+        "num_frames": 120,
+        "fps": 20,
+        "gen_sec": 1.125,
+        "type": "humanml3d"
+      },
+      "dance": {
+        "file": "mdm/dance.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 1.171,
+        "type": "humanml3d"
+      },
+      "zombie": {
+        "file": "mdm/zombie.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 1.172,
+        "type": "humanml3d"
+      },
+      "sneak": {
+        "file": "mdm/sneak.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 1.178,
+        "type": "humanml3d"
+      },
+      "ritual": {
+        "file": "mdm/ritual.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 1.192,
+        "type": "humanml3d"
+      }
+    },
+    "mardm": {
+      "walk": {
+        "file": "mardm/walk.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 21.675,
+        "type": "humanml3d"
+      },
+      "punch": {
+        "file": "mardm/punch.json",
+        "num_frames": 80,
+        "fps": 20,
+        "gen_sec": 15.86,
+        "type": "humanml3d"
+      },
+      "jump": {
+        "file": "mardm/jump.json",
+        "num_frames": 96,
+        "fps": 20,
+        "gen_sec": 17.683,
+        "type": "humanml3d"
+      },
+      "sit": {
+        "file": "mardm/sit.json",
+        "num_frames": 120,
+        "fps": 20,
+        "gen_sec": 19.691,
+        "type": "humanml3d"
+      },
+      "dance": {
+        "file": "mardm/dance.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 18.36,
+        "type": "humanml3d"
+      },
+      "zombie": {
+        "file": "mardm/zombie.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 15.967,
+        "type": "humanml3d"
+      },
+      "sneak": {
+        "file": "mardm/sneak.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 19.421,
+        "type": "humanml3d"
+      },
+      "ritual": {
+        "file": "mardm/ritual.json",
+        "num_frames": 100,
+        "fps": 20,
+        "gen_sec": 17.16,
+        "type": "humanml3d"
+      }
+    },
+    "motiongpt": {
+      "walk": {
+        "file": "motiongpt/walk.json",
+        "num_frames": 196,
+        "fps": 20,
+        "gen_sec": 1.82,
+        "type": "humanml3d"
+      },
+      "punch": {
+        "file": "motiongpt/punch.json",
+        "num_frames": 196,
+        "fps": 20,
+        "gen_sec": 1.323,
+        "type": "humanml3d"
+      },
+      "jump": {
+        "file": "motiongpt/jump.json",
+        "num_frames": 80,
+        "fps": 20,
+        "gen_sec": 0.595,
+        "type": "humanml3d"
+      },
+      "sit": {
+        "file": "motiongpt/sit.json",
+        "num_frames": 196,
+        "fps": 20,
+        "gen_sec": 1.285,
+        "type": "humanml3d"
+      },
+      "dance": {
+        "file": "motiongpt/dance.json",
+        "num_frames": 192,
+        "fps": 20,
+        "gen_sec": 1.302,
+        "type": "humanml3d"
+      },
+      "zombie": {
+        "file": "motiongpt/zombie.json",
+        "num_frames": 196,
+        "fps": 20,
+        "gen_sec": 1.306,
+        "type": "humanml3d"
+      },
+      "sneak": {
+        "file": "motiongpt/sneak.json",
+        "num_frames": 196,
+        "fps": 20,
+        "gen_sec": 1.281,
+        "type": "humanml3d"
+      },
+      "ritual": {
+        "file": "motiongpt/ritual.json",
+        "num_frames": 196,
+        "fps": 20,
+        "gen_sec": 1.286,
+        "type": "humanml3d"
+      }
+    },
+    "unimate": {
+      "walk": {
+        "file": "unimate/walk.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 20.22,
+        "type": "humanml3d"
+      },
+      "punch": {
+        "file": "unimate/punch.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 20.22,
+        "type": "humanml3d"
+      },
+      "jump": {
+        "file": "unimate/jump.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 20.22,
+        "type": "humanml3d"
+      },
+      "sit": {
+        "file": "unimate/sit.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 20.22,
+        "type": "humanml3d"
+      },
+      "dance": {
+        "file": "unimate/dance.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 20.22,
+        "type": "humanml3d"
+      },
+      "zombie": {
+        "file": "unimate/zombie.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 20.22,
+        "type": "humanml3d"
+      },
+      "sneak": {
+        "file": "unimate/sneak.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 20.22,
+        "type": "humanml3d"
+      },
+      "ritual": {
+        "file": "unimate/ritual.json",
+        "num_frames": 60,
+        "fps": 30,
+        "gen_sec": 20.22,
+        "type": "humanml3d"
+      }
+    }
+  }
+}
